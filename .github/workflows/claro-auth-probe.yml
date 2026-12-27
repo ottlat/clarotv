@@ -1,4 +1,4 @@
-name: Claro Video authentication probe
+name: Claro Video authentication probe (diagnostic)
 
 on:
   push:
