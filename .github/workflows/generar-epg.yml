@@ -39,6 +39,11 @@ jobs:
       - name: Consultar Claro y generar XMLTV
         run: python scripts/generar_epg_claro.py
 
+      - name: Preparar archivos para GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          cp public/*.xml public/*.xml.gz .
+
       - name: Guardar archivos como artefacto
         uses: actions/upload-artifact@v4
         with:
@@ -52,6 +57,6 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Actualizar EPG Claro Video de cuatro países"
-          file_pattern: "public/*.xml public/*.xml.gz public/validation.json"
+          file_pattern: "*.xml *.xml.gz public/*.xml public/*.xml.gz public/validation.json"
           commit_user_name: "github-actions[bot]"
           commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
