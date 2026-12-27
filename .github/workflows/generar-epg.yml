@@ -1,0 +1,52 @@
+name: Claro Video EPG - Colombia, Argentina, México y Ecuador
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */3 * * *"
+  push:
+    paths:
+      - "scripts/generar_epg_claro.py"
+      - ".github/workflows/generar-epg.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clarotv-epg
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencia
+        run: python -m pip install requests
+
+      - name: Consultar Claro y generar XMLTV
+        run: python scripts/generar_epg_claro.py
+
+      - name: Guardar archivos como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: claro-video-epg
+          path: public/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publicar XMLTV en el repositorio
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Actualizar EPG Claro Video de cuatro países"
+          file_pattern: "public/*.xml public/*.xml.gz"
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
