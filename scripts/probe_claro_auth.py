@@ -191,6 +191,31 @@ def main():
     if ok:
         print("SUCCESS: EPG Peru entregó canales y eventos.")
         return
+
+    # Control regional: misma API y sesión, sin node_id ni IP del usuario.
+    print("\\n=== CONTROL REGIONAL ===")
+    regional_ok = {}
+    for region in ("peru", "chile", "colombia", "argentina", "mexico", "ecuador"):
+        params = {
+            "device_id": "web", "device_category": "web", "device_model": "web",
+            "device_type": "web", "device_so": "Chrome", "format": "json",
+            "device_manufacturer": "generic", "authpn": "webclient",
+            "authpt": key, "api_version": "v5.93", "region": region,
+            "date_from": start, "date_to": finish, "quantity": "2000",
+        }
+        try:
+            response = session.get(API, params=params, headers={
+                "User-Agent": UA, "Accept": "application/json",
+                "Origin": ORIGIN, "Referer": ORIGIN + "/peru/homeuser",
+            }, timeout=60)
+            regional_ok[region] = report("REGION-" + region, response)
+        except requests.RequestException as exc:
+            regional_ok[region] = False
+            print(f"REGION-{region}: ERROR {type(exc).__name__}")
+    working = [region for region, success in regional_ok.items() if success]
+    print("CONTROL REGIONAL: API operativa para: " + ", ".join(working)
+          if working else "CONTROL REGIONAL: ninguna región devolvió programación.")
+
     raise SystemExit("No se obtuvo programación peruana con las variantes probadas.")
 
 
