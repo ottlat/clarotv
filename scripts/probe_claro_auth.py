@@ -167,6 +167,7 @@ def main():
         "quantity": "150",
     }
     tests.extend([
+        ("legacy-html5-HKS1", legacy_base | {"HKS": "1"}),
         ("legacy-html5-HKS0", legacy_base | {"HKS": "(0)"}),
         ("legacy-html5-no-HKS", legacy_base),
         ("legacy-html5-v590", legacy_base | {"api_version": "v5.90", "HKS": "(0)"}),
