@@ -5,7 +5,6 @@ on:
   schedule:
     - cron: "17 */3 * * *"
   push:
-    branches: [main]
     paths:
       - "scripts/generar_epg_claro.py"
       - ".github/workflows/generar-epg.yml"
@@ -47,19 +46,6 @@ jobs:
           path: public/
           if-no-files-found: error
           retention-days: 30
-
-      - name: Sincronizar cambios concurrentes de main
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        run: |
-          STASHED=0
-          if ! git diff --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
-            git stash push --include-untracked -m "epg-generated"
-            STASHED=1
-          fi
-          git pull --rebase origin main
-          if [ "$STASHED" = "1" ]; then
-            git stash pop
-          fi
 
       - name: Publicar XMLTV en el repositorio
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
