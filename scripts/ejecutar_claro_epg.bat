@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-title Claro Video Peru - Generador EPG
+title Claro Video EPG - Colombia Argentina Mexico Ecuador
 python --version >nul 2>&1
 if errorlevel 1 (
   echo No se encontro Python. Instala Python 3 desde https://www.python.org/downloads/
@@ -15,6 +15,6 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-python "%~dp0obtener_epg_claro.py"
+python "%~dp0generar_epg_claro.py"
 echo.
 pause
