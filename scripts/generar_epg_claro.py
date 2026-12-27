@@ -230,11 +230,13 @@ def build_xmltv(label, datasets):
         "source-info-name": label,
         "generator-info-name": "ottlat/clarotv",
     })
+    # XMLTV requiere primero todos los <channel> y después los <programme>.
     for dataset in datasets:
         for channel_id, name in dataset["channels"]:
             node = ET.SubElement(root, "channel", {"id": channel_id})
             add_text(node, "display-name", name)
             add_text(node, "display-name", dataset["config"]["name"])
+    for dataset in datasets:
         for item in dataset["programmes"]:
             node = ET.SubElement(root, "programme", {
                 "start": xmltv_utc(item["start_epoch"]),
