@@ -344,7 +344,7 @@ def main():
             "device_type": "web", "device_so": "Chrome", "format": "json",
             "device_manufacturer": "generic", "authpn": "webclient",
             "authpt": key, "api_version": "v5.93", "region": region,
-            "date_from": start, "date_to": finish, "quantity": "2000",
+            "date_from": "20261227100000", "date_to": "20261228100000", "quantity": "2000",
         }
         try:
             response = session.get(API, params=params, headers={
@@ -382,17 +382,22 @@ def main():
                 for event in actual_events:
                     title_key = norm(event.get("name"))
                     actual_by_title.setdefault(title_key, []).append(event)
+                exact_channel = title_channel = 0
+                channel_offsets = []
                 for begin, finish, title in expected_events:
-                    title_key = norm(title)
-                    candidates = actual_by_title.get(title_key, [])
+                    candidates = actual_by_title.get(norm(title), [])
                     if candidates:
-                        title_total += 1
-                        for event in candidates:
-                            delta = int(event.get("unix_begin") or 0) - begin
-                            offsets.append(delta // 60)
-                            if delta == 0 and int(event.get("unix_end") or 0) == finish:
-                                exact_total += 1
-                                break
+                        title_channel += 1
+                        best = min(candidates, key=lambda e: abs(int(e.get("unix_begin") or 0) - begin))
+                        delta = int(best.get("unix_begin") or 0) - begin
+                        channel_offsets.append(delta // 60)
+                        offsets.append(delta // 60)
+                        if delta == 0 and int(best.get("unix_end") or 0) == finish:
+                            exact_channel += 1
+                exact_total += exact_channel
+                title_total += title_channel
+                print(f"SCHEDULE CHANNEL {region} | {sample_name}: exactos={exact_channel}/{len(expected_events)}; "
+                      f"título={title_channel}/{len(expected_events)}; desfases={channel_offsets}")
             expected_total = sum(len(v) for v in PERU_SAMPLE_EVENTS.values())
             print(f"SCHEDULE CHECK {region}: coincidencias exactas={exact_total}/{expected_total}; "
                   f"mismo título={title_total}/{expected_total}; "
