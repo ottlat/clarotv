@@ -23,6 +23,12 @@ Los XML y sus versiones comprimidas se generan en `public/`:
 
 Cada archivo tiene también una versión `.xml.gz`.
 
+## Identificadores y formato XML
+
+Los identificadores XMLTV incluyen el país y el nombre legible del canal (por ejemplo, `claro.co.caracol.hd`). Cada elemento `programme` referencia ese mismo identificador en su atributo `channel`; cambiar el identificador no modifica títulos, horarios ni eventos. Si dos canales comparten nombre, se añade un sufijo para mantenerlos únicos.
+
+Los archivos XML se generan con formato vertical e indentación para facilitar su lectura.
+
 ## Horarios
 
 Los horarios se construyen a partir de `unix_begin` y `unix_end` entregados por Claro. Se escriben en XMLTV como UTC (`+0000`), siguiendo la convención de `ottlat/pe`: conservar el instante real y evitar una segunda conversión. La aplicación IPTV debe adaptar la hora a la zona horaria configurada en el dispositivo.
