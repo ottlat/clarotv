@@ -12,6 +12,7 @@ API = "https://mfwkweb-api.clarovideo.net/services/epg/channel"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 KEY_RE = re.compile(r"""authpt\s*[:=]\s*["']([a-z0-9]{6,40})["']""", re.I)
+PERU_GROUP_IDS = set("""1329009 1386992 1135375 1388480 1305330 784942 815746 815559 1131243 815877 815819 815839 784976 785078 1329724 784977 1387038 815749 785079 1314966 1314967 1136170 815851 1314969 1389183 1314965 815810 815878 785046 785081 815901 1030508 815829 815931 1375235 815840 785047 815933 815913 815914 815841 785048 785100 1162238 785028 785029 785061 815904 815963 1029755 785062 815964 785084 815981 815965 815982 816000 815983 810713 815928 816001 815967 815946 815969 785101 816005 785031 815985 816011 816012 816007 785032 816032 967617 1159705 1159706 1159707 815987 816051 785086 816008 1159708 785102 785103 785087 816009 816010 785034 816052 816015 816036 816017 816037 785023 1028966 816072 815990 816054 816071 816040 816035 816041 785016 816075 816042 816093 816043 816091 816094 816044 816055 816045 816056 816076 816077 1055173 1055174 1055967 1053112 1055968 785040 816082 816083 816057 785041 936316 1494284 816049 785042 816085 785025 816099 816087 816101 1508974 1322497 905078 905079 908284""".split())
 
 
 class Scripts(HTMLParser):
@@ -74,7 +75,7 @@ def report(label, response):
         c = channels[0]
         print(f"SAMPLE: id={c.get('id')}; name={str(c.get('name',''))[:60]}; "
               f"events={len(c.get('events') or [])}")
-    return bool(response.status_code == 200 and data.get("status") == 0 and channels)
+    return bool(response.status_code == 200 and str(data.get("status")) == "0" and channels)
 
 
 def main():
@@ -192,10 +193,10 @@ def main():
         print("SUCCESS: EPG Peru entregó canales y eventos.")
         return
 
-    # Control regional: misma API y sesión, sin node_id ni IP del usuario.
-    print("\\n=== CONTROL REGIONAL ===")
-    regional_ok = {}
-    for region in ("peru", "chile", "colombia", "argentina", "mexico", "ecuador"):
+    # Cruce de group_id de los 139 canales del catálogo peruano aportado.
+    # Solo se conservan IDs públicos; no se copian tokens, cookies ni user_id.
+    print("\\n=== CRUCE DE GROUP_ID CON REGIONES OPERATIVAS ===")
+    for region in ("colombia", "argentina", "ecuador", "mexico"):
         params = {
             "device_id": "web", "device_category": "web", "device_model": "web",
             "device_type": "web", "device_so": "Chrome", "format": "json",
@@ -208,13 +209,20 @@ def main():
                 "User-Agent": UA, "Accept": "application/json",
                 "Origin": ORIGIN, "Referer": ORIGIN + "/peru/homeuser",
             }, timeout=60)
-            regional_ok[region] = report("REGION-" + region, response)
+            report("REGION-" + region, response)
+            try:
+                data = response.json()
+                regional_channels = (data.get("response") or {}).get("channels") or []
+            except (ValueError, AttributeError):
+                regional_channels = []
+            matches = [ch for ch in regional_channels
+                       if str(ch.get("group_id") or "") in PERU_GROUP_IDS]
+            event_count = sum(len(ch.get("events") or []) for ch in matches)
+            print(f"CROSSMATCH {region}: grupos coincidentes={len(matches)}/139; eventos={event_count}")
+            for ch in matches[:30]:
+                print(f"  {ch.get('group_id')} | {ch.get('name')} | eventos={len(ch.get('events') or [])}")
         except requests.RequestException as exc:
-            regional_ok[region] = False
-            print(f"REGION-{region}: ERROR {type(exc).__name__}")
-    working = [region for region, success in regional_ok.items() if success]
-    print("CONTROL REGIONAL: API operativa para: " + ", ".join(working)
-          if working else "CONTROL REGIONAL: ninguna región devolvió programación.")
+            print(f"CROSSMATCH {region}: ERROR {type(exc).__name__}")
 
     raise SystemExit("No se obtuvo programación peruana con las variantes probadas.")
 
