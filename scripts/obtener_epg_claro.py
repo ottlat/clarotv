@@ -39,7 +39,7 @@ def xmltv_time(value):
 def add_text(parent, tag, value):
     if value is None:
         return
-    value = re.sub(r"\\s+", " ", str(value)).strip()
+    value = re.sub(r"\s+", " ", str(value)).strip()
     if value:
         ET.SubElement(parent, tag).text = value
 
@@ -132,7 +132,7 @@ def main():
     xml_path.write_bytes(xml_bytes)
     with gzip.open(gz_path, "wb", compresslevel=9) as stream:
         stream.write(xml_bytes)
-    print("\\nRESULTADO CORRECTO")
+    print("\nRESULTADO CORRECTO")
     print(f"XMLTV: {xml_path}")
     print(f"Comprimido: {gz_path}")
     print(f"Canales exportados: {len(used_ids)}")
