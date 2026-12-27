@@ -6,6 +6,8 @@ from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 import re
 import json
+import gzip
+import xml.etree.ElementTree as ET
 import requests
 
 ORIGIN = "https://www.clarovideo.com"
@@ -406,6 +408,56 @@ def main():
                 print(f"  {ch.get('group_id')} | {ch.get('name')} | eventos={len(ch.get('events') or [])}")
         except requests.RequestException as exc:
             print(f"CROSSMATCH {region}: ERROR {type(exc).__name__}")
+
+    # Fuente pública alternativa para canales peruanos, solo como cobertura complementaria.
+    print("\\n=== CONTROL FREEEPG PERÚ ===")
+    try:
+        free = session.get("https://free-epg.de/api/epg/pe.xml.gz",
+                           headers={"User-Agent": UA, "Accept": "application/gzip"},
+                           timeout=90)
+        free.raise_for_status()
+        raw = free.content
+        if raw.startswith(b"\\x1f\\x8b"):
+            raw = gzip.decompress(raw)
+        guide = ET.fromstring(raw)
+        id_names = {}
+        for channel in guide.findall("channel"):
+            display = [node.text for node in channel.findall("display-name") if node.text]
+            id_names[channel.get("id")] = display[0] if display else channel.get("id")
+        programmes = guide.findall("programme")
+        by_name = {}
+        def norm_free(value):
+            value = str(value or "").upper()
+            return re.sub(r"[^A-Z0-9]+", " ", value).strip()
+        for programme in programmes:
+            cname = norm_free(id_names.get(programme.get("channel")))
+            by_name.setdefault(cname, []).append(programme)
+        exact_names = exact_events = title_matches = 0
+        def xmltv_epoch(value):
+            try:
+                return int(datetime.strptime(value, "%Y%m%d%H%M%S %z").timestamp())
+            except (ValueError, TypeError):
+                return None
+        for sample_name, expected_events in PERU_SAMPLE_EVENTS.items():
+            candidate = by_name.get(norm_free(sample_name), [])
+            if candidate:
+                exact_names += 1
+            for begin, finish, title in expected_events:
+                for programme in candidate:
+                    ptitle = norm_free((programme.findtext("title") or ""))
+                    if ptitle != norm_free(title):
+                        continue
+                    title_matches += 1
+                    pbegin = xmltv_epoch(programme.get("start"))
+                    pfinish = xmltv_epoch(programme.get("stop"))
+                    if pbegin == begin and pfinish == finish:
+                        exact_events += 1
+                        break
+        print(f"FREEEPG: HTTP={free.status_code}; canales={len(id_names)}; "
+              f"programas={len(programmes)}; nombres coincidentes={exact_names}/139; "
+              f"eventos exactos={exact_events}/139; mismo título={title_matches}/139")
+    except Exception as exc:
+        print(f"FREEEPG: ERROR {type(exc).__name__}: {str(exc)[:160]}")
 
     raise SystemExit("No se obtuvo programación peruana con las variantes probadas.")
 
