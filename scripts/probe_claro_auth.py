@@ -437,6 +437,7 @@ def main():
                 if normalized:
                     id_aliases[normalized] = cid
                     id_aliases[re.sub(r"\\s+(PE|PERU)$", "", normalized)] = cid
+                    id_aliases[re.sub(r"^(PE|PERU)\\s+", "", normalized)] = cid
                     id_aliases[re.sub(r"\\s+TV$", "", normalized)] = cid
         programmes = guide.findall("programme")
         programmes_by_id = {}
@@ -465,7 +466,7 @@ def main():
                     if pbegin == begin and pfinish == finish:
                         exact_events += 1
                         break
-        print(f"FREEEPG: HTTP={free.status_code}; canales={len(id_names)}; "
+        print(f"FREEEPG: HTTP={free.status_code}; canales={len(programmes_by_id)}; "
               f"programas={len(programmes)}; nombres coincidentes={exact_names}/139; "
               f"eventos exactos={exact_events}/139; mismo título={title_matches}/139")
     except Exception as exc:
