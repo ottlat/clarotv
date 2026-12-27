@@ -11,7 +11,7 @@ ORIGIN = "https://www.clarovideo.com"
 API = "https://mfwkweb-api.clarovideo.net/services/epg/channel"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
-KEY_RE = re.compile(r'authpt\\s*[:=]\\s*["\\']([a-z0-9]{6,40})["\\']', re.I)
+KEY_RE = re.compile(r"""authpt\s*[:=]\s*["']([a-z0-9]{6,40})["']""", re.I)
 
 
 class Scripts(HTMLParser):
