@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 import gzip
 import re
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 
 import requests
@@ -113,6 +114,12 @@ def xmltv_utc(epoch):
 def clean_text(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
+def channel_slug(value):
+    normalized = unicodedata.normalize("NFKD", clean_text(value))
+    ascii_text = normalized.encode("ascii", "ignore").decode("ascii").lower()
+    slug = re.sub(r"[^a-z0-9]+", ".", ascii_text).strip(".")
+    return slug or "canal"
+
 def add_text(parent, tag, value):
     value = clean_text(value)
     if value:
@@ -161,6 +168,7 @@ def fetch_country(session, authpt, country, config):
             programmes = []
             channel_nodes = []
             seen_channel_ids = set()
+            used_channel_slugs = set()
             seen_programmes = set()
             invalid_events = 0
             for channel in channels:
@@ -170,7 +178,16 @@ def fetch_country(session, authpt, country, config):
                 name = clean_text(channel.get("name") or channel.get("title") or raw_id)
                 if not raw_id:
                     continue
-                channel_id = f"claro.{config['code']}.{raw_id}"
+                base_slug = channel_slug(name)
+                slug = base_slug
+                if slug in used_channel_slugs:
+                    slug = f"{base_slug}.{channel_slug(raw_id)}"
+                suffix = 2
+                while slug in used_channel_slugs:
+                    slug = f"{base_slug}.{channel_slug(raw_id)}.{suffix}"
+                    suffix += 1
+                used_channel_slugs.add(slug)
+                channel_id = f"claro.{config['code']}.{slug}"
                 if channel_id in seen_channel_ids:
                     continue
                 seen_channel_ids.add(channel_id)
@@ -246,6 +263,8 @@ def build_xmltv(label, datasets):
             add_text(node, "title", item["title"])
             add_text(node, "desc", item["description"])
             add_text(node, "category", item["category"])
+    # XML legible: una etiqueta por línea, con indentación de dos espacios.
+    ET.indent(root, space="  ")
     return ET.tostring(root, encoding="utf-8", xml_declaration=True)
 
 def save_pair(path, xml_bytes):
