@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 import re
 import json
 import gzip
+import unicodedata
 import xml.etree.ElementTree as ET
 import requests
 
@@ -420,18 +421,29 @@ def main():
         if raw.startswith(b"\\x1f\\x8b"):
             raw = gzip.decompress(raw)
         guide = ET.fromstring(raw)
-        id_names = {}
-        for channel in guide.findall("channel"):
-            display = [node.text for node in channel.findall("display-name") if node.text]
-            id_names[channel.get("id")] = display[0] if display else channel.get("id")
-        programmes = guide.findall("programme")
-        by_name = {}
+        id_aliases = {}
         def norm_free(value):
-            value = str(value or "").upper()
-            return re.sub(r"[^A-Z0-9]+", " ", value).strip()
+            value = re.sub(r"\\.[a-z]{2}$", "", str(value or ""), flags=re.I)
+            value = re.sub(r"([a-z])([A-Z])", r"\\1 \\2", value)
+            value = unicodedata.normalize("NFKD", value)
+            value = "".join(ch for ch in value if not unicodedata.combining(ch))
+            return re.sub(r"[^A-Z0-9]+", " ", value.upper()).strip()
+        for channel in guide.findall("channel"):
+            cid = channel.get("id")
+            display = [node.text for node in channel.findall("display-name") if node.text]
+            aliases = display + [cid or ""]
+            for alias in aliases:
+                normalized = norm_free(alias)
+                if normalized:
+                    id_aliases[normalized] = cid
+                    id_aliases[re.sub(r"\\s+(PE|PERU)$", "", normalized)] = cid
+                    id_aliases[re.sub(r"\\s+TV$", "", normalized)] = cid
+        programmes = guide.findall("programme")
+        programmes_by_id = {}
         for programme in programmes:
-            cname = norm_free(id_names.get(programme.get("channel")))
-            by_name.setdefault(cname, []).append(programme)
+            programmes_by_id.setdefault(programme.get("channel"), []).append(programme)
+        by_name = {alias: programmes_by_id.get(cid, []) for alias, cid in id_aliases.items()}
+        print("FREEEPG SAMPLE IDS: " + ", ".join(list(id_aliases)[:25]))
         exact_names = exact_events = title_matches = 0
         def xmltv_epoch(value):
             try:
