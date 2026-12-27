@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 import gzip
+import json
 import re
 import sys
 import unicodedata
@@ -273,14 +274,124 @@ def save_pair(path, xml_bytes):
     with gzip.open(str(path) + ".gz", "wb", compresslevel=9) as stream:
         stream.write(xml_bytes)
 
+def load_previous_country(country, config):
+    """Recupera exclusivamente los canales y programas del país desde el último epg.xml válido."""
+    previous_path = OUT / "epg.xml"
+    if not previous_path.is_file():
+        raise RuntimeError(f"No existe la última guía consolidada para recuperar {country}.")
+    try:
+        root = ET.parse(previous_path).getroot()
+    except (ET.ParseError, OSError) as exc:
+        raise RuntimeError(f"La última guía consolidada no es XML válido: {exc}") from exc
+    if root.tag != "tv":
+        raise RuntimeError("La última guía publicada no tiene raíz XMLTV <tv>.")
+
+    prefix = f"claro.{config['code']}."
+    channels = []
+    channel_ids = set()
+    for node in root.findall("channel"):
+        channel_id = clean_text(node.get("id"))
+        if not channel_id.startswith(prefix):
+            continue
+        names = [clean_text(x.text) for x in node.findall("display-name")]
+        if not channel_id or not names or not names[0]:
+            continue
+        channels.append((channel_id, names[0]))
+        channel_ids.add(channel_id)
+
+    programmes = []
+    for node in root.findall("programme"):
+        channel_id = clean_text(node.get("channel"))
+        if channel_id not in channel_ids:
+            continue
+        start = clean_text(node.get("start"))
+        stop = clean_text(node.get("stop"))
+        title = clean_text(node.findtext("title"))
+        try:
+            begin_dt = datetime.strptime(start, "%Y%m%d%H%M%S %z")
+            finish_dt = datetime.strptime(stop, "%Y%m%d%H%M%S %z")
+            begin = int(begin_dt.astimezone(UTC).timestamp())
+            finish = int(finish_dt.astimezone(UTC).timestamp())
+        except (TypeError, ValueError, OverflowError):
+            continue
+        if finish <= begin or not title:
+            continue
+        programmes.append({
+            "channel": channel_id,
+            "start_epoch": begin,
+            "stop_epoch": finish,
+            "title": title,
+            "description": clean_text(node.findtext("desc")),
+            "category": clean_text(node.findtext("category")),
+        })
+
+    if not channels or not programmes:
+        raise RuntimeError(
+            f"El respaldo de {country} no contiene canales y programas válidos "
+            f"({len(channels)} canales, {len(programmes)} programas)."
+        )
+    programmes.sort(key=lambda item: (item["channel"], item["start_epoch"], item["stop_epoch"]))
+    print(f"FALLBACK {country.upper()}: {len(channels)} canales y {len(programmes)} programas recuperados por prefijo {prefix}")
+    return {
+        "country": country,
+        "config": config,
+        "channels": channels,
+        "programmes": programmes,
+        "api_channels": 0,
+        "api_events": 0,
+    }
+
+
 def main():
     session = requests.Session()
-    authpt = get_authpt(session)
-    datasets = []
-    # No se consultan Perú ni Chile: únicamente estos cuatro países.
-    for country, config in COUNTRIES.items():
-        datasets.append(fetch_country(session, authpt, country, config))
+    authpt = None
+    auth_error = None
+    try:
+        authpt = get_authpt(session)
+    except Exception as exc:
+        auth_error = exc
+        print(f"AUTHPT ERROR: {type(exc).__name__}: {str(exc)[:200]}")
 
+    datasets = []
+    country_reports = []
+    for country, config in COUNTRIES.items():
+        fresh = None
+        source_error = auth_error
+        if authpt:
+            try:
+                fresh = fetch_country(session, authpt, country, config)
+            except Exception as exc:
+                source_error = exc
+                print(f"COUNTRY {country.upper()} ERROR: {type(exc).__name__}: {str(exc)[:200]}")
+
+        if fresh and fresh["channels"] and fresh["programmes"]:
+            dataset = fresh
+            status = "actualizado"
+            source_ok = True
+            used_fallback = False
+            error_text = None
+        else:
+            # Si no hay datos nuevos, se recupera solo el país afectado desde la guía anterior.
+            dataset = load_previous_country(country, config)
+            status = "conservado"
+            source_ok = False
+            used_fallback = True
+            error_text = str(source_error or "La fuente no devolvió canales y programas válidos.")[:500]
+
+        datasets.append(dataset)
+        country_reports.append({
+            "country": country,
+            "code": config["code"],
+            "ok": True,
+            "status": status,
+            "sourceOk": source_ok,
+            "usedFallback": used_fallback,
+            "channels": len(dataset["channels"]),
+            "programmes": len(dataset["programmes"]),
+            **({"error": error_text} if error_text else {}),
+        })
+
+    # No se escribe ningún archivo hasta resolver correctamente los cuatro países.
     OUT.mkdir(parents=True, exist_ok=True)
     outputs = []
     for dataset in datasets:
@@ -291,12 +402,29 @@ def main():
 
     combined = build_xmltv("Claro Video: Colombia, Argentina, México y Ecuador", datasets)
     save_pair(OUT / "epg.xml", combined)
+
+    total_channels = sum(len(d["channels"]) for d in datasets)
+    total_programmes = sum(len(d["programmes"]) for d in datasets)
+    report = {
+        "generatedAt": datetime.now(UTC).isoformat(),
+        "source": "Claro Video",
+        "countries": country_reports,
+        "totalChannels": total_channels,
+        "totalProgrammes": total_programmes,
+        "publicationReady": len(country_reports) == len(COUNTRIES) and all(item["ok"] for item in country_reports),
+    }
+    if not report["publicationReady"] or not total_channels or not total_programmes:
+        raise RuntimeError("La validación global no permite publicar; se cancela la generación.")
+    (OUT / "validation.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
     print("\nPUBLICACIÓN LOCAL GENERADA")
     for name, channels, programmes in outputs:
         print(f"{name}: {channels} canales, {programmes} programas")
-    total_channels = sum(len(d["channels"]) for d in datasets)
-    total_programmes = sum(len(d["programmes"]) for d in datasets)
     print(f"epg.xml: {total_channels} canales, {total_programmes} programas")
+    print("Estado por país: " + json.dumps(country_reports, ensure_ascii=False))
     print("Formato horario: UTC +0000; timestamps Unix conservados, sin doble conversión.")
     print(f"Directorio: {OUT}")
     return 0
