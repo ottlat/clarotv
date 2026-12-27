@@ -472,6 +472,66 @@ def main():
     except Exception as exc:
         print(f"FREEEPG: ERROR {type(exc).__name__}: {str(exc)[:160]}")
 
+    # Fuente comunitaria EPGShare Perú (PE1), contraste por canal y evento.
+    print("\\n=== CONTROL EPGSHARE PERÚ ===")
+    try:
+        share = session.get("https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz",
+                            headers={"User-Agent": UA, "Accept": "application/gzip"},
+                            timeout=90)
+        share.raise_for_status()
+        share_raw = share.content
+        if share_raw.startswith(b"\\x1f\\x8b"):
+            share_raw = gzip.decompress(share_raw)
+        share_guide = ET.fromstring(share_raw)
+        def norm_share(value):
+            value = unicodedata.normalize("NFKD", str(value or ""))
+            value = "".join(ch for ch in value if not unicodedata.combining(ch))
+            return re.sub(r"[^A-Z0-9]+", " ", value.upper()).strip()
+        alias_to_id = {}
+        for channel in share_guide.findall("channel"):
+            cid = channel.get("id") or ""
+            display = [node.text for node in channel.findall("display-name") if node.text]
+            aliases = list(display)
+            inside = re.search(r"\\(([^()]*)\\)", cid)
+            if inside:
+                aliases.append(inside.group(1).replace(".", " "))
+            aliases.append(cid.split("(")[0].replace(".", " ").replace("_", " "))
+            for alias in aliases:
+                normalized = norm_share(alias)
+                if normalized:
+                    alias_to_id[normalized] = cid
+                    alias_to_id[re.sub(r"\\s+PE$", "", normalized)] = cid
+                    alias_to_id[re.sub(r"^PE\\s+", "", normalized)] = cid
+        share_programmes = share_guide.findall("programme")
+        share_by_id = {}
+        for programme in share_programmes:
+            share_by_id.setdefault(programme.get("channel"), []).append(programme)
+        share_by_name = {alias: share_by_id.get(cid, []) for alias, cid in alias_to_id.items()}
+        def share_epoch(value):
+            try:
+                return int(datetime.strptime(value, "%Y%m%d%H%M%S %z").timestamp())
+            except (ValueError, TypeError):
+                return None
+        matched_names = matched_events = matched_titles = 0
+        for sample_name, expected_events in PERU_SAMPLE_EVENTS.items():
+            candidates = share_by_name.get(norm_share(sample_name), [])
+            if candidates:
+                matched_names += 1
+            for begin, finish, title in expected_events:
+                for programme in candidates:
+                    if norm_share(programme.findtext("title") or "") != norm_share(title):
+                        continue
+                    matched_titles += 1
+                    if (share_epoch(programme.get("start")) == begin and
+                            share_epoch(programme.get("stop")) == finish):
+                        matched_events += 1
+                        break
+        print(f"EPGSHARE: HTTP={share.status_code}; canales={len(share_by_id)}; "
+              f"programas={len(share_programmes)}; nombres coincidentes={matched_names}/139; "
+              f"eventos exactos={matched_events}/139; mismo título={matched_titles}/139")
+    except Exception as exc:
+        print(f"EPGSHARE: ERROR {type(exc).__name__}: {str(exc)[:160]}")
+
     raise SystemExit("No se obtuvo programación peruana con las variantes probadas.")
 
 
