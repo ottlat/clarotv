@@ -43,6 +43,18 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      - name: Sincronizar cambios concurrentes de main
+        run: |
+          STASHED=0
+          if ! git diff --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
+            git stash push --include-untracked -m "epg-generated"
+            STASHED=1
+          fi
+          git pull --rebase origin main
+          if [ "$STASHED" = "1" ]; then
+            git stash pop
+          fi
+
       - name: Publicar XMLTV en el repositorio
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
