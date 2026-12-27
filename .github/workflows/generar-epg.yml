@@ -8,6 +8,10 @@ on:
     paths:
       - "scripts/generar_epg_claro.py"
       - ".github/workflows/generar-epg.yml"
+  pull_request:
+    paths:
+      - "scripts/generar_epg_claro.py"
+      - ".github/workflows/generar-epg.yml"
 
 permissions:
   contents: write
@@ -43,22 +47,11 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-      - name: Sincronizar cambios concurrentes de main
-        run: |
-          STASHED=0
-          if ! git diff --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
-            git stash push --include-untracked -m "epg-generated"
-            STASHED=1
-          fi
-          git pull --rebase origin main
-          if [ "$STASHED" = "1" ]; then
-            git stash pop
-          fi
-
       - name: Publicar XMLTV en el repositorio
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Actualizar EPG Claro Video de cuatro países"
-          file_pattern: "public/*.xml public/*.xml.gz"
+          file_pattern: "public/*.xml public/*.xml.gz public/validation.json"
           commit_user_name: "github-actions[bot]"
           commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
