@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-27T22:08:58.869396+00:00",
+  "source": "Claro Video",
+  "countries": [
+    {
+      "country": "colombia",
+      "code": "co",
+      "ok": true,
+      "status": "actualizado",
+      "sourceOk": true,
+      "usedFallback": false,
+      "channels": 151,
+      "programmes": 5455
+    },
+    {
+      "country": "argentina",
+      "code": "ar",
+      "ok": true,
+      "status": "actualizado",
+      "sourceOk": true,
+      "usedFallback": false,
+      "channels": 142,
+      "programmes": 4521
+    },
+    {
+      "country": "mexico",
+      "code": "mx",
+      "ok": true,
+      "status": "actualizado",
+      "sourceOk": true,
+      "usedFallback": false,
+      "channels": 52,
+      "programmes": 1039
+    },
+    {
+      "country": "ecuador",
+      "code": "ec",
+      "ok": true,
+      "status": "actualizado",
+      "sourceOk": true,
+      "usedFallback": false,
+      "channels": 130,
+      "programmes": 4546
+    }
+  ],
+  "totalChannels": 475,
+  "totalProgrammes": 15561,
+  "publicationReady": true
+}
