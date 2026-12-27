@@ -2,7 +2,6 @@
 """Read-only Claro Video API probe. Never prints authentication tokens."""
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
-import json
 import requests
 
 BASE = "https://mfwkweb-api.clarovideo.net/services"
@@ -20,41 +19,56 @@ HEADERS = {
     "Origin": "https://www.clarovideo.com",
 }
 
-def request_json(s, endpoint, params):
-    r = s.get(f"{BASE}/{endpoint}", params=params, headers=HEADERS, timeout=35)
+def request_json(session, endpoint, params):
+    response = session.get(f"{BASE}/{endpoint}", params=params, headers=HEADERS, timeout=35)
     try:
-        data = r.json()
-    except Exception:
+        data = response.json()
+    except ValueError:
         data = {}
-    return r.status_code, data, r.text[:500].replace("\n", " ")
+    return response.status_code, data
 
 def collect_hks(obj):
     found = []
     if isinstance(obj, dict):
-        for k, v in obj.items():
-            if k.lower() == "hks" and isinstance(v, (str, int)):
-                found.append(str(v))
-            found.extend(collect_hks(v))
+        for key, value in obj.items():
+            if key.lower() == "hks" and isinstance(value, (str, int)):
+                found.append(str(value))
+            found.extend(collect_hks(value))
     elif isinstance(obj, list):
-        for v in obj:
-            found.extend(collect_hks(v))
+        for value in obj:
+            found.extend(collect_hks(value))
     return found
 
+def describe(label, code, data):
+    if not isinstance(data, dict):
+        print(f"{label}: HTTP {code}; respuesta JSON no válida")
+        return
+    # No imprimir el objeto entry: puede contener parámetros de autenticación.
+    print(
+        f"{label}: HTTP {code}; status={data.get('status')}; "
+        f"msg={str(data.get('msg', ''))[:240]!r}; "
+        f"errors={str(data.get('errors', ''))[:500]!r}; "
+        f"response_type={type(data.get('response')).__name__}"
+    )
+
 def main():
-    s = requests.Session()
+    session = requests.Session()
     candidates = list(SEEDS)
+
     for version in ("v5.94", "v5.93"):
         for hks in SEEDS[:2]:
             params = COMMON | {"api_version": version, "HKS": hks}
-            code, data, body = request_json(s, "user/startheaderinfo", params)
+            code, data = request_json(session, "user/startheaderinfo", params)
             candidates.extend(collect_hks(data))
-            print(f"startheaderinfo {version}: HTTP {code}; status={data.get('status')}; keys={list(data)[:8]}; body={body[:180]}")
+            describe(f"startheaderinfo {version}", code, data)
+
     now = datetime.now(ZoneInfo("America/Lima")).replace(minute=0, second=0, microsecond=0)
     epg_window = {
         "node_id": "54907", "quantity": "139", "epg_version": "641312",
         "date_from": now.strftime("%Y%m%d%H%M%S"),
         "date_to": (now + timedelta(hours=24)).strftime("%Y%m%d%H%M%S"),
     }
+
     seen = set()
     for version in ("v5.94", "v5.93"):
         for hks in candidates:
@@ -62,13 +76,16 @@ def main():
                 continue
             seen.add(hks)
             params = COMMON | epg_window | {"api_version": version, "HKS": hks}
-            code, data, body = request_json(s, "epg/channel", params)
-            status = data.get("status")
-            channels = data.get("response", {}).get("channels", [])
-            print(f"EPG {version}: HTTP {code}; status={status}; channels={len(channels)}; body={body[:180]}")
+            code, data = request_json(session, "epg/channel", params)
+            response = data.get("response") if isinstance(data, dict) else None
+            channels = response.get("channels", []) if isinstance(response, dict) else []
+            status = data.get("status") if isinstance(data, dict) else None
+            describe(f"EPG {version}", code, data)
+            print(f"EPG result: channels={len(channels)}")
             if code == 200 and status == 0 and channels:
                 print("SUCCESS: EPG endpoint returned channels.")
                 return
+
     raise SystemExit("No tested authentication variant returned EPG channels.")
 
 if __name__ == "__main__":
