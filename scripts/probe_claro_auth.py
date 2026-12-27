@@ -92,33 +92,45 @@ def main():
     }
     session_hks = ""
     bootstrap = {}
+    print(f"WEB COOKIES: {sorted(session.cookies.keys())}")
+    bootstrap_variants = []
+    for version in ("v5.6", "v5.93", "v5.94"):
+        for hks_value in ("", "(0)", "shi6b05cee3cfd65"):
+            bootstrap_variants.append(start_params | {
+                "api_version": version, "HKS": hks_value,
+                "device_name": "Chrome", "crDomain": ORIGIN,
+            })
     for endpoint in (
         "https://apa-api-web.clarovideo.net/services/user/startheaderinfo",
         "https://mfwkweb-api.clarovideo.net/services/user/startheaderinfo",
     ):
-        try:
-            resp = session.get(endpoint, params=start_params, headers={
-                "User-Agent": UA, "Accept": "application/json",
-                "Origin": ORIGIN, "Referer": ORIGIN + "/peru/homeuser",
-            }, timeout=40)
+        for params in bootstrap_variants:
             try:
-                bootstrap = resp.json()
-            except ValueError:
-                bootstrap = {}
-            if not isinstance(bootstrap, dict):
-                bootstrap = {}
-            payload = bootstrap.get("response")
-            print(f"BOOTSTRAP {endpoint.split('/')[2]}: HTTP={resp.status_code}; "
-                  f"status={bootstrap.get('status')}; "
-                  f"errors={str(bootstrap.get('errors',''))[:180]!r}; "
-                  f"response_keys={list(payload.keys())[:20] if isinstance(payload,dict) else []}")
-            if isinstance(payload, dict):
-                session_hks = str(payload.get("session_stringvalue") or "")
-                if session_hks:
-                    print("SESSION HKS: obtenido dinámicamente")
-                    break
-        except requests.RequestException as exc:
-            print(f"BOOTSTRAP ERROR: {type(exc).__name__}")
+                resp = session.get(endpoint, params=params, headers={
+                    "User-Agent": UA, "Accept": "application/json",
+                    "Origin": ORIGIN, "Referer": ORIGIN + "/peru/homeuser",
+                }, timeout=25)
+                try:
+                    bootstrap = resp.json()
+                except ValueError:
+                    bootstrap = {}
+                if not isinstance(bootstrap, dict):
+                    bootstrap = {}
+                payload = bootstrap.get("response")
+                if resp.status_code != 400 or bootstrap.get("status") == 0:
+                    print(f"BOOTSTRAP {endpoint.split('/')[2]}: HTTP={resp.status_code}; "
+                          f"status={bootstrap.get('status')}; "
+                          f"errors={str(bootstrap.get('errors',''))[:180]!r}; "
+                          f"response_keys={list(payload.keys())[:20] if isinstance(payload,dict) else []}")
+                if isinstance(payload, dict):
+                    session_hks = str(payload.get("session_stringvalue") or "")
+                    if session_hks:
+                        print("SESSION HKS: obtenido dinámicamente")
+                        break
+            except requests.RequestException as exc:
+                print(f"BOOTSTRAP ERROR: {type(exc).__name__}")
+        if session_hks:
+            break
     now = datetime.now(ZoneInfo("America/Lima")).replace(minute=0, second=0, microsecond=0)
     start = now.strftime("%Y%m%d%H%M%S")
     finish = (now + timedelta(hours=24)).strftime("%Y%m%d%H%M%S")
