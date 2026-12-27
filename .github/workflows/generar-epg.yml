@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: "17 */3 * * *"
   push:
+    branches: [main]
+    paths:
+      - "scripts/generar_epg_claro.py"
+      - ".github/workflows/generar-epg.yml"
+  pull_request:
     paths:
       - "scripts/generar_epg_claro.py"
       - ".github/workflows/generar-epg.yml"
@@ -44,6 +49,7 @@ jobs:
           retention-days: 30
 
       - name: Sincronizar cambios concurrentes de main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
           STASHED=0
           if ! git diff --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
@@ -56,9 +62,10 @@ jobs:
           fi
 
       - name: Publicar XMLTV en el repositorio
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Actualizar EPG Claro Video de cuatro países"
-          file_pattern: "public/*.xml public/*.xml.gz"
+          file_pattern: "public/*.xml public/*.xml.gz public/validation.json"
           commit_user_name: "github-actions[bot]"
           commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
