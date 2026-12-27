@@ -1,92 +1,145 @@
 #!/usr/bin/env python3
-"""Read-only Claro Video API probe. Never prints authentication tokens."""
-from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
+"""Diagnóstico de Claro Video: clave web dinámica y API EPG por región.
+No imprime claves, cookies ni URLs con parámetros de autenticación.
+"""
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from urllib.parse import urljoin
+import re
+import sys
+
 import requests
 
-BASE = "https://mfwkweb-api.clarovideo.net/services"
-SEEDS = ["shi6b05cee3cfd65", "4nb186umaf9sfkiq2p1oakdeh6", "1", "(0)"]
-COMMON = {
-    "device_id": "web", "device_category": "web", "device_model": "web",
-    "device_type": "web", "device_so": "Chrome", "format": "json",
-    "device_manufacturer": "generic", "authpn": "webclient",
-    "authpt": "tfg1h3j4k6fd7", "region": "peru",
-}
+ORIGIN = "https://www.clarovideo.com"
+API = "https://mfwkweb-api.clarovideo.net/services/epg/channel"
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+      "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Referer": "https://www.clarovideo.com/peru/homeuser",
-    "Origin": "https://www.clarovideo.com",
+    "User-Agent": UA,
+    "Accept": "text/html,application/xhtml+xml,application/json,*/*",
+    "Origin": ORIGIN,
+    "Referer": ORIGIN + "/peru/homeuser",
 }
+KEY_RE = re.compile(r'authpt\s*[:=]\s*["\']([a-z0-9]{6,40})["\']', re.I)
 
-def request_json(session, endpoint, params):
-    response = session.get(f"{BASE}/{endpoint}", params=params, headers=HEADERS, timeout=35)
+
+class ScriptParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.srcs = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "script":
+            src = dict(attrs).get("src")
+            if src:
+                self.srcs.append(src)
+
+
+def get_app_key(session):
+    pages = [
+        ORIGIN + "/peru/homeuser",
+        ORIGIN + "/chile/homeuser",
+        ORIGIN + "/",
+    ]
+    seen_scripts = set()
+    for page_url in pages:
+        try:
+            page = session.get(page_url, headers=HEADERS, timeout=30)
+            print(f"WEB {page_url.rsplit('/', 1)[-1] or 'root'}: HTTP {page.status_code}; bytes={len(page.content)}")
+            if page.status_code != 200:
+                continue
+            parser = ScriptParser()
+            parser.feed(page.text)
+            # Prioriza bundles que suelen contener configuración común.
+            srcs = sorted(parser.srcs, key=lambda s: 0 if re.search(r"utils|cvlib|vendor|main", s, re.I) else 1)
+            for src in srcs[:40]:
+                script_url = urljoin(page.url, src)
+                if script_url in seen_scripts:
+                    continue
+                seen_scripts.add(script_url)
+                try:
+                    response = session.get(script_url, headers=HEADERS, timeout=30)
+                except requests.RequestException:
+                    continue
+                if response.status_code != 200:
+                    continue
+                match = KEY_RE.search(response.text)
+                if match:
+                    print(f"APP KEY: encontrada en bundle público; scripts examinados={len(seen_scripts)}")
+                    return match.group(1)
+        except requests.RequestException as exc:
+            print(f"WEB ERROR: {type(exc).__name__}")
+    raise RuntimeError("No se pudo extraer authpt de los bundles públicos de Claro")
+
+
+def inspect_payload(region, version, response):
     try:
         data = response.json()
     except ValueError:
         data = {}
-    return response.status_code, data
-
-def collect_hks(obj):
-    found = []
-    if isinstance(obj, dict):
-        for key, value in obj.items():
-            if key.lower() == "hks" and isinstance(value, (str, int)):
-                found.append(str(value))
-            found.extend(collect_hks(value))
-    elif isinstance(obj, list):
-        for value in obj:
-            found.extend(collect_hks(value))
-    return found
-
-def describe(label, code, data):
     if not isinstance(data, dict):
-        print(f"{label}: HTTP {code}; respuesta JSON no válida")
-        return
-    # No imprimir el objeto entry: puede contener parámetros de autenticación.
+        data = {}
+    msg = str(data.get("msg", ""))[:100]
+    errors = str(data.get("errors", ""))[:180]
+    payload = data.get("response")
+    channels = payload.get("channels", []) if isinstance(payload, dict) else []
+    event_count = sum(len(c.get("events") or []) for c in channels if isinstance(c, dict))
     print(
-        f"{label}: HTTP {code}; status={data.get('status')}; "
-        f"msg={str(data.get('msg', ''))[:240]!r}; "
-        f"errors={str(data.get('errors', ''))[:500]!r}; "
-        f"response_type={type(data.get('response')).__name__}"
+        f"API region={region} version={version}: HTTP {response.status_code}; "
+        f"status={data.get('status')}; msg={msg!r}; errors={errors!r}; "
+        f"channels={len(channels)}; events={event_count}; response={type(payload).__name__}"
     )
+    if channels:
+        sample = channels[0] if isinstance(channels[0], dict) else {}
+        print(f"SAMPLE: id={sample.get('id')}; name={str(sample.get('name',''))[:70]}; "
+              f"events={len(sample.get('events') or [])}")
+    return bool(response.status_code == 200 and data.get("status") == 0 and channels)
+
 
 def main():
     session = requests.Session()
-    candidates = list(SEEDS)
+    key = get_app_key(session)
+    now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
+    # Claro documenta/usa la fecha de inicio como hora local regional; la
+    # ventana comienza seis horas antes para no perder programas del día.
+    begin = now - timedelta(hours=6)
+    end = now + timedelta(hours=24)
 
-    for version in ("v5.94", "v5.93"):
-        for hks in SEEDS[:2]:
-            params = COMMON | {"api_version": version, "HKS": hks}
-            code, data = request_json(session, "user/startheaderinfo", params)
-            candidates.extend(collect_hks(data))
-            describe(f"startheaderinfo {version}", code, data)
-
-    now = datetime.now(ZoneInfo("America/Lima")).replace(minute=0, second=0, microsecond=0)
-    epg_window = {
-        "node_id": "54907", "quantity": "139", "epg_version": "641312",
-        "date_from": now.strftime("%Y%m%d%H%M%S"),
-        "date_to": (now + timedelta(hours=24)).strftime("%Y%m%d%H%M%S"),
+    # Reproducir el esquema del recolector público que sí consulta Claro:
+    # sin node_id ni epg_version (ambos no son necesarios para esta API).
+    base = {
+        "device_id": "web",
+        "device_category": "web",
+        "device_model": "web",
+        "device_type": "web",
+        "device_so": "Chrome",
+        "format": "json",
+        "device_manufacturer": "generic",
+        "authpn": "webclient",
+        "authpt": key,
+        "quantity": "2000",
+        "date_from": begin.strftime("%Y%m%d%H%M%S"),
+        "date_to": end.strftime("%Y%m%d%H%M%S"),
     }
+    success = False
+    for region in ("peru", "chile"):
+        for version in ("v5.93", "v5.94"):
+            params = base | {"region": region, "api_version": version}
+            try:
+                response = session.get(API, params=params, headers={
+                    "User-Agent": UA,
+                    "Accept": "application/json",
+                    "Referer": ORIGIN + f"/{region}/homeuser",
+                    "Origin": ORIGIN,
+                }, timeout=90)
+                success = inspect_payload(region, version, response) or success
+            except requests.RequestException as exc:
+                print(f"API region={region} version={version}: ERROR {type(exc).__name__}")
+    if success:
+        print("SUCCESS: Claro EPG API entregó canales y eventos.")
+        return
+    raise SystemExit("La clave dinámica se obtuvo, pero ninguna consulta regional entregó canales.")
 
-    seen = set()
-    for version in ("v5.94", "v5.93"):
-        for hks in candidates:
-            if hks in seen:
-                continue
-            seen.add(hks)
-            params = COMMON | epg_window | {"api_version": version, "HKS": hks}
-            code, data = request_json(session, "epg/channel", params)
-            response = data.get("response") if isinstance(data, dict) else None
-            channels = response.get("channels", []) if isinstance(response, dict) else []
-            status = data.get("status") if isinstance(data, dict) else None
-            describe(f"EPG {version}", code, data)
-            print(f"EPG result: channels={len(channels)}")
-            if code == 200 and status == 0 and channels:
-                print("SUCCESS: EPG endpoint returned channels.")
-                return
-
-    raise SystemExit("No tested authentication variant returned EPG channels.")
 
 if __name__ == "__main__":
     main()
