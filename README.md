@@ -35,4 +35,4 @@ Los horarios se construyen a partir de `unix_begin` y `unix_end` entregados por 
 
 ## Actualización
 
-GitHub Actions consulta las cuatro regiones cada tres horas y también permite ejecución manual. La publicación se realiza solo cuando las cuatro respuestas contienen canales y programas válidos.
+GitHub Actions consulta las cuatro regiones cada tres horas y también permite ejecución manual. Cada país se valida de forma independiente: si la fuente entrega canales y programas válidos, su guía se actualiza (`actualizado`); si falla o devuelve datos vacíos o inválidos, se recuperan únicamente sus canales y programas de la última guía consolidada válida, identificados por el prefijo `claro.<país>.` (`conservado`). Si no existe un respaldo válido para cualquiera de los países afectados, la generación se detiene sin publicar una guía incompleta. El archivo `public/validation.json` informa el estado por país. Las pruebas de Pull Request generan un artefacto, pero no publican ni modifican `main`.
