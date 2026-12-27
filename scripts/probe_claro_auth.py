@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Prueba de autenticación y parámetros EPG de Claro Video Perú."""
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
@@ -131,7 +131,7 @@ def main():
                 print(f"BOOTSTRAP ERROR: {type(exc).__name__}")
         if session_hks:
             break
-    now = datetime.now(ZoneInfo("America/Lima")).replace(minute=0, second=0, microsecond=0)
+    now = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=-5))).replace(minute=0, second=0, microsecond=0)
     start = now.strftime("%Y%m%d%H%M%S")
     finish = (now + timedelta(hours=24)).strftime("%Y%m%d%H%M%S")
     common = {
@@ -173,15 +173,20 @@ def main():
         ("legacy-html5-dynamic-key", legacy_base | {"authpt": key, "HKS": "(0)"}),
     ])
     ok = False
+    endpoints = (
+        API,
+        "https://apa-api-web.clarovideo.net/services/epg/channel",
+    )
     for name, params in tests:
-        try:
-            response = session.get(API, params=params, headers={
-                "User-Agent": UA, "Accept": "application/json",
-                "Origin": ORIGIN, "Referer": ORIGIN + "/peru/homeuser",
-            }, timeout=90)
-            ok = report(name, response) or ok
-        except requests.RequestException as exc:
-            print(f"{name}: ERROR {type(exc).__name__}")
+        for endpoint in endpoints:
+            try:
+                response = session.get(endpoint, params=params, headers={
+                    "User-Agent": UA, "Accept": "application/json",
+                    "Origin": ORIGIN, "Referer": ORIGIN + "/peru/homeuser",
+                }, timeout=60)
+                ok = report(f"{name} host={endpoint.split('/')[2]}", response) or ok
+            except requests.RequestException as exc:
+                print(f"{name} host={endpoint.split('/')[2]}: ERROR {type(exc).__name__}")
     if ok:
         print("SUCCESS: EPG Peru entregó canales y eventos.")
         return
