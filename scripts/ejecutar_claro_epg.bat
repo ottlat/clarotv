@@ -1,5 +1,6 @@
 @echo off
 chcp 65001 >nul
+cd /d "%~dp0"
 title Claro Video Peru - Generador EPG
 python --version >nul 2>&1
 if errorlevel 1 (
