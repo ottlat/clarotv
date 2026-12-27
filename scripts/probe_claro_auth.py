@@ -483,7 +483,7 @@ def main():
         print(f"EPGSHARE RESPONSE: HTTP={share.status_code}; type={share.headers.get('Content-Type')}; "
               f"encoding={share.headers.get('Content-Encoding')}; bytes={len(share_raw)}; "
               f"sample={share_raw[:120]!r}")
-        if share_raw.startswith(b"\\x1f\\x8b"):
+        if share_raw[:2] == bytes((31, 139)):
             share_raw = gzip.decompress(share_raw)
         share_guide = ET.fromstring(share_raw)
         def norm_share(value):
