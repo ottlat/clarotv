@@ -103,6 +103,22 @@ def main():
                                if k not in ("date_from", "date_to")} |
                               {"quantity": "2000", "date_from": start, "date_to": finish}),
     ]
+    # Variante histórica usada por recolectores comunitarios para EPG Perú.
+    legacy_base = {
+        "device_id": "web", "device_category": "web", "device_model": "html5",
+        "device_type": "html5", "device_so": "Chrome",
+        "device_manufacturer": "windows", "format": "json",
+        "authpn": "html5player", "authpt": "ad5565dfgsftr",
+        "region": "peru", "api_version": "v5.93",
+        "dateTimeShift": "false", "date_from": start, "date_to": finish,
+        "quantity": "150",
+    }
+    tests.extend([
+        ("legacy-html5-HKS0", legacy_base | {"HKS": "(0)"}),
+        ("legacy-html5-no-HKS", legacy_base),
+        ("legacy-html5-v590", legacy_base | {"api_version": "v5.90", "HKS": "(0)"}),
+        ("legacy-html5-dynamic-key", legacy_base | {"authpt": key, "HKS": "(0)"}),
+    ])
     ok = False
     for name, params in tests:
         try:
