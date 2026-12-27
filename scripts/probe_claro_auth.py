@@ -80,6 +80,45 @@ def report(label, response):
 def main():
     session = requests.Session()
     key = get_key(session)
+    # El portal clásico inicia sesión anónima en apa-api-web y recibe un HKS
+    # de sesión. El HKS fijo de ejemplos antiguos no sustituye este paso.
+    php_hks = session.cookies.get("PHPSESSID", "")
+    start_params = {
+        "device_id": "web", "device_category": "web",
+        "device_manufacturer": "generic", "device_model": "web",
+        "device_type": "web", "api_version": "v5.6",
+        "authpn": "webclient", "authpt": "tfg1h3j4k6fd7",
+        "format": "json", "HKS": php_hks,
+    }
+    session_hks = ""
+    bootstrap = {}
+    for endpoint in (
+        "https://apa-api-web.clarovideo.net/services/user/startheaderinfo",
+        "https://mfwkweb-api.clarovideo.net/services/user/startheaderinfo",
+    ):
+        try:
+            resp = session.get(endpoint, params=start_params, headers={
+                "User-Agent": UA, "Accept": "application/json",
+                "Origin": ORIGIN, "Referer": ORIGIN + "/peru/homeuser",
+            }, timeout=40)
+            try:
+                bootstrap = resp.json()
+            except ValueError:
+                bootstrap = {}
+            if not isinstance(bootstrap, dict):
+                bootstrap = {}
+            payload = bootstrap.get("response")
+            print(f"BOOTSTRAP {endpoint.split('/')[2]}: HTTP={resp.status_code}; "
+                  f"status={bootstrap.get('status')}; "
+                  f"errors={str(bootstrap.get('errors',''))[:180]!r}; "
+                  f"response_keys={list(payload.keys())[:20] if isinstance(payload,dict) else []}")
+            if isinstance(payload, dict):
+                session_hks = str(payload.get("session_stringvalue") or "")
+                if session_hks:
+                    print("SESSION HKS: obtenido dinámicamente")
+                    break
+        except requests.RequestException as exc:
+            print(f"BOOTSTRAP ERROR: {type(exc).__name__}")
     now = datetime.now(ZoneInfo("America/Lima")).replace(minute=0, second=0, microsecond=0)
     start = now.strftime("%Y%m%d%H%M%S")
     finish = (now + timedelta(hours=24)).strftime("%Y%m%d%H%M%S")
@@ -90,6 +129,8 @@ def main():
         "authpt": key, "api_version": "v5.93", "region": "peru",
         "date_from": start, "date_to": finish,
     }
+    if session_hks:
+        common["HKS"] = session_hks
     tests = [
         ("original-HKS", common | {"node_id": "54907", "quantity": "139",
                                    "epg_version": "641312", "HKS": "shi6b05cee3cfd65"}),
