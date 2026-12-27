@@ -535,6 +535,52 @@ def main():
     except Exception as exc:
         print(f"EPGSHARE: ERROR {type(exc).__name__}: {str(exc)[:160]}")
 
+    # Última alternativa pública: Open-EPG Perú.
+    print("\\n=== CONTROL OPEN-EPG PERÚ ===")
+    try:
+        opened = session.get("https://www.open-epg.com/files/peru.xml.gz",
+                             headers={"User-Agent": UA, "Accept": "application/gzip"},
+                             timeout=90)
+        opened.raise_for_status()
+        open_raw = opened.content
+        if open_raw[:2] == bytes((31, 139)):
+            open_raw = gzip.decompress(open_raw)
+        open_guide = ET.fromstring(open_raw)
+        open_aliases = {}
+        for channel in open_guide.findall("channel"):
+            cid = channel.get("id") or ""
+            display = [node.text for node in channel.findall("display-name") if node.text]
+            aliases = display + [cid.split(".")[0].replace("_", " ")]
+            for alias in aliases:
+                normalized = norm_share(alias)
+                if normalized:
+                    open_aliases[normalized] = cid
+                    open_aliases[re.sub(r"\\s+(PE|PERU)$", "", normalized)] = cid
+        open_programmes = open_guide.findall("programme")
+        open_by_id = {}
+        for programme in open_programmes:
+            open_by_id.setdefault(programme.get("channel"), []).append(programme)
+        open_by_name = {alias: open_by_id.get(cid, []) for alias, cid in open_aliases.items()}
+        open_names = open_exact = open_titles = 0
+        for sample_name, expected_events in PERU_SAMPLE_EVENTS.items():
+            candidates = open_by_name.get(norm_share(sample_name), [])
+            if candidates:
+                open_names += 1
+            for begin, finish, title in expected_events:
+                for programme in candidates:
+                    if norm_share(programme.findtext("title") or "") != norm_share(title):
+                        continue
+                    open_titles += 1
+                    if (share_epoch(programme.get("start")) == begin and
+                            share_epoch(programme.get("stop")) == finish):
+                        open_exact += 1
+                        break
+        print(f"OPEN-EPG: HTTP={opened.status_code}; canales={len(open_by_id)}; "
+              f"programas={len(open_programmes)}; nombres coincidentes={open_names}/139; "
+              f"eventos exactos={open_exact}/139; mismo título={open_titles}/139")
+    except Exception as exc:
+        print(f"OPEN-EPG: ERROR {type(exc).__name__}: {str(exc)[:160]}")
+
     raise SystemExit("No se obtuvo programación peruana con las variantes probadas.")
 
 
