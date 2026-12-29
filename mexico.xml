@@ -208,34 +208,6 @@
     <display-name>FOX ONE 8</display-name>
     <display-name>Claro Video México</display-name>
   </channel>
-  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="claro.mx.24h">
-    <title>La Tarde En 24h</title>
-    <desc>informativo en directo de noticias entrevistas y reportajes con dedicación especial a la economía, internacional, cultura y deporte</desc>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229182700 +0000" channel="claro.mx.24h">
-    <title>Noticias 24 H</title>
-    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
-  </programme>
-  <programme start="20261229182700 +0000" stop="20261229185800 +0000" channel="claro.mx.24h">
-    <title>Noticias 24 H</title>
-    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
-  </programme>
-  <programme start="20261229185800 +0000" stop="20261229195000 +0000" channel="claro.mx.24h">
-    <title>Telediario 2</title>
-    <desc>programa de noticias diarias nacionales e internacionales en directo</desc>
-  </programme>
-  <programme start="20261229195000 +0000" stop="20261229200000 +0000" channel="claro.mx.24h">
-    <title>Teledeporte 2</title>
-    <desc>actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="claro.mx.24h">
-    <title>Noticias 24 H</title>
-    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="claro.mx.24h">
-    <title>Noticias 24 H</title>
-    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
-  </programme>
   <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="claro.mx.24h">
     <title>Noticias 24 H</title>
     <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
@@ -344,29 +316,33 @@
     <title>Noticias 24 H</title>
     <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
   </programme>
-  <programme start="20261229143200 +0000" stop="20261229183600 +0000" channel="claro.mx.antena.3.internacional.hd">
-    <title>Espejo Público</title>
-    <desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década.</desc>
+  <programme start="20261230150000 +0000" stop="20261230180000 +0000" channel="claro.mx.24h">
+    <title>La Tarde En 24h</title>
+    <desc>informativo en directo de noticias entrevistas y reportajes con dedicación especial a la economía, internacional, cultura y deporte</desc>
   </programme>
-  <programme start="20261229183600 +0000" stop="20261229183900 +0000" channel="claro.mx.antena.3.internacional.hd">
-    <title>Tu Tiempo Con Roberto Brasero</title>
-    <desc>Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.</desc>
+  <programme start="20261230180000 +0000" stop="20261230182700 +0000" channel="claro.mx.24h">
+    <title>Noticias 24 H</title>
+    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
   </programme>
-  <programme start="20261229183900 +0000" stop="20261229190700 +0000" channel="claro.mx.antena.3.internacional.hd">
-    <title>Cocina Abierta De Karlos Arguiñano</title>
-    <desc>Karlos Arguiñano elabora en esta ocasión un postre muy fácil de preparar y en el que es conveniente utilizar un chocolate de calidad y buenos frutos secos: Bocado de avellanas y chocolate riquísimos!</desc>
+  <programme start="20261230182700 +0000" stop="20261230185800 +0000" channel="claro.mx.24h">
+    <title>Noticias 24 H</title>
+    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
   </programme>
-  <programme start="20261229190700 +0000" stop="20261229200500 +0000" channel="claro.mx.antena.3.internacional.hd">
-    <title>Pasapalabra</title>
-    <desc>Programa en el que dos concursantes intentan acumular segundos en varios desafíos de palabras, que servirán para tener más tiempo para contestar a todas las definiciones de la prueba final, llamada El Rosco.</desc>
+  <programme start="20261230185800 +0000" stop="20261230195000 +0000" channel="claro.mx.24h">
+    <title>Telediario 2</title>
+    <desc>programa de noticias diarias nacionales e internacionales en directo</desc>
   </programme>
-  <programme start="20261229200500 +0000" stop="20261229203700 +0000" channel="claro.mx.antena.3.internacional.hd">
-    <title>Noticias</title>
-    <desc>Antena 3 Noticias es el programa informativo de Antena 3 que lleva en emisión desde que la cadena comenzó sus emisiones regulares en 1990.</desc>
+  <programme start="20261230195000 +0000" stop="20261230200000 +0000" channel="claro.mx.24h">
+    <title>Teledeporte 2</title>
+    <desc>actualidad deportiva diaria nacional e internacional.</desc>
   </programme>
-  <programme start="20261229203700 +0000" stop="20261229204000 +0000" channel="claro.mx.antena.3.internacional.hd">
-    <title>Deportes</title>
-    <desc>El mundo de la decoración en todos sus aspectos, diseño de interiores, manualidades y jardinería.</desc>
+  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="claro.mx.24h">
+    <title>Noticias 24 H</title>
+    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="claro.mx.24h">
+    <title>Noticias 24 H</title>
+    <desc>información continua 24 horas nacional e internacional, 366 dias al año</desc>
   </programme>
   <programme start="20261229204000 +0000" stop="20261229220700 +0000" channel="claro.mx.antena.3.internacional.hd">
     <title>Y Ahora Sonsoles</title>
@@ -420,25 +396,29 @@
     <title>Espejo Público</title>
     <desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década.</desc>
   </programme>
-  <programme start="20261229133000 +0000" stop="20261229164900 +0000" channel="claro.mx.atres.series.hd">
-    <title>Pop Up Aquí No Hay Quién Viva</title>
-    <desc>Espacio en el que, gracias a bocadillos de los personajes de la ficción, el espectador puede obtener información adicional de la serie Aquí no hay quien viva.</desc>
+  <programme start="20261230183200 +0000" stop="20261230183400 +0000" channel="claro.mx.antena.3.internacional.hd">
+    <title>Tu Tiempo Con Roberto Brasero</title>
+    <desc>Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.</desc>
   </programme>
-  <programme start="20261229164900 +0000" stop="20261229174600 +0000" channel="claro.mx.atres.series.hd">
-    <title>Solo Confía</title>
-    <desc>Sol lleva desde niña vendiendo cosas y cantando en el coro de la iglesia, pero oculta un secreto a sus padres: en los años 2000 fue un fenómeno del baile funk. Enfrentada con dificultades económicas con su familia, acaba volviendo al escenario.</desc>
+  <programme start="20261230183400 +0000" stop="20261230190400 +0000" channel="claro.mx.antena.3.internacional.hd">
+    <title>Cocina Abierta De Karlos Arguiñano</title>
+    <desc>Karlos Arguiñano elabora en esta ocasión un postre muy fácil de preparar y en el que es conveniente utilizar un chocolate de calidad y buenos frutos secos: Bocado de avellanas y chocolate riquísimos!</desc>
   </programme>
-  <programme start="20261229174600 +0000" stop="20261229191600 +0000" channel="claro.mx.atres.series.hd">
-    <title>Gran Hotel</title>
-    <desc>En España, en 1905, un hombre consigue trabajo como camarero en el Gran Hotel para investigar la extraña desaparición de su hermana. Lo que desconoce es que en su camino está a punto de cruzarse con su gran amor.</desc>
+  <programme start="20261230190400 +0000" stop="20261230200500 +0000" channel="claro.mx.antena.3.internacional.hd">
+    <title>Pasapalabra</title>
+    <desc>Programa en el que dos concursantes intentan acumular segundos en varios desafíos de palabras, que servirán para tener más tiempo para contestar a todas las definiciones de la prueba final, llamada El Rosco.</desc>
   </programme>
-  <programme start="20261229191600 +0000" stop="20261229194700 +0000" channel="claro.mx.atres.series.hd">
-    <title>Más De Series</title>
-    <desc>Programa de producción propia de Atreseries que muestra curiosidades sobre las series de Atresmedia, el rodaje, los personajes.</desc>
+  <programme start="20261230200500 +0000" stop="20261230203700 +0000" channel="claro.mx.antena.3.internacional.hd">
+    <title>Noticias</title>
+    <desc>Antena 3 Noticias es el programa informativo de Antena 3 que lleva en emisión desde que la cadena comenzó sus emisiones regulares en 1990.</desc>
   </programme>
-  <programme start="20261229194700 +0000" stop="20261229204200 +0000" channel="claro.mx.atres.series.hd">
-    <title>Sol Naciente</title>
-    <desc>La historia del amor imposible que surge entre Alice y Mario, y la de sus familias, ambas inmigrantes.</desc>
+  <programme start="20261230203700 +0000" stop="20261230204100 +0000" channel="claro.mx.antena.3.internacional.hd">
+    <title>Deportes</title>
+    <desc>El mundo de la decoración en todos sus aspectos, diseño de interiores, manualidades y jardinería.</desc>
+  </programme>
+  <programme start="20261230204100 +0000" stop="20261230220300 +0000" channel="claro.mx.antena.3.internacional.hd">
+    <title>Y Ahora Sonsoles</title>
+    <desc>Programa de actualidad en directo presentado por Sonsoles Ónega. Contará con los mejores invitados y colaboradores en plató para comentar las noticias y sucesos más relevantes de cada día.</desc>
   </programme>
   <programme start="20261229204200 +0000" stop="20261229215000 +0000" channel="claro.mx.atres.series.hd">
     <title>Amar Es Para Siempre</title>
@@ -504,21 +484,25 @@
     <title>Pop Up Aquí No Hay Quién Viva</title>
     <desc>Espacio en el que, gracias a bocadillos de los personajes de la ficción, el espectador puede obtener información adicional de la serie Aquí no hay quien viva.</desc>
   </programme>
-  <programme start="20261229134000 +0000" stop="20261229150500 +0000" channel="claro.mx.atrescine.hd">
-    <title>Tramontana</title>
-    <desc>En el siglo XIII, la desolación y la miseria lleva a los habitantes de un poblado de los Pirineos a emigrar a Burriana, en Valencia, región considerada como la Tierra Prometida. Durante el viaje, el amor, el odio y los sufrimientos pondrán en peligro la llegada a tan ansiado destino. Al mismo tiempo, se verán envueltos en la guerra que ha emprendido el rey Jaime I para reconquistar estas tierras en poder de los musulmanes. Llegar al final del viaje será toda una odisea.</desc>
+  <programme start="20261230170000 +0000" stop="20261230175700 +0000" channel="claro.mx.atres.series.hd">
+    <title>Solo Confía</title>
+    <desc>Sol lleva desde niña vendiendo cosas y cantando en el coro de la iglesia, pero oculta un secreto a sus padres: en los años 2000 fue un fenómeno del baile funk. Enfrentada con dificultades económicas con su familia, acaba volviendo al escenario.</desc>
   </programme>
-  <programme start="20261229150500 +0000" stop="20261229164500 +0000" channel="claro.mx.atrescine.hd">
-    <title>Blanca Por Fuera Y Rosa Por Dentro</title>
-    <desc>Ramiro se pasa el día discutiendo con Blanca, su mujer. Desesperado, le cuenta a un amigo cuánto le gustaría que su mujer tuviera el mismo carácter de su difunta hermana Rosa. Un día, Blanca sufre un accidente y, al recuperarse, se desarrolla en ella la personalidad de Rosa. El sueño de Ramiro se ha cumplido. Su mujer es Blanca por fuera y Rosa por dentro. Pero este cambio le va a suponer muchos quebraderos de cabeza.</desc>
+  <programme start="20261230175700 +0000" stop="20261230185900 +0000" channel="claro.mx.atres.series.hd">
+    <title>Física O Química Nueva Generación</title>
+    <desc>En el Zurbarán, un grupo de adolescentes se unen tras la pérdida de una alumna. Confrontan sus diferencias, descubrirán el amor, las ganas de vivir y su verdadera esencia.</desc>
   </programme>
-  <programme start="20261229164500 +0000" stop="20261229184500 +0000" channel="claro.mx.atrescine.hd">
-    <title>El Prado De Las Estrellas</title>
-    <desc>Para mí, la vida tiene aspecto de fábula es algo legendario, no sólo historia y datos concretos, dice el gran poeta Claudio Rodríguez. Así se nos presenta esta narración: Como una leyenda por donde circulan determinados personajes, gente que quiere vivir su propia vida sin entregarse al desánimo, ni a las brillantes apariencias que ofrece el presente, ni a la melancolía. Libran sus pequeñas batallas con humildad pero con resolución e inteligencia. EL PRADO DE LAS ESTRELLAS toma el nombre de los recuerdos infantiles de un hombre llamado Alfonso que tiene un papel protagonista en la historia. Cincuenta y algunos años más tarde, con aquellos recuerdos casi olvidados, nuestro Alfonso vive jubilado en su casa de siempre, en un pueblo grande situado entre un mar violento y las últimas estribaciones de la cordillera que se adivina hacia el sur, por encima de las nubes.</desc>
+  <programme start="20261230185900 +0000" stop="20261230193400 +0000" channel="claro.mx.atres.series.hd">
+    <title>Más De Series</title>
+    <desc>Programa de producción propia de Atreseries que muestra curiosidades sobre las series de Atresmedia, el rodaje, los personajes.</desc>
   </programme>
-  <programme start="20261229184500 +0000" stop="20261229202000 +0000" channel="claro.mx.atrescine.hd">
-    <title>Una Palabra Tuya</title>
-    <desc>UNA PALABRA TUYA es el retrato de Rosario y Milagros, de dos vidas corrientes que tras años de tropiezos, ilusión, miedo y realidades, han dado forma al temor de no merecer ser felices. En compañía de Morsa, las dos amigas recorren dos trayectorias vitales: una hacia la nada más cruel, desde una actitud alegre y vitalista, y la otra hacia un futuro expectante desde una vida redimida y en medio el perdón.</desc>
+  <programme start="20261230193400 +0000" stop="20261230203000 +0000" channel="claro.mx.atres.series.hd">
+    <title>Sol Naciente</title>
+    <desc>La historia del amor imposible que surge entre Alice y Mario, y la de sus familias, ambas inmigrantes.</desc>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230213700 +0000" channel="claro.mx.atres.series.hd">
+    <title>Amar Es Para Siempre</title>
+    <desc>Las historias de los personajes se desenvuelven en una época histórica para España muy significativa, ya que es el fin de la dictadura del General Franco y es un nuevo comienzo de crecimiento positivo para España.</desc>
   </programme>
   <programme start="20261229202000 +0000" stop="20261229215500 +0000" channel="claro.mx.atrescine.hd">
     <title>Atraco A Las Tres Y Media</title>
@@ -564,25 +548,21 @@
     <title>Nacidas Para Sufrir</title>
     <desc>Flora, de 72 años, es una solterona de un pequeño pueblo que siempre se ha consagrado al cuidado de sus familiares más ancianos. Su única hermana murió muy joven y le dejó tres sobrinas huerfanitas de las que también tuvo que ocuparse. Las tres sobrinas crecieron y se fueron del pueblo y ahora Flora está asustada porque llega el momento en que tendrán que cuidar de ella y teme que la lleven a la residencia donde trabaja una de ellas. Su única salvación es Purita, una joven que ha estado ayudándola en los últimos años a cuidar de sus ancianos parientes, y que es la única con la que se siente en familia.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="claro.mx.canal.claro">
-    <title>La Verdad</title>
-    <desc>Ep.32. Celal entra en pánico cuando Zeli desaparece, para luego sentirse abrumado de alivio cuando ella regresa viva y hablando de nuevo. Mientras Mahur se recupera y Sava espera su regreso, la lucha de Celal está lejos de terminar.</desc>
+  <programme start="20261230154000 +0000" stop="20261230171500 +0000" channel="claro.mx.atrescine.hd">
+    <title>La Graduada</title>
+    <desc>Tras el fallecimiento de su tía Ágata, Benita Lina Morgan se ve liberada de las ataduras y prejuicios de la vida provinciana. Cuando abandona el pueblo para irse a Madrid, lo hace con la intención de divertirse y encontrar el amor. Compra ropa en las mejores boutiques, adquiere un descapotable y se aloja en un apartamento de lujo. Conoce a diferentes tipos, con los que vive situaciones grotescas o hilarantes, pero siempre decepcionantes. Hasta que aparece Carlos y se enamora de él pero su pasado será un problema.</desc>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229170900 +0000" channel="claro.mx.canal.claro">
-    <title>Don Matteo</title>
-    <desc>T6 -Ep.15. Terence Hill interpreta a Don Matteo, quien continúa resolviendo crímenes en Gubbio, Italia, usando su intuición, humor y una mezcla de misterio y comedia.</desc>
+  <programme start="20261230171500 +0000" stop="20261230185500 +0000" channel="claro.mx.atrescine.hd">
+    <title>Hijos Del Viento</title>
+    <desc>En el marco de la conquista de México por los españoles, Rodrigo, un náufrago español se enamora de Tizcuitl, la joven y bella azteca hija de Nezuhual, rey de Tlacopan, poderoso súbdito del emperador Moctezuma.</desc>
   </programme>
-  <programme start="20261229170900 +0000" stop="20261229173000 +0000" channel="claro.mx.canal.claro">
-    <title>Recomendaciones En Corto</title>
-    <desc>Ep.35. Recomendaciones en corto</desc>
+  <programme start="20261230185500 +0000" stop="20261230204000 +0000" channel="claro.mx.atrescine.hd">
+    <title>El Rey Del Río</title>
+    <desc>César y Fernando, desde su infancia, han vivido como hermanos. Han luchado muchas veces a contracorriente, como hace el Rey del río, que es el salmón. Se han hecho mayores y sus diferentes personalidades se han definido unos es y será un oportunista otro es y será un fracasado.</desc>
   </programme>
-  <programme start="20261229173000 +0000" stop="20261229190000 +0000" channel="claro.mx.canal.claro">
-    <title>El Hombre Inocente</title>
-    <desc>T1 -Ep.16. Traicionado por la mujer por la que lo sacrificó todo, Maru decide vengarse a través de Eungi, la fría heredera de un poderoso conglomerado. Pero cuando sus deseos y planes se entrelazan, la línea entre el amor y la venganza se difumina, arrastrando a los tres a una espiral de ambición, traición y emociones imposibles.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="claro.mx.canal.claro">
-    <title>La Colombiana</title>
-    <desc>Ep.37. Ángela llega de Colombia a Chile en busca de un futuro mejor, pero a su nuevo vecino no le gustan los inmigrantes. Sin embargo, ella le ayuda a recuperar a su exesposa, quien va a casarse con un exitoso empresario, a cambio de que él cuide a su hijo.</desc>
+  <programme start="20261230204000 +0000" stop="20261230222000 +0000" channel="claro.mx.atrescine.hd">
+    <title>Luces De Bohemia</title>
+    <desc>En una casa vacía de su familia, Ramón, un poeta, recuerda el último día en la vida de su maestro: la última vez que salió con su amigo don Latino de Hispalis, su conversación con un ministro y su cena con Rubén Darío.</desc>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="claro.mx.canal.claro">
     <title>Entrenando Al Corazón</title>
@@ -648,13 +628,29 @@
     <title>Fit For Life</title>
     <desc>Ep.187. Este programa te invita a llevar tu cuerpo a nuevos límites a través de rutinas desafiantes que te harán descubrir tu verdadero potencial físico y mental. Cada ejercicio se convierte en una experiencia única y transformadora de la mano de nuestros conductores, un equipo de coaches expertos.</desc>
   </programme>
-  <programme start="20261229130000 +0000" stop="20261229200000 +0000" channel="claro.mx.canal.iberoamericano">
-    <title>Verano Divertido</title>
-    <desc>Verano Divertido.</desc>
+  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="claro.mx.canal.claro">
+    <title>La Verdad</title>
+    <desc>Ep.33. La familia Türel se prepara para el cumpleaños de Mahur y disfruta brevemente de una sensación de calma. Pero bajo la celebración, viejos dolores, tensiones ocultas y los últimos planes de Sava amenazan con romper la frágil paz.</desc>
   </programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="claro.mx.canal.iberoamericano">
-    <title>La UNAM Responde</title>
-    <desc>Programa de TV UNAM.</desc>
+  <programme start="20261230160000 +0000" stop="20261230170900 +0000" channel="claro.mx.canal.claro">
+    <title>Don Matteo</title>
+    <desc>T6 -Ep.16. Terence Hill interpreta a Don Matteo, quien continúa resolviendo crímenes en Gubbio, Italia, usando su intuición, humor y una mezcla de misterio y comedia.</desc>
+  </programme>
+  <programme start="20261230170900 +0000" stop="20261230173000 +0000" channel="claro.mx.canal.claro">
+    <title>Recomendaciones En Corto</title>
+    <desc>Ep.35. Recomendaciones en corto</desc>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230190000 +0000" channel="claro.mx.canal.claro">
+    <title>El Hombre Inocente</title>
+    <desc>T1 -Ep.17. Traicionado por la mujer por la que lo sacrificó todo, Maru decide vengarse a través de Eungi, la fría heredera de un poderoso conglomerado. Pero cuando sus deseos y planes se entrelazan, la línea entre el amor y la venganza se difumina, arrastrando a los tres a una espiral de ambición, traición y emociones imposibles.</desc>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="claro.mx.canal.claro">
+    <title>La Colombiana</title>
+    <desc>Ep.38. Ángela llega de Colombia a Chile en busca de un futuro mejor, pero a su nuevo vecino no le gustan los inmigrantes. Sin embargo, ella le ayuda a recuperar a su exesposa, quien va a casarse con un exitoso empresario, a cambio de que él cuide a su hijo.</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="claro.mx.canal.claro">
+    <title>Proyecto Bebé</title>
+    <desc>Cassandra, una editora de revista soltera y ambiciosa, y Chris, un futbolista despreocupado, deben cuidar del bebé de sus mejores amigos mientras organizan su primer cumpleaños. A pesar de sus diferencias y un comienzo difícil, descubren que tienen habilidades inesperadas para cuidar niños y que sus vidas pueden tomar caminos diferentes.</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="claro.mx.canal.iberoamericano">
     <title>Noticiero Científico Y Cultural Iberoamericano</title>
@@ -716,117 +712,9 @@
     <title>Verano Divertido</title>
     <desc>Verano Divertido.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229150800 +0000" channel="claro.mx.clan">
-    <title>Mironins</title>
-    <desc>Ep.1: Una Escalera Para Blu. Tres gotitas de pintura - Ro, Blu y Low - se han escapado de una de las pinturas de Joan Miró. Ahora que han conseguido salir del almacén oscuro y aburrido en el que se encontraban, pueden irse a vivir junto a las demás obras en el museo. Cada tarde, cuando el museo cierra las puertas, los Mironins intentan instalarse en el interior de alguna de las obras de arte en exposición. En el proceso, Ro, Blu y Low vivirán un montón de aventuras divertidas y trepidantes y tendrán que sortear dificultades inesperadas y superar obstáculos causados por elementos externos imprevisiblesy por los líos en los que se meten ellos solitos!</desc>
-  </programme>
-  <programme start="20261229150800 +0000" stop="20261229151600 +0000" channel="claro.mx.clan">
-    <title>Mironins</title>
-    <desc>Ep.2: Ro, Artista De Circo. Tres gotitas de pintura - Ro, Blu y Low - se han escapado de una de las pinturas de Joan Miró. Ahora que han conseguido salir del almacén oscuro y aburrido en el que se encontraban, pueden irse a vivir junto a las demás obras en el museo. Cada tarde, cuando el museo cierra las puertas, los Mironins intentan instalarse en el interior de alguna de las obras de arte en exposición. En el proceso, Ro, Blu y Low vivirán un montón de aventuras divertidas y trepidantes y tendrán que sortear dificultades inesperadas y superar obstáculos causados por elementos externos imprevisiblesy por los líos en los que se meten ellos solitos!</desc>
-  </programme>
-  <programme start="20261229151600 +0000" stop="20261229153000 +0000" channel="claro.mx.clan">
-    <title>Invention Story</title>
-    <desc>T2 -Ep.17: Un Hipo Que Da Miedo. Serie animada de comedia y ciencia para niños sobre Kit, un zorro inventor que transforma la vida en Carrot Town.</desc>
-  </programme>
-  <programme start="20261229153000 +0000" stop="20261229154300 +0000" channel="claro.mx.clan">
-    <title>Invention Story</title>
-    <desc>T2 -Ep.18: El Reemplazo. Serie animada de comedia y ciencia para niños sobre Kit, un zorro inventor que transforma la vida en Carrot Town.</desc>
-  </programme>
-  <programme start="20261229154300 +0000" stop="20261229155400 +0000" channel="claro.mx.clan">
-    <title>Moster Loving Maniacs</title>
-    <desc>Ep.16: La Puerta Número 3 - Parte 2. Tres hermanos son entrenados como cazadores de monstruos por su duro y anciano abuelo. Solo hay un problema. Estos chicos son grandes fans del terror y adoran todo tipo de monstruos, y siempre encuentran la manera de salvarlos.</desc>
-  </programme>
-  <programme start="20261229155400 +0000" stop="20261229160800 +0000" channel="claro.mx.clan">
-    <title>Bernard</title>
-    <desc>T3 -Ep.31: Tiro Con Arco. Karate. Padel. Periodista Deportivo. Únete a Bernard, el oso polar sin pelaje, mientras abandona su frío hogar para viajar por el mundo, jugar muchos deportes y embarcarse en locas aventuras.</desc>
-  </programme>
-  <programme start="20261229160800 +0000" stop="20261229162200 +0000" channel="claro.mx.clan">
-    <title>Bernard</title>
-    <desc>T3 -Ep.32: Marcha. Automovilismo. Ajedrez. Goalball. Únete a Bernard, el oso polar sin pelaje, mientras abandona su frío hogar para viajar por el mundo, jugar muchos deportes y embarcarse en locas aventuras.</desc>
-  </programme>
-  <programme start="20261229162200 +0000" stop="20261229165100 +0000" channel="claro.mx.clan">
-    <title>Big Band Clan</title>
-    <desc>T2 -Ep.331: El Dia De La Directora. Las aventuras de cuatro niños en la hora extra matinal que comparten antes de entrar a clase con un loco maestro que les quiere mostrar las maravillas de la ciencia.</desc>
-  </programme>
-  <programme start="20261229165100 +0000" stop="20261229170300 +0000" channel="claro.mx.clan">
-    <title>Pumpkin Reports A Casa</title>
-    <desc>Ep.25: El Espía Que Me Aborreció. Programación infantil.</desc>
-  </programme>
-  <programme start="20261229170300 +0000" stop="20261229171600 +0000" channel="claro.mx.clan">
-    <title>Monstruos Y Piratas</title>
-    <desc>Ep.8: La Venganza De Espadon. Cuentos de piratas para niños de preescolar.</desc>
-  </programme>
-  <programme start="20261229171600 +0000" stop="20261229172100 +0000" channel="claro.mx.clan">
-    <title>Cleo</title>
-    <desc>T1 -Ep.9: Los Braquets De Cleo. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos.</desc>
-  </programme>
-  <programme start="20261229172100 +0000" stop="20261229172700 +0000" channel="claro.mx.clan">
-    <title>Cleo</title>
-    <desc>T1 -Ep.10: El Gorrito De Pelayo. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos.</desc>
-  </programme>
-  <programme start="20261229172700 +0000" stop="20261229173500 +0000" channel="claro.mx.clan">
-    <title>Tutu</title>
-    <desc>T1 -Ep.10: Vamos A Contar Mentiras. Aventurero, divertido y, sobre todo, curioso. Así es Tutu, un pequeño canguro motorizado al que le encanta jugar y explorar el mundo con sus amigos Rafa, una jirafa en patines, Nina, una pulga inquieta y divertida y Linda, una ovejita que vive pegada a su Tablet. Con un poco de imaginación y ayuda de los mayores, Fante, un elefante gentleman, y Tupa, una abuelita cariñosa y algo gruñona, Tutu y sus amigos resuelven cada día un nuevo problema.</desc>
-  </programme>
-  <programme start="20261229173500 +0000" stop="20261229174300 +0000" channel="claro.mx.clan">
-    <title>Momonsters</title>
-    <desc>T1 -Ep.9: Veo Veo. Los Momonsters Haha, Hehe, Hihi, Hoho y Huhu quieren ser los mejores amigos de los niños pero.. Dónde se aprende a ser el mejor amigo de un niño? En la Academia Momonsters! Cada día un niño o niña diferente les mostrará qué es lo que más le gusta del mundo: jugar al escondite, decorar unos cupcakes, jugar al fútbol, bailar el hulahoop, leer un cómic.. Después les tocará a los Momonsters demostrar que son capaces de hacerlo ellos mismos.</desc>
-  </programme>
-  <programme start="20261229174300 +0000" stop="20261229175100 +0000" channel="claro.mx.clan">
-    <title>Momonsters</title>
-    <desc>T1 -Ep.10: Escondite. Los Momonsters Haha, Hehe, Hihi, Hoho y Huhu quieren ser los mejores amigos de los niños pero.. Dónde se aprende a ser el mejor amigo de un niño? En la Academia Momonsters! Cada día un niño o niña diferente les mostrará qué es lo que más le gusta del mundo: jugar al escondite, decorar unos cupcakes, jugar al fútbol, bailar el hulahoop, leer un cómic.. Después les tocará a los Momonsters demostrar que son capaces de hacerlo ellos mismos.</desc>
-  </programme>
-  <programme start="20261229175100 +0000" stop="20261229180000 +0000" channel="claro.mx.clan">
-    <title>Suckers</title>
-    <desc>Ep.22. Travis, Constantine, Kawaii, Panda 8 y Mc Speaker son algunos de los Suckers, pequeños y divertidos juguetes que se esconden en la parte trasera de los coches y viven muchas aventuras.</desc>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229182500 +0000" channel="claro.mx.clan">
-    <title>David El Gnomo</title>
-    <desc>Ep.12: La Pequeña Bruja. Una serie que lleva a los niños al mundo de los pequeños gnomos, amantes de la naturaleza y que viven divertidas aventuras. Un viaje por el mundo para aprender cómo respetar los secretos de la naturaleza siguiendo los sabios consejos de David.</desc>
-  </programme>
-  <programme start="20261229182500 +0000" stop="20261229183900 +0000" channel="claro.mx.clan">
-    <title>Kemy</title>
-    <desc>Ep.25: Constelaciones. Kemy es un simpático y curioso dinosaurio que junto a sus amigos vivirá aventuras que les ayudarán a responder diferentes preguntas.</desc>
-  </programme>
-  <programme start="20261229183900 +0000" stop="20261229185400 +0000" channel="claro.mx.clan">
-    <title>Kemy</title>
-    <desc>Ep.26: Coyo No Se Encuentra Bien. Kemy es un simpático y curioso dinosaurio que junto a sus amigos vivirá aventuras que les ayudarán a responder diferentes preguntas.</desc>
-  </programme>
-  <programme start="20261229185400 +0000" stop="20261229192400 +0000" channel="claro.mx.clan">
-    <title>Aprendemos En Clan</title>
-    <desc>T1 -Ep.2: Animales. Aprendemos en Clan es un formato esencialmente educativo, tipo contenedor, con una duración de 30 minutos y que está basado en programas temáticos que abordan transversalmente las distintas asignaturas, pudiendo cubrir distintos niveles de aprendizaje y conocimiento, conjugando piezas puramente educativas con momentos de puro entretenimiento.</desc>
-  </programme>
-  <programme start="20261229192400 +0000" stop="20261229193600 +0000" channel="claro.mx.clan">
-    <title>Bat Pat</title>
-    <desc>T1 -Ep.39: Un Baile Fantasmal. Las aventuras de Bat Pat y sus amigos Martín, Leo y Rebecca Silver.</desc>
-  </programme>
-  <programme start="20261229193600 +0000" stop="20261229194800 +0000" channel="claro.mx.clan">
-    <title>Bat Pat</title>
-    <desc>T1 -Ep.40: La Reina De Los Monos. Las aventuras de Bat Pat y sus amigos Martín, Leo y Rebecca Silver.</desc>
-  </programme>
-  <programme start="20261229194800 +0000" stop="20261229200100 +0000" channel="claro.mx.clan">
-    <title>Bat Pat</title>
-    <desc>T1 -Ep.41: Mme: Mejores Murcielamigos Eternos. Las aventuras de Bat Pat y sus amigos Martín, Leo y Rebecca Silver.</desc>
-  </programme>
-  <programme start="20261229200100 +0000" stop="20261229201200 +0000" channel="claro.mx.clan">
-    <title>Polinópolis</title>
-    <desc>Ep.9: Galletas. Milo vive en Polinópolis, un pueblo habitado por criaturas fantásticas y surrealistas. Junto a sus amigos, enfrenta dilemas cotidianos como hacer amigos, superar miedos o entender el mundo adulto, todo con un toque absurdo y divertido.</desc>
-  </programme>
-  <programme start="20261229201200 +0000" stop="20261229202300 +0000" channel="claro.mx.clan">
-    <title>Polinópolis</title>
-    <desc>Ep.10: Subidón De Azúcar. Milo vive en Polinópolis, un pueblo habitado por criaturas fantásticas y surrealistas. Junto a sus amigos, enfrenta dilemas cotidianos como hacer amigos, superar miedos o entender el mundo adulto, todo con un toque absurdo y divertido.</desc>
-  </programme>
-  <programme start="20261229202300 +0000" stop="20261229203500 +0000" channel="claro.mx.clan">
-    <title>Yoko</title>
-    <desc>T2 -Ep.54: Las Abejas. Un grupo de amigos se reúne y juega cada día en un parque para vivir fantásticas aventuras. Un ser mágico llamado Yoko ayuda a los pequeños a cumplir sus fantasías. Los niños viajan a muchos lugares increíbles.</desc>
-  </programme>
-  <programme start="20261229203500 +0000" stop="20261229204700 +0000" channel="claro.mx.clan">
-    <title>Yoko</title>
-    <desc>T2 -Ep.55: El Rescate. Un grupo de amigos se reúne y juega cada día en un parque para vivir fantásticas aventuras. Un ser mágico llamado Yoko ayuda a los pequeños a cumplir sus fantasías. Los niños viajan a muchos lugares increíbles.</desc>
-  </programme>
-  <programme start="20261229204700 +0000" stop="20261229205800 +0000" channel="claro.mx.clan">
-    <title>Lunnis De Leyenda</title>
-    <desc>T2 -Ep.15: Maria Pita. Lucrecia vuelve a Clan acompañada de Lucho, Lublú, Lupita y Lulila, para explicar grandes epopeyas históricas a través de cuentos animados.</desc>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="claro.mx.canal.iberoamericano">
+    <title>La UNAM Responde</title>
+    <desc>Programa de TV UNAM.</desc>
   </programme>
   <programme start="20261229205800 +0000" stop="20261229210500 +0000" channel="claro.mx.clan">
     <title>Mironins</title>
@@ -1176,21 +1064,121 @@
     <title>Mironins</title>
     <desc>Ep.3: Low Y El Gallo Que No Calla. Tres gotitas de pintura - Ro, Blu y Low - se han escapado de una de las pinturas de Joan Miró. Ahora que han conseguido salir del almacén oscuro y aburrido en el que se encontraban, pueden irse a vivir junto a las demás obras en el museo. Cada tarde, cuando el museo cierra las puertas, los Mironins intentan instalarse en el interior de alguna de las obras de arte en exposición. En el proceso, Ro, Blu y Low vivirán un montón de aventuras divertidas y trepidantes y tendrán que sortear dificultades inesperadas y superar obstáculos causados por elementos externos imprevisiblesy por los líos en los que se meten ellos solitos!</desc>
   </programme>
-  <programme start="20261229143000 +0000" stop="20261229163000 +0000" channel="claro.mx.claro.cinema">
-    <title>Prefiero A Tu Papá</title>
-    <desc>Anita y Ricardo son una pareja que se dedica a la vida del espectáculo, tienen dos hijos, el padre se niega a que se casen ya que dice ser muy joven para ser abuelo y hará todo lo posible para quitarles las novias al hacerlas actrices.</desc>
+  <programme start="20261230150500 +0000" stop="20261230151300 +0000" channel="claro.mx.clan">
+    <title>Mironins</title>
+    <desc>Ep.4: Blu En Las Islas Remotas. Tres gotitas de pintura - Ro, Blu y Low - se han escapado de una de las pinturas de Joan Miró. Ahora que han conseguido salir del almacén oscuro y aburrido en el que se encontraban, pueden irse a vivir junto a las demás obras en el museo. Cada tarde, cuando el museo cierra las puertas, los Mironins intentan instalarse en el interior de alguna de las obras de arte en exposición. En el proceso, Ro, Blu y Low vivirán un montón de aventuras divertidas y trepidantes y tendrán que sortear dificultades inesperadas y superar obstáculos causados por elementos externos imprevisiblesy por los líos en los que se meten ellos solitos!</desc>
   </programme>
-  <programme start="20261229163000 +0000" stop="20261229183000 +0000" channel="claro.mx.claro.cinema">
-    <title>La Máscara De Carne</title>
-    <desc>Luego de vivir en una casa de citas, le hacen creer a Luz María que es libre. Su pareja esconde joyas robadas en una de sus maletas y ella no sabe. Se encuentra con Raúl y se casa con él. Sufren un accidente de auto que les cambia la vida.</desc>
+  <programme start="20261230151300 +0000" stop="20261230152600 +0000" channel="claro.mx.clan">
+    <title>Invention Story</title>
+    <desc>T2 -Ep.19: Súper Es Un Superingenio. Serie animada de comedia y ciencia para niños sobre Kit, un zorro inventor que transforma la vida en Carrot Town.</desc>
   </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="claro.mx.claro.cinema">
-    <title>El Sonógrafo</title>
-    <desc>Ep.11. Un homenaje a los clásicos programas de radio que hicieron historia a través de un recorrido musical de las piezas de nuestro cine.</desc>
+  <programme start="20261230152600 +0000" stop="20261230154000 +0000" channel="claro.mx.clan">
+    <title>Invention Story</title>
+    <desc>T2 -Ep.20: Mi Liebre Es Mejor Que La Tuya. Serie animada de comedia y ciencia para niños sobre Kit, un zorro inventor que transforma la vida en Carrot Town.</desc>
   </programme>
-  <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="claro.mx.claro.cinema">
-    <title>Mi Niño, Mi Caballo Y Yo</title>
-    <desc>Una monja consigue un caballo en una apuesta, un niño se escapa cada noche del orfanato contiguo al convento para ver al caballo su único amigo. La monja se preocupa por la tristeza de este y decide buscar a su padre, que lo abandono de pequeño para poder seguir con su carrera artística.</desc>
+  <programme start="20261230154000 +0000" stop="20261230155200 +0000" channel="claro.mx.clan">
+    <title>Moster Loving Maniacs</title>
+    <desc>Ep.17: Operación Bromácula. Tres hermanos son entrenados como cazadores de monstruos por su duro y anciano abuelo. Solo hay un problema. Estos chicos son grandes fans del terror y adoran todo tipo de monstruos, y siempre encuentran la manera de salvarlos.</desc>
+  </programme>
+  <programme start="20261230155200 +0000" stop="20261230160500 +0000" channel="claro.mx.clan">
+    <title>Bernard</title>
+    <desc>T3 -Ep.33: Baloncesto. Fútbol Sala. Triatlón. Salto De Altura. Únete a Bernard, el oso polar sin pelaje, mientras abandona su frío hogar para viajar por el mundo, jugar muchos deportes y embarcarse en locas aventuras.</desc>
+  </programme>
+  <programme start="20261230160500 +0000" stop="20261230162000 +0000" channel="claro.mx.clan">
+    <title>Bernard</title>
+    <desc>T3 -Ep.34: Doma Clásica. Gimnasia Artística. Maratón 3. Rugby. Únete a Bernard, el oso polar sin pelaje, mientras abandona su frío hogar para viajar por el mundo, jugar muchos deportes y embarcarse en locas aventuras.</desc>
+  </programme>
+  <programme start="20261230162000 +0000" stop="20261230164500 +0000" channel="claro.mx.clan">
+    <title>Big Band Clan</title>
+    <desc>T2 -Ep.332: Sorpresa!!. Las aventuras de cuatro niños en la hora extra matinal que comparten antes de entrar a clase con un loco maestro que les quiere mostrar las maravillas de la ciencia.</desc>
+  </programme>
+  <programme start="20261230164500 +0000" stop="20261230165600 +0000" channel="claro.mx.clan">
+    <title>Pumpkin Reports A Casa</title>
+    <desc>Ep.26: Una Navidad Kemi. Programación infantil.</desc>
+  </programme>
+  <programme start="20261230165600 +0000" stop="20261230170800 +0000" channel="claro.mx.clan">
+    <title>Monstruos Y Piratas</title>
+    <desc>Ep.9: Prisioneros De Los Bula Bula. Cuentos de piratas para niños de preescolar.</desc>
+  </programme>
+  <programme start="20261230170800 +0000" stop="20261230171400 +0000" channel="claro.mx.clan">
+    <title>Cleo</title>
+    <desc>T1 -Ep.11: La Dentadura De La Abuela. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos.</desc>
+  </programme>
+  <programme start="20261230171400 +0000" stop="20261230172000 +0000" channel="claro.mx.clan">
+    <title>Cleo</title>
+    <desc>T1 -Ep.12: Por Fin Me Entienden. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos. Cleo quiere conseguir unas gafas de colores tan bonitas como las de su amiga Irma; cree que con ellas comprenderá mejor el mundo. Hará nuevos amigos, que le enseñarán otras maneras de ver, sentir y percibir, y emprenderá un viaje que ampliará su mirada ayudándole a ver las viejas cosas con nuevos ojos.</desc>
+  </programme>
+  <programme start="20261230172000 +0000" stop="20261230172800 +0000" channel="claro.mx.clan">
+    <title>Tutu</title>
+    <desc>T1 -Ep.11: Eco Eco. Aventurero, divertido y, sobre todo, curioso. Así es Tutu, un pequeño canguro motorizado al que le encanta jugar y explorar el mundo con sus amigos Rafa, una jirafa en patines, Nina, una pulga inquieta y divertida y Linda, una ovejita que vive pegada a su Tablet. Con un poco de imaginación y ayuda de los mayores, Fante, un elefante gentleman, y Tupa, una abuelita cariñosa y algo gruñona, Tutu y sus amigos resuelven cada día un nuevo problema.</desc>
+  </programme>
+  <programme start="20261230172800 +0000" stop="20261230173500 +0000" channel="claro.mx.clan">
+    <title>Momonsters</title>
+    <desc>T1 -Ep.11: Tobogán. Los Momonsters Haha, Hehe, Hihi, Hoho y Huhu quieren ser los mejores amigos de los niños pero.. Dónde se aprende a ser el mejor amigo de un niño? En la Academia Momonsters! Cada día un niño o niña diferente les mostrará qué es lo que más le gusta del mundo: jugar al escondite, decorar unos cupcakes, jugar al fútbol, bailar el hulahoop, leer un cómic.. Después les tocará a los Momonsters demostrar que son capaces de hacerlo ellos mismos.</desc>
+  </programme>
+  <programme start="20261230173500 +0000" stop="20261230174300 +0000" channel="claro.mx.clan">
+    <title>Momonsters</title>
+    <desc>T1 -Ep.12: Hulahoop. Los Momonsters Haha, Hehe, Hihi, Hoho y Huhu quieren ser los mejores amigos de los niños pero.. Dónde se aprende a ser el mejor amigo de un niño? En la Academia Momonsters! Cada día un niño o niña diferente les mostrará qué es lo que más le gusta del mundo: jugar al escondite, decorar unos cupcakes, jugar al fútbol, bailar el hulahoop, leer un cómic.. Después les tocará a los Momonsters demostrar que son capaces de hacerlo ellos mismos.</desc>
+  </programme>
+  <programme start="20261230174300 +0000" stop="20261230175100 +0000" channel="claro.mx.clan">
+    <title>Suckers</title>
+    <desc>Ep.23. Travis, Constantine, Kawaii, Panda 8 y Mc Speaker son algunos de los Suckers, pequeños y divertidos juguetes que se esconden en la parte trasera de los coches y viven muchas aventuras.</desc>
+  </programme>
+  <programme start="20261230175100 +0000" stop="20261230180000 +0000" channel="claro.mx.clan">
+    <title>Suckers</title>
+    <desc>Ep.24. Travis, Constantine, Kawaii, Panda 8 y Mc Speaker son algunos de los Suckers, pequeños y divertidos juguetes que se esconden en la parte trasera de los coches y viven muchas aventuras.</desc>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230182600 +0000" channel="claro.mx.clan">
+    <title>David El Gnomo</title>
+    <desc>Ep.13: Los Papamoscas. Una serie que lleva a los niños al mundo de los pequeños gnomos, amantes de la naturaleza y que viven divertidas aventuras. Un viaje por el mundo para aprender cómo respetar los secretos de la naturaleza siguiendo los sabios consejos de David.</desc>
+  </programme>
+  <programme start="20261230182600 +0000" stop="20261230184000 +0000" channel="claro.mx.clan">
+    <title>Kemy</title>
+    <desc>Ep.27: La Búsqueda Del Tesoro. Kemy es un simpático y curioso dinosaurio que junto a sus amigos vivirá aventuras que les ayudarán a responder diferentes preguntas.</desc>
+  </programme>
+  <programme start="20261230184000 +0000" stop="20261230185500 +0000" channel="claro.mx.clan">
+    <title>Kemy</title>
+    <desc>Ep.28: Los Truenos Dan Miedo. Kemy es un simpático y curioso dinosaurio que junto a sus amigos vivirá aventuras que les ayudarán a responder diferentes preguntas.</desc>
+  </programme>
+  <programme start="20261230185500 +0000" stop="20261230192400 +0000" channel="claro.mx.clan">
+    <title>Aprendemos En Clan</title>
+    <desc>T1 -Ep.3: Satélites. Aprendemos en Clan es un formato esencialmente educativo, tipo contenedor, con una duración de 30 minutos y que está basado en programas temáticos que abordan transversalmente las distintas asignaturas, pudiendo cubrir distintos niveles de aprendizaje y conocimiento, conjugando piezas puramente educativas con momentos de puro entretenimiento.</desc>
+  </programme>
+  <programme start="20261230192400 +0000" stop="20261230193600 +0000" channel="claro.mx.clan">
+    <title>Bat Pat</title>
+    <desc>T1 -Ep.42: El Ruc Eterno. Las aventuras de Bat Pat y sus amigos Martín, Leo y Rebecca Silver.</desc>
+  </programme>
+  <programme start="20261230193600 +0000" stop="20261230194800 +0000" channel="claro.mx.clan">
+    <title>Bat Pat</title>
+    <desc>T1 -Ep.43: Pies En Polvorosa. Las aventuras de Bat Pat y sus amigos Martín, Leo y Rebecca Silver.</desc>
+  </programme>
+  <programme start="20261230194800 +0000" stop="20261230200100 +0000" channel="claro.mx.clan">
+    <title>Bat Pat</title>
+    <desc>T1 -Ep.44: Cosas De Postres. Las aventuras de Bat Pat y sus amigos Martín, Leo y Rebecca Silver.</desc>
+  </programme>
+  <programme start="20261230200100 +0000" stop="20261230201200 +0000" channel="claro.mx.clan">
+    <title>Polinópolis</title>
+    <desc>Ep.11: La Banda. Milo vive en Polinópolis, un pueblo habitado por criaturas fantásticas y surrealistas. Junto a sus amigos, enfrenta dilemas cotidianos como hacer amigos, superar miedos o entender el mundo adulto, todo con un toque absurdo y divertido.</desc>
+  </programme>
+  <programme start="20261230201200 +0000" stop="20261230202300 +0000" channel="claro.mx.clan">
+    <title>Polinópolis</title>
+    <desc>Ep.12: El Torneo. Milo vive en Polinópolis, un pueblo habitado por criaturas fantásticas y surrealistas. Junto a sus amigos, enfrenta dilemas cotidianos como hacer amigos, superar miedos o entender el mundo adulto, todo con un toque absurdo y divertido.</desc>
+  </programme>
+  <programme start="20261230202300 +0000" stop="20261230203600 +0000" channel="claro.mx.clan">
+    <title>Yoko</title>
+    <desc>T2 -Ep.56: A Gusto. Un grupo de amigos se reúne y juega cada día en un parque para vivir fantásticas aventuras. Un ser mágico llamado Yoko ayuda a los pequeños a cumplir sus fantasías. Los niños viajan a muchos lugares increíbles.</desc>
+  </programme>
+  <programme start="20261230203600 +0000" stop="20261230204800 +0000" channel="claro.mx.clan">
+    <title>Yoko</title>
+    <desc>T2 -Ep.57: Correo Urgente. Un grupo de amigos se reúne y juega cada día en un parque para vivir fantásticas aventuras. Un ser mágico llamado Yoko ayuda a los pequeños a cumplir sus fantasías. Los niños viajan a muchos lugares increíbles.</desc>
+  </programme>
+  <programme start="20261230204800 +0000" stop="20261230205800 +0000" channel="claro.mx.clan">
+    <title>Lunnis De Leyenda</title>
+    <desc>T2 -Ep.16: El Dragon Del Patriarca. Lucrecia vuelve a Clan acompañada de Lucho, Lublú, Lupita y Lulila, para explicar grandes epopeyas históricas a través de cuentos animados.</desc>
+  </programme>
+  <programme start="20261230205800 +0000" stop="20261230210600 +0000" channel="claro.mx.clan">
+    <title>Mironins</title>
+    <desc>Ep.5: Los Caballos De Ro. Tres gotitas de pintura - Ro, Blu y Low - se han escapado de una de las pinturas de Joan Miró. Ahora que han conseguido salir del almacén oscuro y aburrido en el que se encontraban, pueden irse a vivir junto a las demás obras en el museo. Cada tarde, cuando el museo cierra las puertas, los Mironins intentan instalarse en el interior de alguna de las obras de arte en exposición. En el proceso, Ro, Blu y Low vivirán un montón de aventuras divertidas y trepidantes y tendrán que sortear dificultades inesperadas y superar obstáculos causados por elementos externos imprevisiblesy por los líos en los que se meten ellos solitos!</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.cinema">
     <title>Prefiero A Tu Papá</title>
@@ -1236,25 +1224,25 @@
     <title>Caperucita Y Sus Tres Amigos</title>
     <desc>La esposa del jefe de los gitanos cura de una picadura de serpiente a la abuelita de Caperucita, quien es raptada por los gitanos para que forme parte su espectáculo, por lo que el lobo y el zorrillo la rescatan.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports">
-    <title>Peloteando</title>
-    <desc>Lo mejor del deporte a nivel internacional lo trae para ti Claro Sports.</desc>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="claro.mx.claro.cinema">
+    <title>La Sonrisa De La Virgen</title>
+    <desc>Marita vive con su abuela y Anselmo el ayudante, ambos tienen gran devoción por La Virgen de Guadalupe y asisten diariamente al cerro del Tepeyac, hasta que un día ocurre un gran milagro.</desc>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="claro.mx.claro.sports">
-    <title>Alvaro Fidalgo</title>
-    <desc>Un Documental Íntimo y exclusivosobre la vida de Álvaro Fidalgo, desde su infancia en un pequeño pueblo de Asturias hasta convertirse en uno de los máximos referentes del Club América. Una historia contada por su familia, sus entrenadores y por él mismo.</desc>
+  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="claro.mx.claro.cinema">
+    <title>Caperucita Y Sus Tres Amigos</title>
+    <desc>La esposa del jefe de los gitanos cura de una picadura de serpiente a la abuelita de Caperucita, quien es raptada por los gitanos para que forme parte su espectáculo, por lo que el lobo y el zorrillo la rescatan.</desc>
   </programme>
-  <programme start="20261229173000 +0000" stop="20261229193000 +0000" channel="claro.mx.claro.sports">
-    <title>Fc Porto Vs Nacional - Liga Portugal</title>
-    <desc>La liga portuguesa es reconocida como una de las más competitivas del mundo. Al haber producido a algunos de los mejores futbolistas del planeta, la competición goza de gran renombre entre los aficionados al fútbol. Cada temporada, 18 equipos compiten por el campeonato nacional y por la clasificación para las competiciones internacionales de clubes de la UEFA.</desc>
+  <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="claro.mx.claro.cinema">
+    <title>Palabra De Cine</title>
+    <desc>T1 -Ep.17: Rafael Inclán. Entrevista a diversas personas relacionadas con el medio del cine.</desc>
   </programme>
-  <programme start="20261229193000 +0000" stop="20261229203000 +0000" channel="claro.mx.claro.sports">
-    <title>Deportes En Claro</title>
-    <desc>Los hechos deportivos más importantes de la jornada.</desc>
+  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="claro.mx.claro.cinema">
+    <title>El Fistol Del Diablo I</title>
+    <desc>Luis quien ha sufrido varias decepciones, invoca al Diablo para que lo ayude, éste le da un fistol para mejorar su suerte en el amor; sin embargo, el fistol probará ser un arma de doble filo que también traerá consigo caos.</desc>
   </programme>
-  <programme start="20261229203000 +0000" stop="20261229204000 +0000" channel="claro.mx.claro.sports">
-    <title>Filler Tna</title>
-    <desc>Total Nonstop Action Wrestling es una empresa de lucha libre profesional estadounidense fundada en Nashville, Tennessee. Sigue las transmisiones en Claro Sports.</desc>
+  <programme start="20261230203000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.cinema">
+    <title>Píntame Angelitos Blancos Mi Color Me Condena</title>
+    <desc>Ana Luisa se casa con Don Joaquín, quién pose una gran fortuna y es el padre de María Cristina, a quien Maria Luisa trata mal. Sin embargo, cuando se descubre que María Luisa tiene un amante todo empieza a cambiar.</desc>
   </programme>
   <programme start="20261229204000 +0000" stop="20261229224000 +0000" channel="claro.mx.claro.sports">
     <title>Benfica Vs Sporting Cp - Liga Portugal</title>
@@ -1304,9 +1292,21 @@
     <title>Manchester City Vs Inter De Milan - Futbol Partido Amistoso</title>
     <desc>Futbol Partidos Amistosos 2026.</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa">
-    <title>Claro Sports UEFA</title>
-    <desc>ProgramaciónClaro Sports UEFA</desc>
+  <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="claro.mx.claro.sports">
+    <title>Peloteando</title>
+    <desc>Lo mejor del deporte a nivel internacional lo trae para ti Claro Sports.</desc>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="claro.mx.claro.sports">
+    <title>Jupiter Vs La - TGL</title>
+    <desc>La TGL presentada por SoFi es una liga profesional de golf por equipos bajo techo indoor, fundada por Tiger Woods y Rory McIlroy a través de TMRW Sports en asociación con el PGA Tour. Combina la tradición del golf con tecnología avanzada y un formato ágil diseñado para transmisiones nocturnas en horario estelar prime-time.</desc>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230200000 +0000" channel="claro.mx.claro.sports">
+    <title>Benfica Vs Sporting Cp - Liga Portugal</title>
+    <desc>La liga portuguesa es reconocida como una de las más competitivas del mundo. Al haber producido a algunos de los mejores futbolistas del planeta, la competición goza de gran renombre entre los aficionados al fútbol. Cada temporada, 18 equipos compiten por el campeonato nacional y por la clasificación para las competiciones internacionales de clubes de la UEFA.</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="claro.mx.claro.sports">
+    <title>Deportes En Claro</title>
+    <desc>Los hechos deportivos más importantes de la jornada.</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa">
     <title>Claro Sports UEFA</title>
@@ -1324,9 +1324,9 @@
     <title>Claro Sports UEFA</title>
     <desc>ProgramaciónClaro Sports UEFA</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.2">
-    <title>Claro Sports UEFA 2</title>
-    <desc>ProgramaciónClaro Sports UEFA 2</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa">
+    <title>Claro Sports UEFA</title>
+    <desc>ProgramaciónClaro Sports UEFA</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.2">
     <title>Claro Sports UEFA 2</title>
@@ -1344,9 +1344,9 @@
     <title>Claro Sports UEFA 2</title>
     <desc>ProgramaciónClaro Sports UEFA 2</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.3">
-    <title>Claro Sports UEFA 3</title>
-    <desc>ProgramaciónClaro Sports UEFA 3</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.2">
+    <title>Claro Sports UEFA 2</title>
+    <desc>ProgramaciónClaro Sports UEFA 2</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.3">
     <title>Claro Sports UEFA 3</title>
@@ -1364,9 +1364,9 @@
     <title>Claro Sports UEFA 3</title>
     <desc>ProgramaciónClaro Sports UEFA 3</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.4">
-    <title>Claro Sports UEFA 4</title>
-    <desc>ProgramaciónClaro Sports UEFA 4</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.3">
+    <title>Claro Sports UEFA 3</title>
+    <desc>ProgramaciónClaro Sports UEFA 3</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.4">
     <title>Claro Sports UEFA 4</title>
@@ -1384,9 +1384,9 @@
     <title>Claro Sports UEFA 4</title>
     <desc>ProgramaciónClaro Sports UEFA 4</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.5">
-    <title>Claro Sports UEFA 5</title>
-    <desc>ProgramaciónClaro Sports UEFA 5</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.4">
+    <title>Claro Sports UEFA 4</title>
+    <desc>ProgramaciónClaro Sports UEFA 4</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.5">
     <title>Claro Sports UEFA 5</title>
@@ -1404,9 +1404,9 @@
     <title>Claro Sports UEFA 5</title>
     <desc>ProgramaciónClaro Sports UEFA 5</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.6">
-    <title>Claro Sports UEFA 6</title>
-    <desc>ProgramaciónClaro Sports UEFA 6</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.5">
+    <title>Claro Sports UEFA 5</title>
+    <desc>ProgramaciónClaro Sports UEFA 5</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.6">
     <title>Claro Sports UEFA 6</title>
@@ -1424,9 +1424,9 @@
     <title>Claro Sports UEFA 6</title>
     <desc>ProgramaciónClaro Sports UEFA 6</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.7">
-    <title>Claro Sports UEFA 7</title>
-    <desc>ProgramaciónClaro Sports UEFA 7</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.6">
+    <title>Claro Sports UEFA 6</title>
+    <desc>ProgramaciónClaro Sports UEFA 6</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.7">
     <title>Claro Sports UEFA 7</title>
@@ -1444,9 +1444,9 @@
     <title>Claro Sports UEFA 7</title>
     <desc>ProgramaciónClaro Sports UEFA 7</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.8">
-    <title>Claro Sports UEFA 8</title>
-    <desc>ProgramaciónClaro Sports UEFA 8</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.7">
+    <title>Claro Sports UEFA 7</title>
+    <desc>ProgramaciónClaro Sports UEFA 7</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.8">
     <title>Claro Sports UEFA 8</title>
@@ -1464,9 +1464,9 @@
     <title>Claro Sports UEFA 8</title>
     <desc>ProgramaciónClaro Sports UEFA 8</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.claro.sports.uefa.9">
-    <title>Claro Sports UEFA 9</title>
-    <desc>ProgramaciónClaro Sports UEFA 9</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.8">
+    <title>Claro Sports UEFA 8</title>
+    <desc>ProgramaciónClaro Sports UEFA 8</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.claro.sports.uefa.9">
     <title>Claro Sports UEFA 9</title>
@@ -1484,29 +1484,9 @@
     <title>Claro Sports UEFA 9</title>
     <desc>ProgramaciónClaro Sports UEFA 9</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="claro.mx.concert.channel">
-    <title>U2 - From The Sky Down</title>
-    <desc>U2 is releasing the documentary From The Sky Down, twenty years after the release of the Achtung Baby album. The film is based on the bands return to that time and tries to understand how the work was born.</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229183000 +0000" channel="claro.mx.concert.channel">
-    <title>Memory Lane</title>
-    <desc>T5 -Ep.2: Michael Kiwanuka. This series dives into unforgettable live sets from the Montreux Jazz Festival. What began in 1967 as a small jazz gathering has grown into a two-week celebration of music in all its forms, drawing hundreds of thousands to the shores of Lake Geneva each year.</desc>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="claro.mx.concert.channel">
-    <title>Video Killed The Radio Star</title>
-    <desc>T8 -Ep.9: Snowpatrol. Video Killed The Radio Star is a music documentary series that explores the stories behind some of the most iconic music videos, revealing how artists and directors turned songs into unforgettable visual experiences.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="claro.mx.concert.channel">
-    <title>Life In Six Strings With Kylie Olsson</title>
-    <desc>Ep.8: Phil Collen. El guitarrista de Def Leppard reflexiona sobre su evolución como músico y su pasión por el instrumento que lo llevó al estrellato.</desc>
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261229203000 +0000" channel="claro.mx.concert.channel">
-    <title>Lauryn Hill - Austin City Limits</title>
-    <desc>Enjoy a career-spanning performance by RnB icon Ms. Lauryn Hill in a rare television appearance. The Grammy-winning singer and songwriter performs a set of solo hits, new songs and Fugees classics.</desc>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="claro.mx.concert.channel">
-    <title>Koko Pop</title>
-    <desc>T3 -Ep.16: Parade, Twenty Twenty, Yasmin, Jessie J. Hosted by Jameela Jamil in Londons premiere music venue KOKO. The series features live performances, interviews and audience participation</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.claro.sports.uefa.9">
+    <title>Claro Sports UEFA 9</title>
+    <desc>ProgramaciónClaro Sports UEFA 9</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229223000 +0000" channel="claro.mx.concert.channel">
     <title>Memory Lane</title>
@@ -1556,89 +1536,17 @@
     <title>Other Voices</title>
     <desc>T23 -Ep.1: Lisa ONeill/Bashy/Rachael Lavelle/David Murphy. Other Voices is an acclaimed music television series and festival from Ireland that brings together Irish and international musicians in intimate live performances.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229151500 +0000" channel="claro.mx.edye">
-    <title>Historias Con Osos</title>
-    <desc>Kimberly aprende que cuando los animales se mezclan con su entorno, es más difícil encontrarlos.</desc>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="claro.mx.concert.channel">
+    <title>Justin Bieber - Live At Madison Square Garden</title>
+    <desc>Justin Bieber lights up the iconic Madison Square Garden with a show full of hits, dynamic choreography, and emotional moments for his fans.</desc>
   </programme>
-  <programme start="20261229151500 +0000" stop="20261229153000 +0000" channel="claro.mx.edye">
-    <title>Daniel Tigre Y Su Vecindad</title>
-    <desc>Daniel Tigre, un pequeño de 4 años, y sus amigos tienen muchas interesantes aventuras de aprendizaje.</desc>
+  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="claro.mx.concert.channel">
+    <title>The 1975 - Live In England 2025</title>
+    <desc>The 1975 es una banda inglesa de pop rock formada en Wilmslow, Cheshire, en 2002. Conocida por su mezcla de pop de inspiración ochentera, música electrónica y rock alternativo, la banda ha logrado un éxito comercial significativo con múltiples álbumes que encabezan las listas y un sonido distintivo.</desc>
   </programme>
-  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="claro.mx.edye">
-    <title>Super Why</title>
-    <desc>Cuatro amigos viven aventuras mágicas y se transforman en superhéroes con poderes de lectura.</desc>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="claro.mx.edye">
-    <title>Rosita Fresita: Aventuras En Tutti Frutti</title>
-    <desc>Rosita Fresita se despide de su ciudad natal y se muda con su tía Almendra a la Gran Manzana, junto con su gato, Cremita.</desc>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="claro.mx.edye">
-    <title>Heidi</title>
-    <desc>Clara, una joven en silla de ruedas, espera a su nueva compañera, Heidi.</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229171500 +0000" channel="claro.mx.edye">
-    <title>Plim Plim Canciones</title>
-    <desc>Canciones Divertidas De Plim Plim Para Bailar Y Cantar Canciones Infantiles</desc>
-  </programme>
-  <programme start="20261229171500 +0000" stop="20261229173000 +0000" channel="claro.mx.edye">
-    <title>El Elevador De Albie</title>
-    <desc>Albie explora sus grandes sentimientos y conoce sobre la amistad con la ayuda de sus vecinos.</desc>
-  </programme>
-  <programme start="20261229173000 +0000" stop="20261229174500 +0000" channel="claro.mx.edye">
-    <title>Clifford</title>
-    <desc>Bailey está enferma. Clifford y Emily Elizabeth le preparan galletas para que se recupere.</desc>
-  </programme>
-  <programme start="20261229174500 +0000" stop="20261229175500 +0000" channel="claro.mx.edye">
-    <title>Abby Y La Escuela Mágica</title>
-    <desc>Abby y la escuela mágica ayuda a promover las habilidades de los niños para razonar y resolver problemas.</desc>
-  </programme>
-  <programme start="20261229175500 +0000" stop="20261229180000 +0000" channel="claro.mx.edye">
-    <title>Rosita Fresita En La Gran Ciudad</title>
-    <desc>Rosita Fresita se despide de su ciudad natal y se muda con su tía Almendra a la Gran Manzana, junto con su gato, Cremita.</desc>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229181500 +0000" channel="claro.mx.edye">
-    <title>Doozers</title>
-    <desc>La acción se desarrolla en Doozer Creek, una comunidad autosostenible. Todas sus ingeniosas aventuras se centran en la cooperación, el trabajo en equipo, la invención, la tecnología y la conciencia ambiental.</desc>
-  </programme>
-  <programme start="20261229181500 +0000" stop="20261229183000 +0000" channel="claro.mx.edye">
-    <title>La Abeja Maya</title>
-    <desc>Vesper está enamorado de Beatrice y Maya decide ayudarlo.</desc>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="claro.mx.edye">
-    <title>Tip El Ratón</title>
-    <desc>Tip es un simpático ratón que vive con su familia y que cada día se enfrenta a fascinantes aventuras en su camino por hacerse mayor.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229192000 +0000" channel="claro.mx.edye">
-    <title>Sid, El Niño Científico</title>
-    <desc>El niño de pre-escolar Sid y su curiosidad por el mundo que lo rodea.</desc>
-  </programme>
-  <programme start="20261229192000 +0000" stop="20261229193000 +0000" channel="claro.mx.edye">
-    <title>Hero Dad</title>
-    <desc>Miao encuentra un huevo que se cayó de su nido Está emocionada y quiere quedarse con el.</desc>
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261229194500 +0000" channel="claro.mx.edye">
-    <title>Las Reglas De Rosie</title>
-    <desc>Rosie Fuentes, una estadounidense de raíces mexicanas de cinco años, aprende cómo funciona el mundo que la rodea en su comunidad de los suburbios de Texas.</desc>
-  </programme>
-  <programme start="20261229194500 +0000" stop="20261229200000 +0000" channel="claro.mx.edye">
-    <title>Listos A Jugar</title>
-    <desc>A través de historias, canciones y divertidas situaciones protagonizadas por Elmo, Lola, Comegalletas y otros personajes, los niños y niñas descubren la importancia de tener un estilo de vida saludable y buenos hábitos alimenticios.</desc>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229201500 +0000" channel="claro.mx.edye">
-    <title>Teletubbies</title>
-    <desc>Cuatro personajes infantiles entienden el mundo a través de los juegos.</desc>
-  </programme>
-  <programme start="20261229201500 +0000" stop="20261229203000 +0000" channel="claro.mx.edye">
-    <title>Piyanimales</title>
-    <desc>Falco se ha encontrado un huevo y quiere comérselo, pero Fabricio le aconseja que se lo deje a la gallina para que salga un pollito.</desc>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229204500 +0000" channel="claro.mx.edye">
-    <title>Peg + Gato</title>
-    <desc>Peg y Gato se enfrentan a problemas matemáticos que deben resolver.</desc>
-  </programme>
-  <programme start="20261229204500 +0000" stop="20261229210000 +0000" channel="claro.mx.edye">
-    <title>Las Aventuras De Donki</title>
-    <desc>El abuelo le pide a Donki que lleve a Gregory a caminar.</desc>
+  <programme start="20261230193000 +0000" stop="20261230210000 +0000" channel="claro.mx.concert.channel">
+    <title>Dermot Kennedy Plays Baloise Session</title>
+    <desc>Dermot Kennedy is a talented and popular Irish singer and songwriter who has won the hearts of millions of fans with his soulful and powerful voice.</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229211500 +0000" channel="claro.mx.edye">
     <title>Las Nuevas Aventuras De Caillou</title>
@@ -1876,17 +1784,89 @@
     <title>Hi Opie</title>
     <desc>Edye presenta: Opie se convierte en su nuevo superhéroe favorito, Eco-Hero, cuando es elegido como el Eco-Ayudante la clase.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox">
-    <title>Pachuca vs. Guadalajara - Cuartos De Final Ida Liga MX</title>
-    <desc>Repetición Liga MX: Pachuca vs. Guadalajara - Cuartos De Final Ida.</desc>
+  <programme start="20261230150000 +0000" stop="20261230151500 +0000" channel="claro.mx.edye">
+    <title>Historias Con Osos</title>
+    <desc>Kimberly aprende que cuando los animales se mezclan con su entorno, es más difícil encontrarlos.</desc>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="claro.mx.fox">
-    <title>Toluca vs. Cruz Azul - Semifinal Ida Liga MX</title>
-    <desc>Repetición Liga MX: Toluca vs. Cruz Azul - Semifinal Ida.</desc>
+  <programme start="20261230151500 +0000" stop="20261230153000 +0000" channel="claro.mx.edye">
+    <title>Daniel Tigre Y Su Vecindad</title>
+    <desc>Daniel Tigre, un pequeño de 4 años, y sus amigos tienen muchas interesantes aventuras de aprendizaje.</desc>
   </programme>
-  <programme start="20261229190000 +0000" stop="20261229192000 +0000" channel="claro.mx.fox">
-    <title>Premier League - Netbusters</title>
-    <desc>Repetición Premier League - Netbusters.</desc>
+  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="claro.mx.edye">
+    <title>Super Why</title>
+    <desc>Cuatro amigos viven aventuras mágicas y se transforman en superhéroes con poderes de lectura.</desc>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="claro.mx.edye">
+    <title>Rosita Fresita: Aventuras En Tutti Frutti</title>
+    <desc>Rosita Fresita se despide de su ciudad natal y se muda con su tía Almendra a la Gran Manzana, junto con su gato, Cremita.</desc>
+  </programme>
+  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="claro.mx.edye">
+    <title>Heidi</title>
+    <desc>Clara, una joven en silla de ruedas, espera a su nueva compañera, Heidi.</desc>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230171500 +0000" channel="claro.mx.edye">
+    <title>Plim Plim Canciones</title>
+    <desc>Canciones Divertidas De Plim Plim Para Bailar Y Cantar Canciones Infantiles</desc>
+  </programme>
+  <programme start="20261230171500 +0000" stop="20261230173000 +0000" channel="claro.mx.edye">
+    <title>El Elevador De Albie</title>
+    <desc>Albie explora sus grandes sentimientos y conoce sobre la amistad con la ayuda de sus vecinos.</desc>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230174500 +0000" channel="claro.mx.edye">
+    <title>Clifford</title>
+    <desc>Bailey está enferma. Clifford y Emily Elizabeth le preparan galletas para que se recupere.</desc>
+  </programme>
+  <programme start="20261230174500 +0000" stop="20261230175500 +0000" channel="claro.mx.edye">
+    <title>Abby Y La Escuela Mágica</title>
+    <desc>Abby y la escuela mágica ayuda a promover las habilidades de los niños para razonar y resolver problemas.</desc>
+  </programme>
+  <programme start="20261230175500 +0000" stop="20261230180000 +0000" channel="claro.mx.edye">
+    <title>Rosita Fresita En La Gran Ciudad</title>
+    <desc>Rosita Fresita se despide de su ciudad natal y se muda con su tía Almendra a la Gran Manzana, junto con su gato, Cremita.</desc>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230181500 +0000" channel="claro.mx.edye">
+    <title>Doozers</title>
+    <desc>La acción se desarrolla en Doozer Creek, una comunidad autosostenible. Todas sus ingeniosas aventuras se centran en la cooperación, el trabajo en equipo, la invención, la tecnología y la conciencia ambiental.</desc>
+  </programme>
+  <programme start="20261230181500 +0000" stop="20261230183000 +0000" channel="claro.mx.edye">
+    <title>La Abeja Maya</title>
+    <desc>Vesper está enamorado de Beatrice y Maya decide ayudarlo.</desc>
+  </programme>
+  <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="claro.mx.edye">
+    <title>Tip El Ratón</title>
+    <desc>Tip es un simpático ratón que vive con su familia y que cada día se enfrenta a fascinantes aventuras en su camino por hacerse mayor.</desc>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230192000 +0000" channel="claro.mx.edye">
+    <title>Sid, El Niño Científico</title>
+    <desc>El niño de pre-escolar Sid y su curiosidad por el mundo que lo rodea.</desc>
+  </programme>
+  <programme start="20261230192000 +0000" stop="20261230193000 +0000" channel="claro.mx.edye">
+    <title>Hero Dad</title>
+    <desc>Miao encuentra un huevo que se cayó de su nido Está emocionada y quiere quedarse con el.</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230194500 +0000" channel="claro.mx.edye">
+    <title>Las Reglas De Rosie</title>
+    <desc>Rosie Fuentes, una estadounidense de raíces mexicanas de cinco años, aprende cómo funciona el mundo que la rodea en su comunidad de los suburbios de Texas.</desc>
+  </programme>
+  <programme start="20261230194500 +0000" stop="20261230200000 +0000" channel="claro.mx.edye">
+    <title>Listos A Jugar</title>
+    <desc>A través de historias, canciones y divertidas situaciones protagonizadas por Elmo, Lola, Comegalletas y otros personajes, los niños y niñas descubren la importancia de tener un estilo de vida saludable y buenos hábitos alimenticios.</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230201500 +0000" channel="claro.mx.edye">
+    <title>Teletubbies</title>
+    <desc>Cuatro personajes infantiles entienden el mundo a través de los juegos.</desc>
+  </programme>
+  <programme start="20261230201500 +0000" stop="20261230203000 +0000" channel="claro.mx.edye">
+    <title>Piyanimales</title>
+    <desc>Falco se ha encontrado un huevo y quiere comérselo, pero Fabricio le aconseja que se lo deje a la gallina para que salga un pollito.</desc>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230204500 +0000" channel="claro.mx.edye">
+    <title>Peg + Gato</title>
+    <desc>Peg y Gato se enfrentan a problemas matemáticos que deben resolver.</desc>
+  </programme>
+  <programme start="20261230204500 +0000" stop="20261230210000 +0000" channel="claro.mx.edye">
+    <title>Las Aventuras De Donki</title>
+    <desc>El abuelo le pide a Donki que lleve a Gregory a caminar.</desc>
   </programme>
   <programme start="20261229192000 +0000" stop="20261229213000 +0000" channel="claro.mx.fox">
     <title>Hull City vs. Leeds United Premier League</title>
@@ -1956,9 +1936,21 @@
     <title>Mother Soccer</title>
     <desc>Repetición El Tri Y El Mundial 2026. Panel con estilo humorístico y directo que analiza la actualidad del fútbol con invitados y secciones especiales.</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.1">
-    <title>FOX ONE 1</title>
-    <desc>Programación FOX ONE 1</desc>
+  <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="claro.mx.fox">
+    <title>Hull City vs. Leeds United Premier League</title>
+    <desc>Repetición Premier League: Hull City vs. Leeds United. La Premier League, también conocida en Inglaterra como The Premiership, es la máxima categoría del sistema de ligas de fútbol de Inglaterra.</desc>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="claro.mx.fox">
+    <title>Tottenham vs. Brighton Premier League</title>
+    <desc>Repetición Premier League: Tottenham vs. Brighton. La Premier League, también conocida en Inglaterra como The Premiership, es la máxima categoría del sistema de ligas de fútbol de Inglaterra.</desc>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230192000 +0000" channel="claro.mx.fox">
+    <title>Premier League - PL Stories</title>
+    <desc>Repetición Premier League - PL Stories.</desc>
+  </programme>
+  <programme start="20261230192000 +0000" stop="20261230213000 +0000" channel="claro.mx.fox">
+    <title>Fulham vs. Arsenal Premier League</title>
+    <desc>En Vivo Premier League: Fulham vs. Arsenal. La Premier League, también conocida en Inglaterra como The Premiership, es la máxima categoría del sistema de ligas de fútbol de Inglaterra.</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.fox.one.1">
     <title>FOX ONE 1</title>
@@ -1976,9 +1968,9 @@
     <title>FOX ONE 1</title>
     <desc>Programación FOX ONE 1</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.2">
-    <title>FOX ONE 2</title>
-    <desc>Programación FOX ONE 2</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.fox.one.1">
+    <title>FOX ONE 1</title>
+    <desc>Programación FOX ONE 1</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.fox.one.2">
     <title>FOX ONE 2</title>
@@ -1996,9 +1988,9 @@
     <title>FOX ONE 2</title>
     <desc>Programación FOX ONE 2</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.3">
-    <title>FOX ONE 3</title>
-    <desc>Programación FOX ONE 3</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.fox.one.2">
+    <title>FOX ONE 2</title>
+    <desc>Programación FOX ONE 2</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.fox.one.3">
     <title>FOX ONE 3</title>
@@ -2016,9 +2008,13 @@
     <title>FOX ONE 3</title>
     <desc>Programación FOX ONE 3</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.4">
-    <title>FOX ONE 4</title>
-    <desc>Programación FOX ONE 4</desc>
+  <programme start="20261230170000 +0000" stop="20261230192000 +0000" channel="claro.mx.fox.one.3">
+    <title>FOX ONE 3</title>
+    <desc>Programación FOX ONE 3</desc>
+  </programme>
+  <programme start="20261230192000 +0000" stop="20261230213000 +0000" channel="claro.mx.fox.one.3">
+    <title>Fulham vs. Arsenal Premier League</title>
+    <desc>Premier League: Fulham vs. Arsenal.</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.fox.one.4">
     <title>FOX ONE 4</title>
@@ -2044,13 +2040,9 @@
     <title>FOX ONE 4</title>
     <desc>Programación FOX ONE 4</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.5">
-    <title>FOX ONE 5</title>
-    <desc>Programación FOX ONE 5</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229192000 +0000" channel="claro.mx.fox.one.5">
-    <title>FOX ONE 5</title>
-    <desc>Programación FOX ONE 5</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.fox.one.4">
+    <title>FOX ONE 4</title>
+    <desc>Programación FOX ONE 4</desc>
   </programme>
   <programme start="20261229192000 +0000" stop="20261229213000 +0000" channel="claro.mx.fox.one.5">
     <title>Hull City vs. Leeds United Premier League</title>
@@ -2072,13 +2064,9 @@
     <title>FOX ONE 5</title>
     <desc>Programación FOX ONE 5</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.6">
-    <title>FOX ONE 6</title>
-    <desc>Programación FOX ONE 6</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229192000 +0000" channel="claro.mx.fox.one.6">
-    <title>FOX ONE 6</title>
-    <desc>Programación FOX ONE 6</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.fox.one.5">
+    <title>FOX ONE 5</title>
+    <desc>Programación FOX ONE 5</desc>
   </programme>
   <programme start="20261229192000 +0000" stop="20261229213000 +0000" channel="claro.mx.fox.one.6">
     <title>Tottenham vs. Brighton Premier League</title>
@@ -2100,9 +2088,13 @@
     <title>FOX ONE 6</title>
     <desc>Programación FOX ONE 6</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.7">
-    <title>FOX ONE 7</title>
-    <desc>Programación FOX ONE 7</desc>
+  <programme start="20261230170000 +0000" stop="20261230200000 +0000" channel="claro.mx.fox.one.6">
+    <title>FOX ONE 6</title>
+    <desc>Programación FOX ONE 6</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230223000 +0000" channel="claro.mx.fox.one.6">
+    <title>Aston Villa vs. Liverpool Premier League</title>
+    <desc>Premier League: Aston Villa vs. Liverpool.</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.fox.one.7">
     <title>FOX ONE 7</title>
@@ -2120,9 +2112,13 @@
     <title>FOX ONE 7</title>
     <desc>Programación FOX ONE 7</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.one.8">
-    <title>FOX ONE 8</title>
-    <desc>Programación FOX ONE 8</desc>
+  <programme start="20261230170000 +0000" stop="20261230192000 +0000" channel="claro.mx.fox.one.7">
+    <title>FOX ONE 7</title>
+    <desc>Programación FOX ONE 7</desc>
+  </programme>
+  <programme start="20261230192000 +0000" stop="20261230213000 +0000" channel="claro.mx.fox.one.7">
+    <title>Crystal Palace vs. Bournemouth Premier League</title>
+    <desc>Premier League: Crystal Palace vs. Bournemouth.</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.fox.one.8">
     <title>FOX ONE 8</title>
@@ -2140,17 +2136,9 @@
     <title>FOX ONE 8</title>
     <desc>Programación FOX ONE 8</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="claro.mx.fox.plus.mx">
-    <title>Newcastle United vs. Manchester City Premier League</title>
-    <desc>Repetición Premier League: Newcastle United vs. Manchester City. La Premier League, también conocida en Inglaterra como The Premiership, es la máxima categoría del sistema de ligas de fútbol de Inglaterra.</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="claro.mx.fox.plus.mx">
-    <title>As Roma Ita vs. Real Madrid C.F. Esp UEFA Champions League</title>
-    <desc>Repetición UEFA Champions League: As Roma Ita vs. Real Madrid C.F. Esp. La UEFA Champions League es el torneo anual de fútbol de clubes más prestigioso de Europa, organizado por la UEFA, que enfrenta a los mejores equipos de las ligas europeas.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229192000 +0000" channel="claro.mx.fox.plus.mx">
-    <title>Premier League - PL Stories</title>
-    <desc>Repetición Premier League - PL Stories.</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.fox.one.8">
+    <title>FOX ONE 8</title>
+    <desc>Programación FOX ONE 8</desc>
   </programme>
   <programme start="20261229192000 +0000" stop="20261229213000 +0000" channel="claro.mx.fox.plus.mx">
     <title>Tottenham vs. Brighton Premier League</title>
@@ -2188,17 +2176,25 @@
     <title>Rb Leipzig vs. Borussia Dortmund Bundesliga</title>
     <desc>Repetición Bundesliga: Rb Leipzig vs. Borussia Dortmund. La liga profesional de fútbol de primera división en Alemania. Compuesta por 18 equipos que compiten a lo largo de la temporada en un formato de liga donde cada equipo juega contra todos los demás dos veces, una vez en casa y otra como visitante. Los equipos reciben tres puntos por victoria, uno por empate y cero por derrota, y el equipo que acumula más puntos al final de la temporada es declarado campeón.</desc>
   </programme>
-  <programme start="20261229140800 +0000" stop="20261229155400 +0000" channel="claro.mx.hbo.2.channel">
-    <title>Agente Salt</title>
-    <desc>La lealtad de la agente de la CIA Evelyn Salt, es puesta a prueba cuando un desertor la acusa de ser una espía rusa. Salt se ve obligada a huir y utilizar todos sus conocimientos y experiencia para evitar que la capturen, mientras continúa la lucha para probar su inocencia y limpiar su nombre.</desc>
+  <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="claro.mx.fox.plus.mx">
+    <title>Rb Leipzig Ger vs. Manchester City Eng UEFA Champions League</title>
+    <desc>Repetición UEFA Champions League: Rb Leipzig Ger vs. Manchester City Eng. La UEFA Champions League es el torneo anual de fútbol de clubes más prestigioso de Europa, organizado por la UEFA, que enfrenta a los mejores equipos de las ligas europeas.</desc>
   </programme>
-  <programme start="20261229155400 +0000" stop="20261229183200 +0000" channel="claro.mx.hbo.2.channel">
-    <title>Batman: El Caballero De La Noche</title>
-    <desc>Junto al teniente Gordon y el Fiscal Dent, Batman se propone destruir el crimen organizado en Gotham City. Todo va bien hasta que The Joker, un peligroso criminal, obliga al Caballero de la Noche a cruzar la línea que separa al héroe del justiciero. El filme dirigido por Christopher Nolan y protagonizado por Christian Bale, Michael Caine, Heath Ledger, Gary Oldman, Aaron Eckhart, Maggie Gyllenhaal y Morgan Freeman se llevó un Premio de la Academia en la categoría de mejor edición de sonido, y Heath Ledger obtuvo un Oscar Póstumo en el renglón de mejor actor de reparto.</desc>
+  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="claro.mx.fox.plus.mx">
+    <title>Real Madrid C.F. Esp vs. Rb Leipzig Ger UEFA Champions League</title>
+    <desc>Repetición UEFA Champions League: Real Madrid C.F. Esp vs. Rb Leipzig Ger. La UEFA Champions League es el torneo anual de fútbol de clubes más prestigioso de Europa, organizado por la UEFA, que enfrenta a los mejores equipos de las ligas europeas.</desc>
   </programme>
-  <programme start="20261229183200 +0000" stop="20261229202900 +0000" channel="claro.mx.hbo.2.channel">
-    <title>Exterminio: El Templo De Huesos</title>
-    <desc>Un mensajero en bicicleta despierta de un coma para descubrir que el mundo ha sido invadido por zombis tras el brote de un virus.</desc>
+  <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="claro.mx.fox.plus.mx">
+    <title>Pachuca XX Años Después</title>
+    <desc>Repetición Pachuca XX Años Después.</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="claro.mx.fox.plus.mx">
+    <title>Pachuca XX Años Después</title>
+    <desc>Repetición Pachuca XX Años Después.</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="claro.mx.fox.plus.mx">
+    <title>Aston Villa vs. Liverpool Premier League</title>
+    <desc>En Vivo Premier League: Aston Villa vs. Liverpool. La Premier League, también conocida en Inglaterra como The Premiership, es la máxima categoría del sistema de ligas de fútbol de Inglaterra.</desc>
   </programme>
   <programme start="20261229202900 +0000" stop="20261229221100 +0000" channel="claro.mx.hbo.2.channel">
     <title>Drop: Amenaza Anónima</title>
@@ -2240,17 +2236,17 @@
     <title>Parque Jurásico</title>
     <desc>Un excéntrico millonario invita a dos paleontólogos a su nuevo parque, en el que ha sido capaz de crear dinosaurios vivos. Sin embargo, alguien sabotea el sistema de seguridad para robar embriones de dinosaurio y desata el caos en el parque.</desc>
   </programme>
-  <programme start="20261229140700 +0000" stop="20261229161200 +0000" channel="claro.mx.hbo.channel">
-    <title>Identidad Desconocida</title>
-    <desc>Luego de ser rescatado del mar con dos tiros en la espalda, Jason Bourne despierta con amnesia y una amplia serie de habilidades letales. Pero mientras intenta descifrar los secretos de su identidad, Bourne descubre que realmente es un espía de élite que ahora es perseguido por el gobierno de los EE UU.</desc>
+  <programme start="20261230151400 +0000" stop="20261230165800 +0000" channel="claro.mx.hbo.2.channel">
+    <title>El Poseído</title>
+    <desc>Sacudidos por la pérdida de su hija, Nicole y Sebastian entran en posesión de una granja venezolana aislada, sin darse cuenta de las fuerzas oscuras que están a punto de enfrentar.</desc>
   </programme>
-  <programme start="20261229161200 +0000" stop="20261229182500 +0000" channel="claro.mx.hbo.channel">
-    <title>Parque Jurásico</title>
-    <desc>Un excéntrico millonario invita a dos paleontólogos a su nuevo parque, en el que ha sido capaz de crear dinosaurios vivos. Sin embargo, alguien sabotea el sistema de seguridad para robar embriones de dinosaurio y desata el caos en el parque.</desc>
+  <programme start="20261230165800 +0000" stop="20261230192200 +0000" channel="claro.mx.hbo.2.channel">
+    <title>Cumbres Borrascosas 2026</title>
+    <desc>Una historia de amor con los páramos de Yorkshire como telón de fondo, que explora la intensa y destructiva relación entre Heathcliff y Catherine Earnshaw.</desc>
   </programme>
-  <programme start="20261229182500 +0000" stop="20261229201100 +0000" channel="claro.mx.hbo.channel">
-    <title>Papá A Cargo</title>
-    <desc>Una supermamá logra un trato en Shark Tank, intercambiando roles con su esposo proveedor. Él batalla para adaptarse como papá de tiempo completo de sus tres hijas.</desc>
+  <programme start="20261230192200 +0000" stop="20261230213700 +0000" channel="claro.mx.hbo.2.channel">
+    <title>Blue Beetle</title>
+    <desc>Un joven mexicano encuentra un escarabajo alienígena que le otorga una armadura con superpoderes.</desc>
   </programme>
   <programme start="20261229201100 +0000" stop="20261229220900 +0000" channel="claro.mx.hbo.channel">
     <title>Destino Final: Lazos De Sangre</title>
@@ -2292,9 +2288,17 @@
     <title>Rascacielos: Rescate En Las Alturas</title>
     <desc>Will Sawyer, un ex negociador del FBI, se encarga de la seguridad de rascacielos. Cuando uno de sus edificios estalla en llamas, Will no sólo deberá limpiar su nombre, sino también rescatar a su familia atrapada en el incendio a 225 pisos de altura.</desc>
   </programme>
-  <programme start="20261229120000 +0000" stop="20261229170000 +0000" channel="claro.mx.hbo.family.channel">
-    <title>HBO Family</title>
-    <desc>Programación HBO Family</desc>
+  <programme start="20261230163300 +0000" stop="20261230181800 +0000" channel="claro.mx.hbo.channel">
+    <title>Super Mario Galaxy: La Película</title>
+    <desc>Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20261230181800 +0000" stop="20261230201800 +0000" channel="claro.mx.hbo.channel">
+    <title>HBO Movies Replicated</title>
+    <desc>Película.</desc>
+  </programme>
+  <programme start="20261230201800 +0000" stop="20261230223000 +0000" channel="claro.mx.hbo.channel">
+    <title>Aquaman Y El Reino Perdido</title>
+    <desc>Aquaman compagina sus obligaciones como rey y como miembro de la Liga de la Justicia mientras planea su boda. Manta Negra busca tecnología atlante para reconstruir su armadura.</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.hbo.family.channel">
     <title>HBO Family</title>
@@ -2312,9 +2316,9 @@
     <title>HBO Family</title>
     <desc>Programación HBO Family</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.hbo.mundi">
-    <title>HBO Mundi</title>
-    <desc>Programación HBO Mundi</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.hbo.family.channel">
+    <title>HBO Family</title>
+    <desc>Programación HBO Family</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.hbo.mundi">
     <title>HBO Mundi</title>
@@ -2332,9 +2336,9 @@
     <title>HBO Mundi</title>
     <desc>Programación HBO Mundi</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.hbo.plus.channel">
-    <title>HBO Plus</title>
-    <desc>Programación HBO Plus</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.hbo.mundi">
+    <title>HBO Mundi</title>
+    <desc>Programación HBO Mundi</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.hbo.plus.channel">
     <title>HBO Plus</title>
@@ -2352,9 +2356,9 @@
     <title>HBO Plus</title>
     <desc>Programación HBO Plus</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.hbo.pop.channel">
-    <title>HBO Pop</title>
-    <desc>Programación HBO Pop</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.hbo.plus.channel">
+    <title>HBO Plus</title>
+    <desc>Programación HBO Plus</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.hbo.pop.channel">
     <title>HBO Pop</title>
@@ -2372,25 +2376,9 @@
     <title>HBO Pop</title>
     <desc>Programación HBO Pop</desc>
   </programme>
-  <programme start="20261229124400 +0000" stop="20261229151300 +0000" channel="claro.mx.hbo.signature.new">
-    <title>Stevie Van Zandt: Discípulo</title>
-    <desc>Recorre la carrera de Van Zandt como músico, activista y actor desde Nueva Jersey hasta estadios de todo el mundo.</desc>
-  </programme>
-  <programme start="20261229151300 +0000" stop="20261229172900 +0000" channel="claro.mx.hbo.signature.new">
-    <title>El Mago De Las Mentiras</title>
-    <desc>Una mirada al corredor de bolsa y consultor financiero Bernie Madoff en 2008, año en el que fue arrestado por perpetrar quizás el fraude financiero más grande en la historia de los EE UU.</desc>
-  </programme>
-  <programme start="20261229172900 +0000" stop="20261229182500 +0000" channel="claro.mx.hbo.signature.new">
-    <title>Game Of Thrones</title>
-    <desc>T3 -Ep.1: Valar Dohaeris. Jon es llevado ante Mance Rayder, mientras los sobrevivientes Nights Watch se retiran al sur. En Kings Landing, Tyrion pregunta por su recompensa, Littlefinger ofrece a Sansa una salida y Cersei ofrece una cena para la familia real.</desc>
-  </programme>
-  <programme start="20261229182500 +0000" stop="20261229192500 +0000" channel="claro.mx.hbo.signature.new">
-    <title>Game Of Thrones</title>
-    <desc>T3 -Ep.2: Dark Wings, Dark Words. Sansa dice demasiado. Shae le pide a Tyrion un favor. Jaime encuentra la manera de pasar el tiempo. Arya se dirige directo hacia La Hermandad sin Estandartes.</desc>
-  </programme>
-  <programme start="20261229192500 +0000" stop="20261229202000 +0000" channel="claro.mx.hbo.signature.new">
-    <title>Game Of Thrones</title>
-    <desc>T3 -Ep.3: Walk of Punishment. Tyrion respalda nuevas responsabilidades. Jon es llevado al Puño de Los Primeros Hombres. Daenerys se reúne con los esclavos. Jaime realiza un trato con sus captores.</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.hbo.pop.channel">
+    <title>HBO Pop</title>
+    <desc>Programación HBO Pop</desc>
   </programme>
   <programme start="20261229202000 +0000" stop="20261229211500 +0000" channel="claro.mx.hbo.signature.new">
     <title>Game Of Thrones</title>
@@ -2444,9 +2432,29 @@
     <title>Hello Ladies: La Película</title>
     <desc>Para impresionar a un viejo amor, Stuart planea una doble cita con la ayuda de su amiga Jessica. Pero las cosas no saldrán como espera. Película que concluye la serie de comedia original de HBO de Stephen Merchant, siguiendo la historia de un joven inglés en busca de la mujer de sus sueños en la ciudad de Los Ángeles.</desc>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="claro.mx.hbo.xtreme">
-    <title>HBO Xtreme</title>
-    <desc>Programación HBO Xtreme</desc>
+  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="claro.mx.hbo.signature.new">
+    <title>No Seas Gay</title>
+    <desc>El aclamado comediante Jerrod Carmichael comparte sus observaciones sobre vivir como un hombre negro gay con un novio blanco.</desc>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230173200 +0000" channel="claro.mx.hbo.signature.new">
+    <title>El Límite Del Atardecer</title>
+    <desc>The Sunset Limited Dos personajes sin nombre se encuentran en una estación, donde uno salva a otro que intenta arrojarse a las vías. Ambos debatirán temas tales como los motivos del sufrimiento humano, la existencia de Dios y el intento de suicidio.</desc>
+  </programme>
+  <programme start="20261230173200 +0000" stop="20261230183200 +0000" channel="claro.mx.hbo.signature.new">
+    <title>Game Of Thrones</title>
+    <desc>T4 -Ep.1: Two Swords. Kings Landing se prepara para la boda real mientras que en Castle Black, la Guardia de la Noche enfrenta una nueva amenaza. Dany encuentra el camino a Meereen, la madre de todas las ciudades esclavistas. Arya se topa con una vieja amistad.</desc>
+  </programme>
+  <programme start="20261230183200 +0000" stop="20261230192600 +0000" channel="claro.mx.hbo.signature.new">
+    <title>Game Of Thrones</title>
+    <desc>T4 -Ep.2: The Lion and the Rose. Joffrey y Margaery ofrecen un desayuno en el castillo. En Dragonstone, Stannis pierde la paciencia con Davos. Ramsay le encuentra un propósito a su mascota. Al norte del Muro, Bran vislumbra a dónde debe dirigirse ahora.</desc>
+  </programme>
+  <programme start="20261230192600 +0000" stop="20261230202400 +0000" channel="claro.mx.hbo.signature.new">
+    <title>Game Of Thrones</title>
+    <desc>T4 -Ep.3: Breaker of Chains. Tyrion baraja sus opciones. Tywin extiende una rama de olivo. Sam se da cuenta de que Castle Black está bajo amenaza y a Jon se le ocurre un plan osado. The Hound le muestra a Arya cómo son las cosas. Daenerys escoge a su campeón.</desc>
+  </programme>
+  <programme start="20261230202400 +0000" stop="20261230212200 +0000" channel="claro.mx.hbo.signature.new">
+    <title>Game Of Thrones</title>
+    <desc>T4 -Ep.4: Oathkeeper. Daenerys considera si debe imponerse con justicia o con clemencia. Jaime le confiere atribuciones a Brienne. Jon prepara a sus hombres mientras que Bran, Jojen, Meera y Hodor se encuentran con un refugio.</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229230000 +0000" channel="claro.mx.hbo.xtreme">
     <title>HBO Xtreme</title>
@@ -2464,41 +2472,9 @@
     <title>HBO Xtreme</title>
     <desc>Programación HBO Xtreme</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>El Clóset De</title>
-    <desc>Un nuevo espacio, de una hora de duración, centrado en el estilo de las celebridades y la realeza, que continuará sumando a la grilla de HOLA! TV recorridos por los armarios de personajes destacados de la realeza, así como grandes íconos de la moda y celebridades que se destacan por su estilo y tendencia a la hora de vestir.</desc>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>Coronas Y Palacios</title>
-    <desc>Un recorrido por el mundo de la realeza. Una mirada a la vida de los representantes más importantes de las monarquías.</desc>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>Tendencias Del Siglo XXI</title>
-    <desc>Moda, artesanía, diseño, gastronomía con sello francés, una muestra de los secretos de ese saber hacer que evoluciona y marca las tendencias del siglo XXI, sin perder su esencia y sin renunciar a las tradiciones.</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>Fashion Forward</title>
-    <desc>Fashion Forward es un proyecto europeo del programa Interreg SUDOE cuyo objetivo es impulsar la transformación del sector textil hacia un modelo circular, sostenible y digital.</desc>
-  </programme>
-  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>La Lista Vip</title>
-    <desc>Un espacio que nos permite espiar el día a día de los ricos y los famosos. Una mirada íntima a sus hobbies, rutinas de belleza, vacaciones y todo lo que disfrutan en su vida cotidiana. En cada episodio veremos cómo varias celebridades disfrutan verdaderamente del estrellato.</desc>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>Coctel De Noticias</title>
-    <desc>Un toque de celebridades, un poco de realeza, destellos de moda. Los ingredientes imprescindibles para un cóctel de noticias.</desc>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>Tendencias Del Siglo XXI</title>
-    <desc>Moda, artesanía, diseño, gastronomía con sello francés, una muestra de los secretos de ese saber hacer que evoluciona y marca las tendencias del siglo XXI, sin perder su esencia y sin renunciar a las tradiciones.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>La Guía De Casas Señoriales De Una Aristócrata Americana</title>
-    <desc>Serie de televisión presentada por Julie Montagu, una estadounidense convertida en aristócrata tras casarse con el conde de Sandwich. El programa revela los secretos de lujosas mansiones británicas, mostrando cómo la realeza las mantiene en pie hoy en día.</desc>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="claro.mx.hola.tv.hd">
-    <title>Coctel De Noticias</title>
-    <desc>Un toque de celebridades, un poco de realeza, destellos de moda. Los ingredientes imprescindibles para un cóctel de noticias.</desc>
+  <programme start="20261230170000 +0000" stop="20261230230000 +0000" channel="claro.mx.hbo.xtreme">
+    <title>HBO Xtreme</title>
+    <desc>Programación HBO Xtreme</desc>
   </programme>
   <programme start="20261229203000 +0000" stop="20261229213000 +0000" channel="claro.mx.hola.tv.hd">
     <title>La Casa De Subastas</title>
@@ -2600,25 +2576,33 @@
     <title>Coctel De Noticias</title>
     <desc>Un toque de celebridades, un poco de realeza, destellos de moda. Los ingredientes imprescindibles para un cóctel de noticias.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="claro.mx.nacion.deportes">
-    <title>Debate</title>
-    <desc>Programa de discusión y análisis deportivo.</desc>
+  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="claro.mx.hola.tv.hd">
+    <title>El Clóset De</title>
+    <desc>Un nuevo espacio, de una hora de duración, centrado en el estilo de las celebridades y la realeza, que continuará sumando a la grilla de HOLA! TV recorridos por los armarios de personajes destacados de la realeza, así como grandes íconos de la moda y celebridades que se destacan por su estilo y tendencia a la hora de vestir.</desc>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="claro.mx.nacion.deportes">
-    <title>All Elite Show</title>
-    <desc>No te pierdas de los mejores eventos de la lucha libre profesional.</desc>
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="claro.mx.hola.tv.hd">
+    <title>Coronas Y Palacios</title>
+    <desc>Un recorrido por el mundo de la realeza. Una mirada a la vida de los representantes más importantes de las monarquías.</desc>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="claro.mx.nacion.deportes">
-    <title>Cmll Retro</title>
-    <desc>Disfruta en vivo de los Viernes Espectaculares del Consejo Mundial de Lucha Libre, desde la Arena México por las pantallas de FOX Sports. Las funciones del CMLL se distinguen por su intensidad en el ring, el contraste entre luchadores técnicos y rudos y la espectacularidad de un estilo de lucha libre profundamente arraigado en la cultura mexicana.</desc>
+  <programme start="20261230163000 +0000" stop="20261230180000 +0000" channel="claro.mx.hola.tv.hd">
+    <title>Especiales Realeza</title>
+    <desc>Los miembros de la realeza nos abren las puertas a su mundo, contándonos sus logros y desafíos. Especiales Realeza nos trae las biografías de las personalidades más importantes del mundo de la realeza.</desc>
   </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="claro.mx.nacion.deportes">
-    <title>Fiba Highlights Europe</title>
-    <desc>La Copa Mundial de Baloncesto 3x3, es una competición internacional de baloncesto 3x3 disputada por las selecciones nacionales que forman parte de la Federación Internacional de Baloncesto FIBA. El campeonato se celebra cada año en sus 3 modalidades, masculino, femenino y mixto. Uno de los objetivos de FIBA con esta copa del mundo, y, el 3x3 en general, es fomentar el baloncesto en las ciudades, para que así, el baloncesto sea cada vez más popular.</desc>
+  <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="claro.mx.hola.tv.hd">
+    <title>Especiales Hola Tv</title>
+    <desc>Desde revivir las emocionantes bodas reales, recorrer las alfombras rojas más prestigiosas, hasta adentrarse en la vida de legendarios diseñadores y personalidades de la realeza, cada edición de Especiales HOLA! TV, será una experiencia donde la moda, la realeza, el glamour y el estilo de vida, serán protagonistas.</desc>
   </programme>
-  <programme start="20261229183000 +0000" stop="20261229210000 +0000" channel="claro.mx.nacion.deportes">
-    <title>Liga Endesa 26/27: Barça Vs Real Madrid</title>
-    <desc>La Liga ACB, conocida por motivos de patrocinio como Liga Endesa, es la principal liga de baloncesto profesional de España. La Asociación de Clubes de Baloncesto tomó las riendas de la Liga en la temporada 1983-1984 en sustitución de la Federación Española de Baloncesto, que dejó de organizar la Liga Nacional.</desc>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="claro.mx.hola.tv.hd">
+    <title>La Guía De Casas Señoriales De Una Aristócrata Americana</title>
+    <desc>Serie de televisión presentada por Julie Montagu, una estadounidense convertida en aristócrata tras casarse con el conde de Sandwich. El programa revela los secretos de lujosas mansiones británicas, mostrando cómo la realeza las mantiene en pie hoy en día.</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="claro.mx.hola.tv.hd">
+    <title>La Lista Vip</title>
+    <desc>Un espacio que nos permite espiar el día a día de los ricos y los famosos. Una mirada íntima a sus hobbies, rutinas de belleza, vacaciones y todo lo que disfrutan en su vida cotidiana. En cada episodio veremos cómo varias celebridades disfrutan verdaderamente del estrellato.</desc>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230213000 +0000" channel="claro.mx.hola.tv.hd">
+    <title>La Casa De Subastas</title>
+    <desc>La serie en la que se descubren algunas de las más finas y extraordinarias antigüedades mientras son evaluadas, restauradas y subastadas a precios extraordinarios. La reconocida empresa de subastas Sheppards está detrás de las pujas, que tendrán lugar en el interior de una casa señorial de 300 años, en plena campiña irlandesa.</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="claro.mx.nacion.deportes">
     <title>Más 90</title>
@@ -2704,25 +2688,29 @@
     <title>Noticiero</title>
     <desc>Programa de información y actualidad deportiva.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="claro.mx.nacion.deportes.2">
-    <title>Faultless</title>
-    <desc>Vive toda la acción y lo más emocionante del deporte a nivel mundial.</desc>
+  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="claro.mx.nacion.deportes">
+    <title>Debate</title>
+    <desc>Programa de discusión y análisis deportivo.</desc>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="claro.mx.nacion.deportes.2">
-    <title>Gearing Up</title>
-    <desc>Vive toda la acción y lo más emocionante del deporte a nivel mundial.</desc>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="claro.mx.nacion.deportes.2">
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="claro.mx.nacion.deportes">
     <title>The Outdoor Sports Show</title>
     <desc>El Outdoor Sports Show presenta una amplia gama de deportes al aire libre para llevar a millones de espectadores de todo el mundo a un viaje por el mundo en una variedad de carreras de primer nivel, además de presentar a los personajes y atletas que compiten.</desc>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229193000 +0000" channel="claro.mx.nacion.deportes.2">
-    <title>Empire Strykers Vs Baltimore Blast - Major Arena Soccer League 2026-27</title>
-    <desc>La Major Arena Soccer League MASL es una liga Fútbol Rápido Profesional o como se le conoce en Sudamérica Showbol, la MASL está establecida en América del Norte y fue formada por la fusión de la MISL Liga del Atlántico y la PASL Liga del Pacífico. La MASL está integrada por clubes de Estados Unidos, México y Canadá cuyos países también son miembros afiliados a la World Minifootball Federation WMF, el órgano rector de este deporte.</desc>
+  <programme start="20261230163000 +0000" stop="20261230164500 +0000" channel="claro.mx.nacion.deportes">
+    <title>The Fifth Quarter</title>
+    <desc>Luke Abbate es un atleta popular de la escuela secundaria que juega lacrosse y fútbol americano. Cuando el joven de 15 años muere en un accidente automovilístico provocado por un conductor adolescente imprudente después de un entrenamiento de lacrosse en febrero de 2006, el hermano mayor de Luke, Jon Abbate , se motiva para que el equipo de fútbol americano Wake Forest Demon Deacons tenga éxito en su próxima temporada.</desc>
   </programme>
-  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="claro.mx.nacion.deportes.2">
-    <title>After Show Legacy</title>
-    <desc>After Show Legacy es el segmento posterior a los eventos de Legacy Fight League MMA, donde se repasan combates, finalizaciones y entrevistas tras la jaula.</desc>
+  <programme start="20261230164500 +0000" stop="20261230193000 +0000" channel="claro.mx.nacion.deportes">
+    <title>Liga Endesa 26/27: Río Breogán Vs Leyma Coruña</title>
+    <desc>La Liga ACB, conocida por motivos de patrocinio como Liga Endesa, es la principal liga de baloncesto profesional de España. La Asociación de Clubes de Baloncesto tomó las riendas de la Liga en la temporada 1983-1984 en sustitución de la Federación Española de Baloncesto, que dejó de organizar la Liga Nacional.</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="claro.mx.nacion.deportes">
+    <title>Longines Beijing Masters Especial Ecuestre</title>
+    <desc>El Longines Beijing Masters es un concurso internacional de salto ecuestre CSI3 de la FEI que se disputa en el Estadio Nacional de Pekín Nido de Pájaro, en China, organizado por Dashing Equestrian con Longines como patrocinador principal y cronometrador oficial.</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="claro.mx.nacion.deportes">
+    <title>All Elite Show</title>
+    <desc>No te pierdas de los mejores eventos de la lucha libre profesional.</desc>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229230000 +0000" channel="claro.mx.nacion.deportes.2">
     <title>Legacy Fight League</title>
@@ -2780,29 +2768,29 @@
     <title>Análisis Futbolístico Femenil</title>
     <desc>Programa de análisis del fútbol profesional femenino con expertos panelistas.</desc>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229163000 +0000" channel="claro.mx.nacion.deportes.3">
+  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="claro.mx.nacion.deportes.2">
+    <title>Faultless</title>
+    <desc>Vive toda la acción y lo más emocionante del deporte a nivel mundial.</desc>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="claro.mx.nacion.deportes.2">
+    <title>Gearing Up</title>
+    <desc>Vive toda la acción y lo más emocionante del deporte a nivel mundial.</desc>
+  </programme>
+  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="claro.mx.nacion.deportes.2">
+    <title>The Outdoor Sports Show</title>
+    <desc>El Outdoor Sports Show presenta una amplia gama de deportes al aire libre para llevar a millones de espectadores de todo el mundo a un viaje por el mundo en una variedad de carreras de primer nivel, además de presentar a los personajes y atletas que compiten.</desc>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230193000 +0000" channel="claro.mx.nacion.deportes.2">
     <title>San Diego Sockers Vs St. Louis Ambush - Major Arena Soccer League 2026-27</title>
-    <desc>La Major Arena Soccer League MASL es una liga Fútbol Rápido Profesional o como se le conoce en Sudamérica Showbol, la MASL está establecida en América del Norte y fue formada por la fusión de la MISL Liga del Atlántico y la PASL Liga del Pacífico. La MASL está integrada por clubes de Estados Unidos, México y Canadá.</desc>
+    <desc>La Major Arena Soccer League MASL es una liga Fútbol Rápido Profesional o como se le conoce en Sudamérica Showbol, la MASL está establecida en América del Norte y fue formada por la fusión de la MISL Liga del Atlántico y la PASL Liga del Pacífico. La MASL está integrada por clubes de Estados Unidos, México y Canadá cuyos países también son miembros afiliados a la World Minifootball Federation WMF, el órgano rector de este deporte.</desc>
   </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="claro.mx.nacion.deportes.3">
-    <title>Longines Beijing Masters Especial Ecuestre</title>
-    <desc>El Longines Beijing Masters es un concurso internacional de salto ecuestre CSI3 de la FEI que se disputa en el Estadio Nacional de Pekín Nido de Pájaro, en China, organizado por Dashing Equestrian con Longines como patrocinador principal y cronometrador oficial.</desc>
+  <programme start="20261230193000 +0000" stop="20261230194500 +0000" channel="claro.mx.nacion.deportes.2">
+    <title>The Fifth Quarter</title>
+    <desc>Luke Abbate es un atleta popular de la escuela secundaria que juega lacrosse y fútbol americano. Cuando el joven de 15 años muere en un accidente automovilístico provocado por un conductor adolescente imprudente después de un entrenamiento de lacrosse en febrero de 2006, el hermano mayor de Luke, Jon Abbate, se motiva para que el equipo de fútbol americano Wake Forest Demon Deacons tenga éxito en su próxima temporada.</desc>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="claro.mx.nacion.deportes.3">
-    <title>Rolex LJRC Top 10 Highlights Geneva</title>
-    <desc>El Club Internacional de Jinetes de Salto, desde 1977, es la voz de los jinetes de salto de todo el mundo.</desc>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="claro.mx.nacion.deportes.3">
-    <title>Fight Club</title>
-    <desc>Una mirada al costado íntimo de los hombres que se juegan todo cuando suena la campana.</desc>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="claro.mx.nacion.deportes.3">
-    <title>After Show Legacy</title>
-    <desc>After Show Legacy es el segmento posterior a los eventos de Legacy Fight League MMA, donde se repasan combates, finalizaciones y entrevistas tras la jaula.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="claro.mx.nacion.deportes.3">
-    <title>CMLL Retro</title>
-    <desc>A partir del 24 de Abril, podrás disfrutar en vivo de los Viernes Espectaculares del Consejo Mundial de Lucha Libre, desde la Arena México por las pantallas de FOX Sports. Las funciones del CMLL se distinguen por su intensidad en el ring, el contraste entre luchadores técnicos y rudos y la espectacularidad de un estilo de lucha libre profundamente arraigado en la cultura mexicana.</desc>
+  <programme start="20261230194500 +0000" stop="20261230223000 +0000" channel="claro.mx.nacion.deportes.2">
+    <title>Unicaja Vs Monbus Obradoiro - Liga Endesa26/27</title>
+    <desc>La Liga ACB, conocida por motivos de patrocinio como Liga Endesa, es la principal liga de baloncesto profesional de España. La Asociación de Clubes de Baloncesto tomó las riendas de la Liga en la temporada 1983-1984 en sustitución de la Federación Española de Baloncesto, que dejó de organizar la Liga Nacional.</desc>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229230000 +0000" channel="claro.mx.nacion.deportes.3">
     <title>Gt Challenge De Las Américas</title>
@@ -2880,17 +2868,17 @@
     <title>Empire Strykers Vs San Diego Sockers - Major Arena Soccer League 2026-27</title>
     <desc>La Major Arena Soccer League MASL es una liga Fútbol Rápido Profesional o como se le conoce en Sudamérica Showbol, la MASL está establecida en América del Norte y fue formada por la fusión de la MISL Liga del Atlántico y la PASL Liga del Pacífico. La MASL está integrada por clubes de Estados Unidos, México y Canadá.</desc>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229170000 +0000" channel="claro.mx.nacion.deportes.premium">
-    <title>Gt Challenge De Las Américas Panamá</title>
-    <desc>El GT Challenge de las Américas es un campeonato regional de automovilismo de velocidad centrado en autos de clase GT3 y otras categorías de gran turismo en Latinoamérica y el Caribe.</desc>
+  <programme start="20261230163000 +0000" stop="20261230190000 +0000" channel="claro.mx.nacion.deportes.3">
+    <title>Súper Copa 2026 Puebla</title>
+    <desc>La Súper Copa Roshfrans es un emocionante evento automovilístico que reúne competencias de Fórmula 5, Gran Turismo, motocicletas y tractocamiones, ofreciendo una experiencia llena de velocidad y adrenalina.</desc>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="claro.mx.nacion.deportes.premium">
-    <title>AEW Dynamite</title>
-    <desc>AEW Dynamite, también conocido como Wednesday Night Dynamite o simplemente Dynamite, es unprograma de televisión de lucha libre profesional estadounidense producido por la promoción estadounidense All Elite Wrestling AEW.</desc>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="claro.mx.nacion.deportes.3">
+    <title>Rolex LJRC Top 10 Highlights Geneva</title>
+    <desc>El Club Internacional de Jinetes de Salto, desde 1977, es la voz de los jinetes de salto de todo el mundo.</desc>
   </programme>
-  <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="claro.mx.nacion.deportes.premium">
-    <title>AEW Collision</title>
-    <desc>AEW Collision, también conocido como Saturday Collision o simplemente Collision, es un programa de televisión de lucha libre profesional estadounidense producido por la empresa de lucha libre profesional All Elite Wrestling AEW.</desc>
+  <programme start="20261230200000 +0000" stop="20261230230000 +0000" channel="claro.mx.nacion.deportes.3">
+    <title>Gt Challenge De Las Américas</title>
+    <desc>El GT Challenge de las Américas es un campeonato latinoamericano de automovilismo enfocado en autos GT3 y categorías afines, que compite en circuitos de Centroamérica, el Caribe y México. Su temporada 2026 cerró el 5 de diciembre con la Gran Final nocturna en el Autódromo Panamá, coronando a AP Racing Lamborghini Huracán GT3 EVO II 51 con Gustavo Ortega y Danny Formal.</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="claro.mx.nacion.deportes.premium">
     <title>Fiatc Girona Vs Valencia Basquet - Liga Endesa 26/27</title>
@@ -2948,93 +2936,25 @@
     <title>AEW Collision</title>
     <desc>AEW Collision, también conocido como Saturday Collision o simplemente Collision, es un programa de televisión de lucha libre profesional estadounidense producido por la empresa de lucha libre profesional All Elite Wrestling AEW.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229151500 +0000" channel="claro.mx.plim.plim">
-    <title>La Hora De Bam</title>
-    <desc>El oso Bam, es un gran amigo de Plim Plim, que ama la música, la comida y la diversión. En sus aventuras descubrirá el valor de la amistad y la importancia de los valores humanos.</desc>
+  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="claro.mx.nacion.deportes.premium">
+    <title>Gran Premio 2026 Macao Highlights</title>
+    <desc>El Gran Premio de Macao de 2026 formalmente el 73. Gran Premio de Macao Copa Mundial FIA FR fue una carrera de automovilismo para autos de Fórmula Regional celebrada en las calles de Macao. La carrera en sí constó de dos carreras: primero se celebró una carrera de clasificación para determinar la parrilla de salida para la carrera principal de quince vueltas. La carrera de 2026 fue la 73. edición del Gran Premio de Macao, la tercera para autos de Fórmula Regional y la tercera Copa Mundial FIA FR.</desc>
   </programme>
-  <programme start="20261229151500 +0000" stop="20261229153000 +0000" channel="claro.mx.plim.plim">
-    <title>Las Mágicas Historias De Plim Plim</title>
-    <desc>Episodios breves en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y los primeros hábitos positivos.</desc>
+  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="claro.mx.nacion.deportes.premium">
+    <title>AEW Dynamite</title>
+    <desc>AEW Dynamite, también conocido como Wednesday Night Dynamite o simplemente Dynamite, es unprograma de televisión de lucha libre profesional estadounidense producido por la promoción estadounidense All Elite Wrestling AEW.</desc>
   </programme>
-  <programme start="20261229153000 +0000" stop="20261229154500 +0000" channel="claro.mx.plim.plim">
-    <title>Amigos Para Siempre</title>
-    <desc>Episodios y videoclips musicales en donde un grupo de niños y niñas aprenderán el verdadero valor de la amistad.</desc>
+  <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="claro.mx.nacion.deportes.premium">
+    <title>Longines Beijing Masters Especial Ecuestre</title>
+    <desc>El Longines Beijing Masters es un concurso internacional de salto ecuestre CSI3 de la FEI que se disputa en el Estadio Nacional de Pekín Nido de Pájaro, en China, organizado por Dashing Equestrian con Longines como patrocinador principal y cronometrador oficial.</desc>
   </programme>
-  <programme start="20261229154500 +0000" stop="20261229160000 +0000" channel="claro.mx.plim.plim">
-    <title>A Compartir</title>
-    <desc>Episodios y canciones del mundo de Plim Plim en donde aprenderán a compartir con sus amigos.</desc>
+  <programme start="20261230193000 +0000" stop="20261230194500 +0000" channel="claro.mx.nacion.deportes.premium">
+    <title>Fiba Highlights Europe</title>
+    <desc>El proceso de clasificación para la Copa Mundial de Baloncesto Femenino FIBA 2026 determinó los 16 que calificarán para la Copa Mundial de Baloncesto Femenino FIBA 2026. 1] Como anfitriones, Alemania recibió la clasificación automática para el torneo.</desc>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="claro.mx.plim.plim">
-    <title>La Hora De Plaza Sésamo</title>
-    <desc>Un lugar mágico lleno de aprendizaje y diversión, donde Elmo y todos sus amigos nos invitan a explorar el mundo a través de canciones, juegos y aventuras.</desc>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229164500 +0000" channel="claro.mx.plim.plim">
-    <title>El Payaso Plim Plim, Un Héroe Del Corazón</title>
-    <desc>Episodios en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y hábitos positivos.</desc>
-  </programme>
-  <programme start="20261229164500 +0000" stop="20261229170000 +0000" channel="claro.mx.plim.plim">
-    <title>Aprendiendo Los Números</title>
-    <desc>Aprender los números puede ser algo muy divertido, si Plim Plim y sus amigos te lo enseñan a través de juegos, ejercicios didácticos y canciones.</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229171500 +0000" channel="claro.mx.plim.plim">
-    <title>Cantando Y Bailando Con Plim Plim</title>
-    <desc>Todas las canciones del mundo de Plim Plim y sus amigos para cantar, bailar y divertirse en familia.</desc>
-  </programme>
-  <programme start="20261229171500 +0000" stop="20261229173000 +0000" channel="claro.mx.plim.plim">
-    <title>Aprendiendo Con Plim Plim</title>
-    <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
-  </programme>
-  <programme start="20261229173000 +0000" stop="20261229174500 +0000" channel="claro.mx.plim.plim">
-    <title>A Mover El Cuerpo</title>
-    <desc>Episodios y videoclips donde Plim Plim y sus amigos juegan distintos deportes y realizan actividad física de forma divertida y lúdica.</desc>
-  </programme>
-  <programme start="20261229174500 +0000" stop="20261229180000 +0000" channel="claro.mx.plim.plim">
-    <title>El Payaso Plim Plim, Un Héroe Del Corazón</title>
-    <desc>Episodios en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y hábitos positivos.</desc>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229181500 +0000" channel="claro.mx.plim.plim">
-    <title>Cantando Y Bailando Con Plim Plim</title>
-    <desc>Todas las canciones del mundo de Plim Plim y sus amigos para cantar, bailar y divertirse en familia.</desc>
-  </programme>
-  <programme start="20261229181500 +0000" stop="20261229183000 +0000" channel="claro.mx.plim.plim">
-    <title>Aprendiendo Con Plim Plim</title>
-    <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229184500 +0000" channel="claro.mx.plim.plim">
-    <title>La Hora De Nesho</title>
-    <desc>Nesho, un elefante con una gran sensibilidad y facinación por aprender cosas nuevas todos los días. Sus días en el jardín están llenos de aventuras gracias a la mágica presencia de su amigo Plim Plim.</desc>
-  </programme>
-  <programme start="20261229184500 +0000" stop="20261229190000 +0000" channel="claro.mx.plim.plim">
-    <title>Las Mágicas Historias De Plim Plim</title>
-    <desc>Episodios breves en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y los primeros hábitos positivos.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229191500 +0000" channel="claro.mx.plim.plim">
-    <title>A Trabajar En Equipo</title>
-    <desc>Episodios y canciones del mágico mundo de Plim Plim en donde el trabajo en equipo es protagonista.</desc>
-  </programme>
-  <programme start="20261229191500 +0000" stop="20261229193000 +0000" channel="claro.mx.plim.plim">
-    <title>A Compartir</title>
-    <desc>Episodios y canciones del mundo de Plim Plim en donde aprenderán a compartir con sus amigos.</desc>
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="claro.mx.plim.plim">
-    <title>La Hora De Plaza Sésamo</title>
-    <desc>Un lugar mágico lleno de aprendizaje y diversión, donde Elmo y todos sus amigos nos invitan a explorar el mundo a través de canciones, juegos y aventuras.</desc>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229201500 +0000" channel="claro.mx.plim.plim">
-    <title>El Payaso Plim Plim, Un Héroe Del Corazón</title>
-    <desc>Episodios en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y hábitos positivos.</desc>
-  </programme>
-  <programme start="20261229201500 +0000" stop="20261229203000 +0000" channel="claro.mx.plim.plim">
-    <title>Aprendiendo Con Plim Plim</title>
-    <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229204500 +0000" channel="claro.mx.plim.plim">
-    <title>Cantando Y Bailando Con Plim Plim</title>
-    <desc>Todas las canciones del mundo de Plim Plim y sus amigos para cantar, bailar y divertirse en familia.</desc>
-  </programme>
-  <programme start="20261229204500 +0000" stop="20261229210000 +0000" channel="claro.mx.plim.plim">
-    <title>Aprendiendo Con Plim Plim</title>
-    <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
+  <programme start="20261230194500 +0000" stop="20261230223000 +0000" channel="claro.mx.nacion.deportes.premium">
+    <title>Unicaja Vs Monbus Obradoiro - Liga Endesa 26/27</title>
+    <desc>La Liga ACB, conocida por motivos de patrocinio como Liga Endesa, es la principal liga de baloncesto profesional de España. La Asociación de Clubes de Baloncesto tomó las riendas de la Liga en la temporada 1983-1984 en sustitución de la Federación Española de Baloncesto, que dejó de organizar la Liga Nacional.</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229211500 +0000" channel="claro.mx.plim.plim">
     <title>A Mover El Cuerpo</title>
@@ -3316,33 +3236,93 @@
     <title>Aprendiendo Con Plim Plim</title>
     <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
   </programme>
-  <programme start="20261229141000 +0000" stop="20261229150500 +0000" channel="claro.mx.star.tve">
-    <title>Orbita Laika</title>
-    <desc>el cerebro nos hace únicos e irrepetibles. es la herramienta más fascinante de nuestro organismo, pero también la más desconocida. en este programa conoceremos todos sus secretos. entrena tus hemisferios porque órbita laika te invita a un viaje alucinante al fondo de tu cerebro.</desc>
+  <programme start="20261230150000 +0000" stop="20261230151500 +0000" channel="claro.mx.plim.plim">
+    <title>La Hora De Acuarella</title>
+    <desc>La coneja Acuarella, es una gran amiga del payaso Plim Plim, le encanta el arte, es una soñadora por naturaleza. En su paso por el jardin de infantes aprenderá sobre los valores humanos y los habitos positivos.</desc>
   </programme>
-  <programme start="20261229150500 +0000" stop="20261229160500 +0000" channel="claro.mx.star.tve">
-    <title>Salón De Té La Moderna</title>
-    <desc>emiliano deseará que rodrigo y paula pongan fin a su relación. mientras tanto, doña lázara será víctima de una extorsión por parte de juana, una antigua compañera de trabajo. por otro lado, antonia retornará tras la operación de pietro, quien aún continúa bajo observación médica.</desc>
+  <programme start="20261230151500 +0000" stop="20261230153000 +0000" channel="claro.mx.plim.plim">
+    <title>Las Mágicas Historias De Plim Plim</title>
+    <desc>Episodios breves en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y los primeros hábitos positivos.</desc>
   </programme>
-  <programme start="20261229160500 +0000" stop="20261229165500 +0000" channel="claro.mx.star.tve">
-    <title>La Promesa</title>
-    <desc>maría da a luz asistida por alonso. manuel ofrece a ciro un porcentaje de su empresa para retener a julieta cerca. adriano y martina siguen sintiéndose culpables por su traición a jacobo. ángela y curro se reconcilian.</desc>
+  <programme start="20261230153000 +0000" stop="20261230154500 +0000" channel="claro.mx.plim.plim">
+    <title>Cuidemos El Planeta</title>
+    <desc>Episodios y canciones en dónde Plim Plim y sus amigos demostrarán la importancia de cuidar el medio ambiente.</desc>
   </programme>
-  <programme start="20261229165500 +0000" stop="20261229175500 +0000" channel="claro.mx.star.tve">
-    <title>La Promesa</title>
-    <desc>la bebé de maría finalmente llora. todos en la promesa celebran su llegada. manuel oculta a ciro los motivos de su oferta, pero confiesa a julieta que la ama. leocadia y lorenzo envidian la suerte de jacobo y ciro, encargado de la finca y socio de manuel. adriano, culpable, rompe con martina.</desc>
+  <programme start="20261230154500 +0000" stop="20261230160000 +0000" channel="claro.mx.plim.plim">
+    <title>A Compartir</title>
+    <desc>Episodios y canciones del mundo de Plim Plim en donde aprenderán a compartir con sus amigos.</desc>
   </programme>
-  <programme start="20261229175500 +0000" stop="20261229191000 +0000" channel="claro.mx.star.tve">
-    <title>Desaparecida</title>
-    <desc>el sonido de un disparo en el interior del banco hace saltar las alarmas del teniente sierra, que no logra comunicar con los dos atracadores que permanecen atrincherados en la sucursal. ante la falta de noticias, la tension se apodera de los familiares de los rehenes.</desc>
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="claro.mx.plim.plim">
+    <title>La Hora De Plaza Sésamo</title>
+    <desc>Un lugar mágico lleno de aprendizaje y diversión, donde Elmo y todos sus amigos nos invitan a explorar el mundo a través de canciones, juegos y aventuras.</desc>
   </programme>
-  <programme start="20261229191000 +0000" stop="20261229200500 +0000" channel="claro.mx.star.tve">
-    <title>España De Barrio</title>
-    <desc>la primera parada es carabanchel. conocemos su historia y, sobre todo, su gente. y es que los que son de carabanchel, presumen de serlo. un claro ejemplo es el periodista juan luis cano, del dúo gomaespuma que recuerda su infancia volviendo a las aulas de su colegio.</desc>
+  <programme start="20261230163000 +0000" stop="20261230164500 +0000" channel="claro.mx.plim.plim">
+    <title>El Payaso Plim Plim, Un Héroe Del Corazón</title>
+    <desc>Episodios en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y hábitos positivos.</desc>
   </programme>
-  <programme start="20261229200500 +0000" stop="20261229205500 +0000" channel="claro.mx.star.tve">
-    <title>Documenta Rtve</title>
-    <desc>documentales de actualidad</desc>
+  <programme start="20261230164500 +0000" stop="20261230170000 +0000" channel="claro.mx.plim.plim">
+    <title>Aprendiendo Las Letras</title>
+    <desc>El aprendizaje de las letras del abecedario a través de juegos, canciones y aventuras junto a Plim Plim y sus amigos.</desc>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230171500 +0000" channel="claro.mx.plim.plim">
+    <title>Cantando Y Bailando Con Plim Plim</title>
+    <desc>Todas las canciones del mundo de Plim Plim y sus amigos para cantar, bailar y divertirse en familia.</desc>
+  </programme>
+  <programme start="20261230171500 +0000" stop="20261230173000 +0000" channel="claro.mx.plim.plim">
+    <title>Aprendiendo Con Plim Plim</title>
+    <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230174500 +0000" channel="claro.mx.plim.plim">
+    <title>A Mover El Cuerpo</title>
+    <desc>Episodios y videoclips donde Plim Plim y sus amigos juegan distintos deportes y realizan actividad física de forma divertida y lúdica.</desc>
+  </programme>
+  <programme start="20261230174500 +0000" stop="20261230180000 +0000" channel="claro.mx.plim.plim">
+    <title>El Payaso Plim Plim, Un Héroe Del Corazón</title>
+    <desc>Episodios en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y hábitos positivos.</desc>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230181500 +0000" channel="claro.mx.plim.plim">
+    <title>Cantando Y Bailando Con Plim Plim</title>
+    <desc>Todas las canciones del mundo de Plim Plim y sus amigos para cantar, bailar y divertirse en familia.</desc>
+  </programme>
+  <programme start="20261230181500 +0000" stop="20261230183000 +0000" channel="claro.mx.plim.plim">
+    <title>Aprendiendo Con Plim Plim</title>
+    <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
+  </programme>
+  <programme start="20261230183000 +0000" stop="20261230184500 +0000" channel="claro.mx.plim.plim">
+    <title>La Hora De Bam</title>
+    <desc>El oso Bam, es un gran amigo de Plim Plim, que ama la música, la comida y la diversión. En sus aventuras descubrirá el valor de la amistad y la importancia de los valores humanos.</desc>
+  </programme>
+  <programme start="20261230184500 +0000" stop="20261230190000 +0000" channel="claro.mx.plim.plim">
+    <title>Las Mágicas Historias De Plim Plim</title>
+    <desc>Episodios breves en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y los primeros hábitos positivos.</desc>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230191500 +0000" channel="claro.mx.plim.plim">
+    <title>Amigos Para Siempre</title>
+    <desc>Episodios y videoclips musicales en donde un grupo de niños y niñas aprenderán el verdadero valor de la amistad.</desc>
+  </programme>
+  <programme start="20261230191500 +0000" stop="20261230193000 +0000" channel="claro.mx.plim.plim">
+    <title>A Compartir</title>
+    <desc>Episodios y canciones del mundo de Plim Plim en donde aprenderán a compartir con sus amigos.</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="claro.mx.plim.plim">
+    <title>La Hora De Plaza Sésamo</title>
+    <desc>Un lugar mágico lleno de aprendizaje y diversión, donde Elmo y todos sus amigos nos invitan a explorar el mundo a través de canciones, juegos y aventuras.</desc>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230201500 +0000" channel="claro.mx.plim.plim">
+    <title>El Payaso Plim Plim, Un Héroe Del Corazón</title>
+    <desc>Episodios en donde Plim Plim y sus amigos viven aventuras mágicas y aprenden sobre los valores humanos y hábitos positivos.</desc>
+  </programme>
+  <programme start="20261230201500 +0000" stop="20261230203000 +0000" channel="claro.mx.plim.plim">
+    <title>Aprendiendo Los Números</title>
+    <desc>Aprender los números puede ser algo muy divertido, si Plim Plim y sus amigos te lo enseñan a través de juegos, ejercicios didácticos y canciones.</desc>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230204500 +0000" channel="claro.mx.plim.plim">
+    <title>Cantando Y Bailando Con Plim Plim</title>
+    <desc>Todas las canciones del mundo de Plim Plim y sus amigos para cantar, bailar y divertirse en familia.</desc>
+  </programme>
+  <programme start="20261230204500 +0000" stop="20261230210000 +0000" channel="claro.mx.plim.plim">
+    <title>Aprendiendo Con Plim Plim</title>
+    <desc>Contenidos didácticos que proponen estimular a los niños en el aprendizaje de números, letras, formas, colores y muchas cosas más. Aprende sonriendo de la mano del payaso Plim Plim y sus amigos.</desc>
   </programme>
   <programme start="20261229205500 +0000" stop="20261229213500 +0000" channel="claro.mx.star.tve">
     <title>Viaje Al Centro De La Tele</title>
@@ -3436,37 +3416,29 @@
     <title>Viaje Al Centro De La Tele</title>
     <desc>trepidante viaje por las canciones que nos han llegado con la coreografía puesta y que hemos bailado a lo largo de nuestra vida. temas como aserejé, la lambada, waka waka, la yenka, saturday night, no rompas más, gangman style, el baile de los pajaritos, que la detengan y otras muchas.</desc>
   </programme>
-  <programme start="20261229145000 +0000" stop="20261229165000 +0000" channel="claro.mx.tve">
-    <title>Directo Al Grano</title>
-    <desc>Magacine de actualidad social y politica con secciones de humor y de verificacion de noticias falsas. subt.</desc>
+  <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="claro.mx.star.tve">
+    <title>Salón De Té La Moderna</title>
+    <desc>juana continuará alterando a doña lázara con su mera presencia. paralelamente, laurita irá adquiriendo cada vez mayor protagonismo en el rodaje, mientras antonia seguirá sin recibir noticias de pietro.</desc>
   </programme>
-  <programme start="20261229165000 +0000" stop="20261229175000 +0000" channel="claro.mx.tve">
-    <title>El Cazador</title>
-    <desc>El cazador, un formato en el que cuatro concursantes anonimos unen sus conocimientos para ganar al cazador, un autentico profesional de los concursos televisivos. se trata de un concurso de itv adaptado en varios paises. subt.</desc>
+  <programme start="20261230163000 +0000" stop="20261230172000 +0000" channel="claro.mx.star.tve">
+    <title>La Promesa</title>
+    <desc>la bebé de maría finalmente llora. todos en la promesa celebran su llegada. manuel oculta a ciro los motivos de su oferta, pero confiesa a julieta que la ama. leocadia y lorenzo envidian la suerte de jacobo y ciro, encargado de la finca y socio de manuel. adriano, culpable, rompe con martina.</desc>
   </programme>
-  <programme start="20261229175000 +0000" stop="20261229184000 +0000" channel="claro.mx.tve">
-    <title>Saber Y Ganar</title>
-    <desc>Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. segundo de los cinco especiales dedicados a la semana de la ciencia y la tecnologia. subt.</desc>
+  <programme start="20261230172000 +0000" stop="20261230181500 +0000" channel="claro.mx.star.tve">
+    <title>La Promesa</title>
+    <desc>el doctor confirma que la hija de maría está sana. adriano rompe con martina definitivamente. petra evita hablar de su hermana tomasa con la que hace quince años que no habla. manuel presiona a ciro: acepta el 5 o se queda sin nada.</desc>
   </programme>
-  <programme start="20261229184000 +0000" stop="20261229184500 +0000" channel="claro.mx.tve">
-    <title>Esto Es España</title>
-    <desc>Subt.</desc>
+  <programme start="20261230181500 +0000" stop="20261230192500 +0000" channel="claro.mx.star.tve">
+    <title>Sequía</title>
+    <desc>daniela descubre que ortiz estuvo en casa de antonio antes de su muerte. amalia cree que uno de los cadáveres es de su hijo joaquim. daniela y hélder se encuentran para intercambiarse pruebas. un motorista misterioso intenta robárselas y pone la vida de hélder en grave peligro.</desc>
   </programme>
-  <programme start="20261229184500 +0000" stop="20261229193000 +0000" channel="claro.mx.tve">
-    <title>Malas Lenguas</title>
-    <desc>Magacine de actualidad social y politica y verificacion de noticias falsas. subt.</desc>
+  <programme start="20261230192500 +0000" stop="20261230201500 +0000" channel="claro.mx.star.tve">
+    <title>Me Meto En Un Jardin</title>
+    <desc>en este episodio, mercedes milá se reencuentra con óscar camps en el puerto de barcelona y visita el open arms en plena preparación de misión. tras una noche en un camping de arenys de mar, se citan en el jardín botánico marimurtra, donde comparten su historia junto al mediterráneo.</desc>
   </programme>
-  <programme start="20261229193000 +0000" stop="20261229195500 +0000" channel="claro.mx.tve">
-    <title>Aqui La Tierra</title>
-    <desc>Magacine de naturaleza e informacion meteorologica subt.</desc>
-  </programme>
-  <programme start="20261229195500 +0000" stop="20261229204500 +0000" channel="claro.mx.tve">
-    <title>Telediario 2</title>
-    <desc>Programa de noticias diarias nacionales e internacionales en directo subt.</desc>
-  </programme>
-  <programme start="20261229204500 +0000" stop="20261229205500 +0000" channel="claro.mx.tve">
-    <title>Teledeporte 2</title>
-    <desc>Actualidad deportiva diaria nacional e internacional. subt.</desc>
+  <programme start="20261230201500 +0000" stop="20261230210500 +0000" channel="claro.mx.star.tve">
+    <title>Hundidos</title>
+    <desc>nuestro equipo de buzos, con carlos a la cabeza, sale en busca del solway, un vapor inglés construido en 1841, hundido a 20 metros de profundidad en los bajos de baldaio, en a coruña.</desc>
   </programme>
   <programme start="20261229205500 +0000" stop="20261229212500 +0000" channel="claro.mx.tve">
     <title>Cifras Y Letras</title>
@@ -3556,21 +3528,37 @@
     <title>Directo Al Grano</title>
     <desc>Magacine de actualidad social y politica con secciones de humor y de verificacion de noticias falsas.</desc>
   </programme>
-  <programme start="20261229142000 +0000" stop="20261229160000 +0000" channel="claro.mx.universal.cinema.hd">
-    <title>Operación Regalo</title>
-    <desc>Santa falla con un solo regalo y Arthur, su hijo menor, parte en una misión contrarreloj con un elfo rebelde y el abuelo Santa para salvar la Navidad. Una aventura llena de emoción, magia y espíritu navideño!</desc>
+  <programme start="20261230165000 +0000" stop="20261230175500 +0000" channel="claro.mx.tve">
+    <title>El Cazador</title>
+    <desc>El cazador, un formato en el que cuatro concursantes anonimos unen sus conocimientos para ganar al cazador, un autentico profesional de los concursos televisivos. se trata de un concurso de itv adaptado en varios paises.</desc>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229174000 +0000" channel="claro.mx.universal.cinema.hd">
-    <title>La Pantera Rosa</title>
-    <desc>Cuando matan al entrenador del equipo de fútbol francés con un dardo envenenado en el estadio al final de un partido y su costoso anillo con el enorme diamante Pantera Rosa desaparece, el ambicioso inspector Dreyfus asigna el caso al peor inspector de policía: Jacques Cousteau. Su intención es distraer a la prensa mientras usa a sus mejores hombres para atrapar al ladrón asesino.</desc>
+  <programme start="20261230175500 +0000" stop="20261230184000 +0000" channel="claro.mx.tve">
+    <title>Saber Y Ganar</title>
+    <desc>Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. tercero de los cinco especiales dedicados a la semana de la ciencia y la tecnologia.</desc>
   </programme>
-  <programme start="20261229174000 +0000" stop="20261229191500 +0000" channel="claro.mx.universal.cinema.hd">
-    <title>La Pantera Rosa 2</title>
-    <desc>El disparatado detective predilecto del público, el inspector Jacques Clouseau, está de vuelta con otra extravagante aventura. Esta vez, Clouseau se une a un grupo de detectives igualmente incompetentes para impedir que un ladrón robe artefactos de valor histórico. Podrá este grupo de ineptos estar a la altura de su diligente rival?</desc>
+  <programme start="20261230184000 +0000" stop="20261230184500 +0000" channel="claro.mx.tve">
+    <title>Esto Es España</title>
+    <desc>Cordoba, conocida como la ciudad de las tres culturas, alberga tesoros como la Mezquita Catedral y Medina Azahara. Enrique Alex nos guia por su rica historia, patios y gastronomia, ademas de vivir la pasion de la feria. SUBT.</desc>
   </programme>
-  <programme start="20261229191500 +0000" stop="20261229204000 +0000" channel="claro.mx.universal.cinema.hd">
-    <title>La Vida Secreta De Tus Mascotas 2</title>
-    <desc>Max enfrenta nuevos desafíos cuando su dueña se casa y tiene un bebé. Mientras tanto, Snowball y las mascotas emprenden una misión para rescatar a un cachorro de tigre blanco de un cruel circo.</desc>
+  <programme start="20261230184500 +0000" stop="20261230193000 +0000" channel="claro.mx.tve">
+    <title>Malas Lenguas</title>
+    <desc>Magacine de actualidad social y politica y verificacion de noticias falsas.</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230195500 +0000" channel="claro.mx.tve">
+    <title>Aqui La Tierra</title>
+    <desc>Magacine de naturaleza e informacion meteorologica</desc>
+  </programme>
+  <programme start="20261230195500 +0000" stop="20261230204500 +0000" channel="claro.mx.tve">
+    <title>Telediario 2</title>
+    <desc>Programa de noticias diarias nacionales e internacionales en directo</desc>
+  </programme>
+  <programme start="20261230204500 +0000" stop="20261230205500 +0000" channel="claro.mx.tve">
+    <title>Teledeporte 2</title>
+    <desc>Actualidad deportiva diaria nacional e internacional.</desc>
+  </programme>
+  <programme start="20261230205500 +0000" stop="20261230212500 +0000" channel="claro.mx.tve">
+    <title>Cifras Y Letras</title>
+    <desc>En este nuevo programa de cifras y letras, un nuevo aspirante se enfrentara al campeon en una primera ronda y en los cuatros duelos, para conseguir hacerse con el titulo de campeon y optar al bote del programa en la ronda final.</desc>
   </programme>
   <programme start="20261229204000 +0000" stop="20261229220500 +0000" channel="claro.mx.universal.cinema.hd">
     <title>Madagascar 2</title>
@@ -3624,61 +3612,21 @@
     <title>Trolls 2: Gira Mundial</title>
     <desc>Trolls 2 World Tour es una nueva aventura que llevará a Poppy y Branch a descubrir la existencia de otras seis tribus de Trolls, cada una devota a seis diferentes géneros musicales: Funk, Country, Techno, Clásica, Pop y Rock.</desc>
   </programme>
-  <programme start="20261229145000 +0000" stop="20261229151500 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Brooklyn Nine-Nine</title>
-    <desc>T2 -Ep.14: La defensa concluye. Cuando el trabajo de Sophia se interpone entre su relación con Jake, él intenta suavizar su relación con el jefe de ella.</desc>
+  <programme start="20261230150000 +0000" stop="20261230164000 +0000" channel="claro.mx.universal.cinema.hd">
+    <title>Vivo</title>
+    <desc>Vivo, una martucha amante de la música, emprende una emocionante aventura desde La Habana hasta Miami junto a la enérgica Gabi para entregar una emotiva canción escrita para alguien muy especial.</desc>
   </programme>
-  <programme start="20261229151500 +0000" stop="20261229154000 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Brooklyn Nine-Nine</title>
-    <desc>T2 -Ep.15: La ciudad de los rompevientos. Jake está desconsolado por Sophia pero se le levanta el ánimo cuando invitan a la brigada a unos ejercicios de simulacro terrorista de Seguridad Nacional. Es decir, hasta que el agente al mando le asigna el pobre papel de hacer de rehén.</desc>
+  <programme start="20261230164000 +0000" stop="20261230183500 +0000" channel="claro.mx.universal.cinema.hd">
+    <title>La Familia Mitchell Vs. Las Máquinas</title>
+    <desc>La joven Katie Mitchell inicia un viaje por carretera con su familia rumbo a su primer año en la escuela de cine. Pero sus planes de unión familiar se ven interrumpidos cuando los dispositivos electrónicos del mundo cobran vida y comienzan una rebelión.</desc>
   </programme>
-  <programme start="20261229154000 +0000" stop="20261229160500 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T5 -Ep.20: El Retiro de Jerry. Leslie trata de conmemorar la jubilación de Jerry.</desc>
+  <programme start="20261230183500 +0000" stop="20261230205000 +0000" channel="claro.mx.universal.cinema.hd">
+    <title>Spider-Man: Lejos De Casa</title>
+    <desc>Peter Parker viaja a Europa con sus amigos, pero sus planes cambian cuando Nick Fury lo recluta para enfrentar criaturas elementales que amenazan el continente. Spider-Man vuelve a la acción.</desc>
   </programme>
-  <programme start="20261229160500 +0000" stop="20261229163000 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T5 -Ep.21: Voto Decisivo. Leslie trata de convencer al concejal Jamm de rescatar el parque local de mini golf.</desc>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229165500 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T5 -Ep.22: Ahora Están Mejor?. Leslie celebra su primer año como concejal.</desc>
-  </programme>
-  <programme start="20261229165500 +0000" stop="20261229172000 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T6 -Ep.1: Londres, Parte 1. Leslie se dirige a Londres. Parte 1 de 2.</desc>
-  </programme>
-  <programme start="20261229172000 +0000" stop="20261229174500 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T6 -Ep.2: Londres, Parte 2. Leslie se dirige a Londres. Parte 2 de 2.</desc>
-  </programme>
-  <programme start="20261229174500 +0000" stop="20261229181000 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T6 -Ep.3: El Clásico Pawnee-Eagleton. Leslie Amy Poehler, Ben Adam Scott y Chris Rob Lowe visitan Eagleton para discutir asuntos financieros con la concejal Ingrid de Forest actriz invitada Kristen Bell.</desc>
-  </programme>
-  <programme start="20261229181000 +0000" stop="20261229183500 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T6 -Ep.4: Tu Otro Yo. Eagleton y Pawnee unen fuerzas.</desc>
-  </programme>
-  <programme start="20261229183500 +0000" stop="20261229190000 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>Parks And Recreation</title>
-    <desc>T6 -Ep.5: Acáblaos!. Leslie se ve involucrada en un escándalo.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229192500 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>The Office</title>
-    <desc>T7 -Ep.27: Comisión de búsqueda, Parte 2. Comienza la búsqueda de un gerente nuevo. Jim Carrey, Will Arnett, Ricky Gervais, Catherine Tate, James Spader, Ray Romano y Kathy Bates son las estrellas invitadas.</desc>
-  </programme>
-  <programme start="20261229192500 +0000" stop="20261229195000 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>The Office</title>
-    <desc>T8 -Ep.1: La lista. Dunder Mifflin es finalmente anunciado como el nuevo Gerente Regional, quien se enfrenta a una crisis - dos veces ganador del Emmy James Spader se une al reparto.</desc>
-  </programme>
-  <programme start="20261229195000 +0000" stop="20261229201500 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>The Office</title>
-    <desc>T8 -Ep.2: El Incentivo. Robert California propone desafíar a la compañía Scranton a duplicar sus ventas.</desc>
-  </programme>
-  <programme start="20261229201500 +0000" stop="20261229204000 +0000" channel="claro.mx.universal.comedy.hd">
-    <title>The Office</title>
-    <desc>T8 -Ep.3: La lotería. Todos los trabajadores del almacén ganan la lotería.</desc>
+  <programme start="20261230205000 +0000" stop="20261230225500 +0000" channel="claro.mx.universal.cinema.hd">
+    <title>Uncharted: Fuera Del Mapa</title>
+    <desc>El cazador de tesoros Nathan Drake descubre la ubicación de El Dorado, la legendaria ciudad dorada de Sudamérica.</desc>
   </programme>
   <programme start="20261229204000 +0000" stop="20261229210500 +0000" channel="claro.mx.universal.comedy.hd">
     <title>Ghosts</title>
@@ -3852,37 +3800,61 @@
     <title>Brooklyn Nine-Nine</title>
     <desc>T2 -Ep.23: Johnny y Dora. Jake y Amy trabajan de incógnito para atrapar al ladrón de identidades más famoso de Brooklyn y el caso los acerca el uno al otro mucho.</desc>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229154500 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Asesinatos En Navidad</title>
-    <desc>T7 -Ep.6: Cuando un estudiante universitario. Cuando un estudiante universitario es hallado muerto al costado de una carretera, los detectives se enfrentan a la posibilidad de que el asesino haya sido una de las muchas personas que estaban festejando para recibir el año nuevo.</desc>
+  <programme start="20261230152000 +0000" stop="20261230154500 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Brooklyn Nine-Nine</title>
+    <desc>T3 -Ep.1: El nuevo capitán. Holt ha sido trasladado al departamento de relaciones públicas de la Policía de Nueva York, y la llegada del nuevo capitán provoca el caos en la comisaría, a pesar de los esfuerzos de Terry por mantener a todo el mundo en su sitio.</desc>
   </programme>
-  <programme start="20261229154500 +0000" stop="20261229163000 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Un Motivo Para Matar</title>
-    <desc>T2 -Ep.3: Motocicletas, Asesinato y Misterio. Una franca personalidad de radio y defensora de los veteranos es asesinada a tiros en su propia habitación. Sus fuertes opiniones la convirtieron en un objetivo, o una letanía de secretos familiares la llevó a su asesinato?</desc>
+  <programme start="20261230154500 +0000" stop="20261230161000 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Brooklyn Nine-Nine</title>
+    <desc>T3 -Ep.2: El funeral. La 99 experimenta otro cambio de personal que puede poner en peligro la incipiente relación entre Jake y Amy. Mientras tanto, Terry asiste a Holt en un importante asunto de relaciones públicas, y Rosa y Gina intentan convencer a Charles de que reconsidere su afecto por otra agente.</desc>
   </programme>
-  <programme start="20261229163000 +0000" stop="20261229171500 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Un Motivo Para Matar</title>
-    <desc>T2 -Ep.4: Una dosis saludable de asesinato. Una popular quiropráctica está sano un día pero muere dolorosamente al día siguiente. Cuando los médicos descubren que la razón de su muerte está lejos de ser causas naturales, la policía debe descubrir quién querría que una mujer con una vida aparentemente perfecta muriera.. y por qué.</desc>
+  <programme start="20261230161000 +0000" stop="20261230163500 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.6: La Obstrucción. Leslie lucha por su derecho al voto.</desc>
   </programme>
-  <programme start="20261229171500 +0000" stop="20261229180000 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Parejas Asesinas</title>
-    <desc>T4 -Ep.3: Michelle Michaud y James Daveggio. Michelle Michaud y James Daveggio eran una pareja poco probable. Michelle era una prostituta de alto precio con una doble vida. Trabajaba como voluntaria en la iglesia durante el día y vendía su cuerpo por la noche. James era un delincuente sexual convicto y tenía antecedentes de agresión sexual. Después de conocerse en un bar una noche, comenzó su intensa relación sexual.</desc>
+  <programme start="20261230163500 +0000" stop="20261230170000 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.7: Las Reelecciones. Leslie se enfrenta al día de las reelecciones durante el Halloween.</desc>
   </programme>
-  <programme start="20261229180000 +0000" stop="20261229184500 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Parejas Asesinas</title>
-    <desc>T4 -Ep.4: Sara Aldrete y Adolfo Constanzo. Sara Aldrete nació en Matamoros, México, al sur de la frontera con Texas. Midiendo 1,85 mts., era una mujer impresionante y sobresalía en los deportes. Asistió a la universidad en los Estados Unidos, donde fue una estudiante modelo y obtuvo un título en educación física. Aldrete tenía la costumbre de enamorarse de hombres peligrosos, y en 1987 comenzó a salir con Gilberto Sosa, un narcotraficante de la poderosa familia criminal Hernández.</desc>
+  <programme start="20261230170000 +0000" stop="20261230172500 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.8: Fluoruro. Leslie juega con los Potros y lucha por salvar el agua potable de Pawnee.</desc>
   </programme>
-  <programme start="20261229184500 +0000" stop="20261229193000 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Un Asesino Inesperado</title>
-    <desc>T1 -Ep.1: Homicidio en la Familia Moderna. Cuando la investigación policial del asesinato de una pareja profundamente religiosa desentierra oscuros secretos familiares, las pistas conducen a un inesperado sospechoso.</desc>
+  <programme start="20261230172500 +0000" stop="20261230175000 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.9: Los Conos de Dunshire. Leslie no aceptará un no como respuesta.</desc>
   </programme>
-  <programme start="20261229193000 +0000" stop="20261229201500 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Un Asesino Inesperado</title>
-    <desc>T1 -Ep.2: Muriendo por Verte. Una popular estudiante universitaria aparece muerta en medio del campus, pero la policía sospecha que sus amigos y amantes pudieran estar involucrados.</desc>
+  <programme start="20261230175000 +0000" stop="20261230181500 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.10: Segundo chunce. Leslie toma una importante decisión para su futuro: Episodio número 100 de Parks and Recreation.</desc>
   </programme>
-  <programme start="20261229201500 +0000" stop="20261229210000 +0000" channel="claro.mx.universal.crime.hd">
-    <title>Hermanos Asesinos</title>
-    <desc>T2 -Ep.3: Los Suh. El sueño americano de una familia inmigrante se convierte en una pesadilla cuando una retorcida hermana manipula a su hermano menor, el mejor alumno de la clase, para que cometa un asesinato.</desc>
+  <programme start="20261230181500 +0000" stop="20261230184000 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.11: Un Nuevo Comienzo. Leslie comienza un nuevo capítulo en su vida.</desc>
+  </programme>
+  <programme start="20261230184000 +0000" stop="20261230190500 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.12: Mercado de Agricultores. Un mercado local de agricultores despierta la atención de Leslie.</desc>
+  </programme>
+  <programme start="20261230190500 +0000" stop="20261230193000 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>Parks And Recreation</title>
+    <desc>T6 -Ep.13: Ann y Chris. Leslie organiza una fiesta de despedida.</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230195500 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>The Office</title>
+    <desc>T8 -Ep.4: Fiesta campestre. Andy organiza una fiesta en el jardín en Scrute Farms y los invitados estrellas son Josh Groban, Stephen Collins y Dee Wallace.</desc>
+  </programme>
+  <programme start="20261230195500 +0000" stop="20261230202000 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>The Office</title>
+    <desc>T8 -Ep.5: El miedo. En el Halloween mas espeluznante de la historia de Dunder Mifflin son revelados todos sus miedos.</desc>
+  </programme>
+  <programme start="20261230202000 +0000" stop="20261230204500 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>The Office</title>
+    <desc>T8 -Ep.6: El cataclismo. Dwight inicia un sistema para encontrar errores en la oficina.</desc>
+  </programme>
+  <programme start="20261230204500 +0000" stop="20261230211000 +0000" channel="claro.mx.universal.comedy.hd">
+    <title>The Office</title>
+    <desc>T8 -Ep.7: La sustituta de Pam. Pam entrena a su reemplazo quien tomara su lugar temporalmente mientras ella está ausente por maternidad.</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229214500 +0000" channel="claro.mx.universal.crime.hd">
     <title>Hermanos Asesinos</title>
@@ -3980,37 +3952,37 @@
     <title>Casey Anthony: Where The Truth Lies</title>
     <desc>T1 -Ep.1: Por qué mentir?. Por primera vez, Casey Anthony se sincera y sólo pide que la escuchen.</desc>
   </programme>
-  <programme start="20261229143000 +0000" stop="20261229152000 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>FBI</title>
-    <desc>T5 -Ep.20: Privilegio. Todas las miradas se posan sobre el equipo mientras tratan de descubrir quién secuestró al único hijo de un prominente senador estadounidense. La investigación pone al descubierto un posible vínculo con un caso similar que fue hecho a un lado por las autoridades locales.</desc>
+  <programme start="20261230152500 +0000" stop="20261230161500 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Un Motivo Para Matar</title>
+    <desc>T2 -Ep.5: Los mejores amigos. Cuando el cuerpo del vendedor de seguros, Brian Davis, es hallado junto a un pantano en Calcasieu Parish, Louisiana, la policía descubre que él era un hombre con una vida llena de secretos.</desc>
   </programme>
-  <programme start="20261229152000 +0000" stop="20261229160500 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>FBI</title>
-    <desc>T5 -Ep.21: En conflicto. Después de encontrar un grupo de adolescentes muertos por sobredosis, el equipo se apresura a encontrar el peligroso vendedor de drogas y su proveedor.</desc>
+  <programme start="20261230161500 +0000" stop="20261230170000 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Un Motivo Para Matar</title>
+    <desc>T2 -Ep.6: Terror doméstico. Un oficial naval que ascendió de rango y una vez interrogó a terroristas en la Bahía de Guantánamo es hallado por su esposa, muerto, dentro de una habitación de hotel en Florida.</desc>
   </programme>
-  <programme start="20261229160500 +0000" stop="20261229165000 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>FBI: Most Wanted</title>
-    <desc>T4 -Ep.22: El cielo se cae. El equipo ayuda a Remy a atrapar al verdadero asesino de su hermano, 25 años después de la muerte de Mikey.</desc>
+  <programme start="20261230170000 +0000" stop="20261230174500 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Parejas Asesinas</title>
+    <desc>T4 -Ep.5: Carol Bundy y Douglas Clark. Desde el momento en que Doug Clark vio a Carol Bundy en un bar, supo que ella era justo lo que él necesitaba. Parecía insegura, desesperada y solitaria. Carol ciertamente estaba deprimida cuando Doug se centró en ella. Su novio casado acababa de dejarla y había venido al bar para ahogar sus penas. La pareja comenzó a verse regularmente y Doug se sintió tan cercano a Carol que comenzó a revelar sus secretos más oscuros.</desc>
   </programme>
-  <programme start="20261229165000 +0000" stop="20261229173500 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>FBI: Most Wanted</title>
-    <desc>T5 -Ep.1: Más allá del deber. La Fuerza de Tareas de Fugitivos se dirige a Virginia con su integrante más nuevo, Nina Chase, cuando un misterioso negocio tiene como resultado muchas víctimas mortales.</desc>
+  <programme start="20261230174500 +0000" stop="20261230183000 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Parejas Asesinas</title>
+    <desc>T4 -Ep.6: Charlene y Gerald Gallego. Charlene creció como la hija privilegiada de un rico vicepresidente de una cadena de supermercados. Pero el estilo de vida del jet-set de la familia se detuvo cuando la madre de Charlene tuvo un accidente automovilístico que puso en peligro su vida. Cuando llegó a su adolescecia, dejó que sus notas bajaran y comenzó a salir con chicos y a salir de fiesta. Sus padres rápidamente perdieron el control de ella.</desc>
   </programme>
-  <programme start="20261229173500 +0000" stop="20261229182000 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>FBI: Most Wanted</title>
-    <desc>T5 -Ep.2: Pisadas. La fuerza de tareas de fugitivos trabaja a toda máquina luego de múltiples ataques con bombas a oficiales de la policía de Nueva York retirados.</desc>
+  <programme start="20261230183000 +0000" stop="20261230191500 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Un Asesino Inesperado</title>
+    <desc>T1 -Ep.3: Una Retorcida Conexión. Una madre de los suburbios es asesinada en su propio hogar, enviando a los investigadores tras la huella de un esquivo homicida que nadie imaginó.</desc>
   </programme>
-  <programme start="20261229182000 +0000" stop="20261229191000 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>Apolo Bajo Fuego</title>
-    <desc>T2 -Ep.8. Cuando Zara y Vincent se enteran de que Sebastián, el socio de Yuri, ha contagiado a Valeria en un estadio lleno de gente, saben que solo tienen una hora para llegar hasta ella antes de que se vuelva contagiosa. Con tantas vidas en juego, lograrán detener el plan de Yuri antes de que sea demasiado tarde?.</desc>
+  <programme start="20261230191500 +0000" stop="20261230200000 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Un Asesino Inesperado</title>
+    <desc>T1 -Ep.4: Cuando el Odio Mata. La policía de un pequeño pueblo de Luisiana investiga el misterioso y brutal homicidio de un amable vecino sin enemigos conocidos.</desc>
   </programme>
-  <programme start="20261229191000 +0000" stop="20261229200500 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>Apples Never Fall</title>
-    <desc>T1 -Ep.4: Brooke. Durante una tormenta, Brooke enfrenta sus problemas personales mientras los detectives siguen una pista nueva.</desc>
+  <programme start="20261230200000 +0000" stop="20261230204500 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Hermanos Asesinos</title>
+    <desc>T2 -Ep.5: Los Defrancisco. Cuando se encuentra un cuerpo gravemente quemado en las afueras de Chicago, la policía trabaja incansablemente para localizar al asesino de este joven y trabajador camionero.</desc>
   </programme>
-  <programme start="20261229200500 +0000" stop="20261229205500 +0000" channel="claro.mx.universal.premiere.hd">
-    <title>Apples Never Fall</title>
-    <desc>T1 -Ep.5: Troy. Troy toma una decisión arriesgada mientras evade a la policía, que sabe que está ocultando información clave.</desc>
+  <programme start="20261230204500 +0000" stop="20261230213000 +0000" channel="claro.mx.universal.crime.hd">
+    <title>Hermanos Asesinos</title>
+    <desc>T2 -Ep.6: Los Young. Cuando los clientes de un bar rural son asesinados al estilo ejecución, dos decididos detectives trabajan para localizar a un par de hermanos asesinos y resolver el crimen más atroz en la historia del pequeño pueblo.</desc>
   </programme>
   <programme start="20261229205500 +0000" stop="20261229214500 +0000" channel="claro.mx.universal.premiere.hd">
     <title>Apples Never Fall</title>
@@ -4104,37 +4076,33 @@
     <title>FBI</title>
     <desc>T5 -Ep.22: Complejo de Dios. Cuando un médico prominente es hallado muerto, ejecutado de manera ritualista, el equipo debe correr contrarreloj para encontrar a un asesino serial motivado por la religión. Además, Scola se enfrenta a una decisión de vida o muerte.</desc>
   </programme>
-  <programme start="20261229145000 +0000" stop="20261229153500 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.5: La maldad y los rumores. Heather habla con sus hijas sobre el efecto que ha tenido su libro en ellas. Whitney y Justin luchan con sus roles cambiantes ahora que Justin ha vuelto al trabajo.</desc>
+  <programme start="20261230150000 +0000" stop="20261230154500 +0000" channel="claro.mx.universal.premiere.hd">
+    <title>FBI</title>
+    <desc>T6 -Ep.1: Toda la furia. Cuando a causa de una explosión en un autobús mueren varias personas inocentes, el equipo entra en acción. Scola trata de equilibrar la paternidad y el trabajo.</desc>
   </programme>
-  <programme start="20261229153500 +0000" stop="20261229162000 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.6: Después del rumor. El rumor acerca del matrimonio de Angie tiene un efecto dominó en el grupo. Meredith encuentra consuelo en su familia después de un incidente traumático en la carretera..</desc>
+  <programme start="20261230154500 +0000" stop="20261230163000 +0000" channel="claro.mx.universal.premiere.hd">
+    <title>FBI</title>
+    <desc>T6 -Ep.2: Remordimiento. Después de que el matan al presidente del Banco de la Reserva Federal de Nueva York mientras trataba de ayudar a una joven en peligro, el equipo se apresura a encontrar al asesino y a la mujer desaparecida.</desc>
   </programme>
-  <programme start="20261229162000 +0000" stop="20261229170500 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.7: Una rama de olivo con espinas. Se revela el estado civil del hijo de Mary. Meredith se retira del grupo y asiste a los premios GLAAD.</desc>
+  <programme start="20261230163000 +0000" stop="20261230171500 +0000" channel="claro.mx.universal.premiere.hd">
+    <title>FBI: Most Wanted</title>
+    <desc>T5 -Ep.3: El espíritu de la máquina. Cuando la mujer cuyo rostro es la cara de un popular robot de IA es encontrada violentamente asesinada dentro de la habitación de un hotel de Brooklyn, la Fuerza de Tareas de Fugitivos entra en acción.</desc>
   </programme>
-  <programme start="20261229170500 +0000" stop="20261229175000 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.8: Mamás, misiones y matrimonio. Las tensiones aumentan cuando Mónica cena con su madre. Angie acude a su padre para pedirle consejo. Lisa se centra en la planificación de fiestas. Whitney se encuentra con Mary para cenar.</desc>
+  <programme start="20261230171500 +0000" stop="20261230180000 +0000" channel="claro.mx.universal.premiere.hd">
+    <title>FBI: Most Wanted</title>
+    <desc>T5 -Ep.4: Vacío. La Fuerza de Tareas de Fugitivos se dirige al norte del estado en busca de mujeres indígenas desaparecidas y asesinadas, y del asesino serial responsable.</desc>
   </programme>
-  <programme start="20261229175000 +0000" stop="20261229184500 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.9: No vengas por mi baño de sonido. Después de que Angie y Monica se reconcilian, Angie queda atrapada en medio de la disputa entre Lisa y Monica.</desc>
+  <programme start="20261230180000 +0000" stop="20261230193500 +0000" channel="claro.mx.universal.premiere.hd">
+    <title>FBI: Most Wanted</title>
+    <desc>T5 -Ep.5: Desesperados. Cuando un equipo de debate de escuela secundaria y su profesor de inglés son secuestrados en una zona rural de Pensilvania, la Fuerza de Tareas de Fugitivos corre a la escena para averiguar quién los secuestró.</desc>
   </programme>
-  <programme start="20261229184500 +0000" stop="20261229193000 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.10: Los mormones tienen mala reputación. En un sorprendente giro de los acontecimientos, Lisa se siente traicionada por Angie y protegida por Heather.</desc>
+  <programme start="20261230193500 +0000" stop="20261230203000 +0000" channel="claro.mx.universal.premiere.hd">
+    <title>Apples Never Fall</title>
+    <desc>T1 -Ep.7: Joy. Un arresto revela la verdad, dejando pasmada a la comunidad y destrozada a la familia Delaney.</desc>
   </programme>
-  <programme start="20261229193000 +0000" stop="20261229201500 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.11: Si pudiera hacer retroceder el tiempo. Heather propone un viaje grupal para celebrar el cumpleaños de Mónica, lo que provoca que las tensiones no resueltas entre Mónica y Lisa alcancen un punto de quiebre.</desc>
-  </programme>
-  <programme start="20261229201500 +0000" stop="20261229210000 +0000" channel="claro.mx.universal.reality.hd">
-    <title>The Real Housewives Of Salt Lake City</title>
-    <desc>T4 -Ep.12: Disculpas heladas. Heather propone un viaje grupal para celebrar el cumpleaños de Mónica, lo que provoca que las tensiones no resueltas entre Mónica y Lisa alcancen un punto de quiebre.</desc>
+  <programme start="20261230203000 +0000" stop="20261230211000 +0000" channel="claro.mx.universal.premiere.hd">
+    <title>Based On A True Story</title>
+    <desc>T2 -Ep.1: Oro líquido. A Ava y Nathan les cuesta la paternidad y tratan a convencer a Matt de que regrese a casa.</desc>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229214500 +0000" channel="claro.mx.universal.reality.hd">
     <title>Bajo Cubierta</title>
@@ -4248,13 +4216,33 @@
     <title>La Vida Después De Top Chef</title>
     <desc>T1 -Ep.3: Corazones de pato y baguettes francesas. Richard entrevista a posibles chefs para The Spence y se esfuerza para reivindicarse con su frustrada esposa concediéndole su inquietante deseo de cumpleaños.</desc>
   </programme>
-  <programme start="20261229050000 +0000" stop="20261229170000 +0000" channel="claro.mx.uno.tv">
-    <title>Las Noticias En Claro</title>
-    <desc>Noticiero De Referencia Obligada En El Periodismo En México Y El Mundo. La Trayectoria De Su Conductor, José Cárdenas Ha Convertido A Este Espacio De Noticias En Consulta Obligada Para Los Especialistas En Temas De Política. Espacio Informativo Que Destaca Por El Puntual Análisis De Temas Coyunturales En Voz De Colaboradores Del Nivel De Jesús Silva Herzog-Márquez María Amparo Casar, Alejandra Cullen, Carlos Elizondo Mayer-Serra Y José Antonio Valdés Peña.</desc>
+  <programme start="20261230151000 +0000" stop="20261230155500 +0000" channel="claro.mx.universal.reality.hd">
+    <title>La Vida Después De Top Chef</title>
+    <desc>T1 -Ep.4: Esquila hoy, entra a la médula mañana. Después de una emotiva despedida de su madre, Fabio viaja a Nueva York para hacer una aparición como chef famoso en Good Morning America.</desc>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="claro.mx.uno.tv">
-    <title>Uno Noticias</title>
-    <desc>Noticiero Que Destaca Por La Presencia Siempre Fresca De Sus Conductores Cuya Trayectoria En El Periodismo Garantiza Credibilidad Y Certeza En Los Contenidos. Las Noticias Nacionales E Internacionales, Así Como Las Tendencias En Redes Sociales Y Espectáculos Tienen El Mejor Escaparate En Este Espacio Informativo.</desc>
+  <programme start="20261230155500 +0000" stop="20261230164000 +0000" channel="claro.mx.universal.reality.hd">
+    <title>La Vida Después De Top Chef</title>
+    <desc>T1 -Ep.5: Buena suerte con eso. Richard, agotado, lleva a cabo una estresante degustación de menú para sus quisquillosos socios y critica la construcción de The Spence.</desc>
+  </programme>
+  <programme start="20261230164000 +0000" stop="20261230172500 +0000" channel="claro.mx.universal.reality.hd">
+    <title>La Vida Después De Top Chef</title>
+    <desc>T1 -Ep.6: El monte Viviani entra en erupción. Con solo una semana para su apertura, Spike y su familia luchan por dejar listo para el público al Good Stuff de Crystal City. Jen pone en espera su restaurante temporal para viajar a Los Ángeles y ayuda a Fabio a preparar una extravagante cena benéfica.</desc>
+  </programme>
+  <programme start="20261230172500 +0000" stop="20261230181000 +0000" channel="claro.mx.universal.reality.hd">
+    <title>La Vida Después De Top Chef</title>
+    <desc>T1 -Ep.7: Cocinemos el lanzamiento. Fabio y Jacopo intentan causar sensación en el negocio de las bebidas con una degustación VIP de su nueva línea de martinis.</desc>
+  </programme>
+  <programme start="20261230181000 +0000" stop="20261230185500 +0000" channel="claro.mx.universal.reality.hd">
+    <title>La Vida Después De Top Chef</title>
+    <desc>T1 -Ep.8: La elección de la primera dama. Aun esforzándose por encontrar un equilibrio entre su vida laboral y personal, Fabio se reúne con su coach de vida y logra un avance impactante sobre su secreto y doloroso pasado.</desc>
+  </programme>
+  <programme start="20261230185500 +0000" stop="20261230195500 +0000" channel="claro.mx.universal.reality.hd">
+    <title>The Traitors</title>
+    <desc>T2 -Ep.1: Traidores, impostores y estafadores. Un elenco de estrellas llega a Escocia; los Traidores son elegidos, pero esta vez hay un giro inesperado.</desc>
+  </programme>
+  <programme start="20261230195500 +0000" stop="20261230210000 +0000" channel="claro.mx.universal.reality.hd">
+    <title>The Traitors</title>
+    <desc>T2 -Ep.2: Bienvenido al lado oscuro. Los Traidores quieren a un recién llegado; una misión revela duras verdades; se produce el primer asesinato y el primer destierro.</desc>
   </programme>
   <programme start="20261229190000 +0000" stop="20261229230000 +0000" channel="claro.mx.uno.tv">
     <title>Uno Noticias</title>
@@ -4271,5 +4259,13 @@
   <programme start="20261230050000 +0000" stop="20261230170000 +0000" channel="claro.mx.uno.tv">
     <title>Las Noticias En Claro</title>
     <desc>Noticiero De Referencia Obligada En El Periodismo En México Y El Mundo. La Trayectoria De Su Conductor, José Cárdenas Ha Convertido A Este Espacio De Noticias En Consulta Obligada Para Los Especialistas En Temas De Política. Espacio Informativo Que Destaca Por El Puntual Análisis De Temas Coyunturales En Voz De Colaboradores Del Nivel De Jesús Silva Herzog-Márquez María Amparo Casar, Alejandra Cullen, Carlos Elizondo Mayer-Serra Y José Antonio Valdés Peña.</desc>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="claro.mx.uno.tv">
+    <title>Uno Noticias</title>
+    <desc>Noticiero Que Destaca Por La Presencia Siempre Fresca De Sus Conductores Cuya Trayectoria En El Periodismo Garantiza Credibilidad Y Certeza En Los Contenidos. Las Noticias Nacionales E Internacionales, Así Como Las Tendencias En Redes Sociales Y Espectáculos Tienen El Mejor Escaparate En Este Espacio Informativo.</desc>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230230000 +0000" channel="claro.mx.uno.tv">
+    <title>Uno Noticias</title>
+    <desc>Noticiero Que Destaca Por La Presencia Siempre Fresca De Sus Conductores Cuya Trayectoria En El Periodismo Garantiza Credibilidad Y Certeza En Los Contenidos. Las Noticias Nacionales E Internacionales, Así Como Las Tendencias En Redes Sociales Y Espectáculos Tienen El Mejor Escaparate En Este Espacio Informativo.</desc>
   </programme>
 </tv>

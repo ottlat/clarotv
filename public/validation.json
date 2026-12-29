@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:02:43.711485+00:00",
+  "generatedAt": "2026-12-29T21:51:22.152322+00:00",
   "source": "Claro Video",
   "countries": [
     {
@@ -10,7 +10,7 @@
       "sourceOk": true,
       "usedFallback": false,
       "channels": 151,
-      "programmes": 5407
+      "programmes": 5402
     },
     {
       "country": "argentina",
@@ -20,7 +20,7 @@
       "sourceOk": true,
       "usedFallback": false,
       "channels": 142,
-      "programmes": 4616
+      "programmes": 4609
     },
     {
       "country": "mexico",
@@ -30,7 +30,7 @@
       "sourceOk": true,
       "usedFallback": false,
       "channels": 52,
-      "programmes": 1016
+      "programmes": 1015
     },
     {
       "country": "ecuador",
@@ -44,6 +44,6 @@
     }
   ],
   "totalChannels": 475,
-  "totalProgrammes": 15670,
+  "totalProgrammes": 15657,
   "publicationReady": true
 }
