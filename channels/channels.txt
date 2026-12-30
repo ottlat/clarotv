@@ -1,0 +1,480 @@
+# Inventario de canales
+# Repositorio: ottlat/clarotv
+# Fuente: epg.xml de la rama main
+# Total de canales: 475
+# tvg-id | tvg-name
+claro.co.info.claro.hd | INFO CLARO HD
+claro.co.canal.iberoamericano | CANAL IBEROAMERICANO
+claro.co.et24 | ET24
+claro.co.cosmovision | COSMOVISIÓN
+claro.co.zoom | ZOOM
+claro.co.sin.limite | SIN LIMITE
+claro.co.htv | HTV
+claro.co.me.gusta | ME GUSTA
+claro.co.mi.gente.tv | MI GENTE TV
+claro.co.telehit | TELEHIT
+claro.co.baby.tv | BABY TV
+claro.co.tooncast | TOONCAST
+claro.co.atres.series.hd | ATRES SERIES HD
+claro.co.hola.tv.hd | HOLA TV HD
+claro.co.discovery.science | DISCOVERY SCIENCE
+claro.co.tlc.hd | TLC HD
+claro.co.tlnovelas | TLNOVELAS
+claro.co.fox.news | FOX NEWS
+claro.co.headline.news | HEADLINE NEWS
+claro.co.cnn.internacional | CNN INTERNACIONAL
+claro.co.cnn.en.espanol | CNN EN ESPAÑOL
+claro.co.primera.pagina.tv | PRIMERA PÁGINA TV
+claro.co.france.24.frances | FRANCE 24 FRANCÉS
+claro.co.tve | TVE
+claro.co.tv5.hd | TV5 HD
+claro.co.dw.channel | DW CHANNEL
+claro.co.arirang | ARIRANG
+claro.co.aljazeera | ALJAZEERA
+claro.co.24.h | 24 H
+claro.co.france.24.ingles | FRANCE 24 INGLÉS
+claro.co.multipremier | MULTIPREMIER
+claro.co.cine.latino | CINE LATINO
+claro.co.tcm.colombia | TCM COLOMBIA
+claro.co.claro.cinema | CLARO CINEMA
+claro.co.hbo.mundi | HBO MUNDI
+claro.co.ewtn | EWTN
+claro.co.el.sembrador | EL SEMBRADOR
+claro.co.cristovision | CRISTOVISIÓN
+claro.co.teleamiga | TELEAMIGA
+claro.co.enlace | ENLACE
+claro.co.tv.familia | TV FAMILIA
+claro.co.red.mas.colombia | RED MÁS COLOMBIA
+claro.co.canal.claro | Canal Claro
+claro.co.canal.1 | CANAL 1
+claro.co.city.tv.hd | CITY TV HD
+claro.co.canal.institucional.hd | CANAL INSTITUCIONAL HD
+claro.co.canal.capital.colombia | CANAL CAPITAL COLOMBIA
+claro.co.teleantioquia.new | TELEANTIOQUIA NEW
+claro.co.telecaribe.hd.colombia | TELECARIBE HD COLOMBIA
+claro.co.telepacifico.colombia | TELEPACIFICO COLOMBIA
+claro.co.canal.13 | CANAL 13
+claro.co.tro.colombia | TRO COLOMBIA
+claro.co.telecafe | TELECAFÉ
+claro.co.canal.del.congreso.hd | CANAL DEL CONGRESO HD
+claro.co.teleislas | TELEISLAS
+claro.co.senal.colombia.hd | SEÑAL COLOMBIA HD
+claro.co.radiola.tv.hd | RADIOLA TV HD
+claro.co.concert.channel | CONCERT CHANNEL
+claro.co.discovery.kids.channel | DISCOVERY KIDS CHANNEL
+claro.co.cartoon.network | CARTOON NETWORK
+claro.co.disney.channel.hd | DISNEY CHANNEL HD
+claro.co.disney.jr | DISNEY JR
+claro.co.cartoonito | CARTOONITO
+claro.co.plim.plim | PLIM PLIM
+claro.co.clan | CLAN
+claro.co.babyfirst | BABYFIRST
+claro.co.canal.infantil | CANAL INFANTIL
+claro.co.edye | EDYE
+claro.co.discovery.channel.hd | DISCOVERY CHANNEL HD
+claro.co.discovery.world.hd | DISCOVERY WORLD HD
+claro.co.discovery.theater | DISCOVERY THEATER
+claro.co.animal.planet.hd | ANIMAL PLANET HD
+claro.co.history.channel.hd | HISTORY CHANNEL HD
+claro.co.history.2 | HISTORY 2
+claro.co.discovery.turbo.hd | DISCOVERY TURBO HD
+claro.co.national.geographic | NATIONAL GEOGRAPHIC
+claro.co.tv.agro.hd | TV AGRO HD
+claro.co.hgtv | HGTV
+claro.co.discovery.home.health | DISCOVERY HOME & HEALTH
+claro.co.foodnetwork.hd | FOODNETWORK HD
+claro.co.el.gourmet.channel | El GOURMET CHANNEL
+claro.co.inti.hd | INTI HD
+claro.co.e.entertainment.hd | E! ENTERTAINMENT HD
+claro.co.lifetime.new | LIFETIME NEW
+claro.co.adult.swim | ADULT SWIM
+claro.co.azclic | AZCLIC
+claro.co.caras.tv | CARAS TV
+claro.co.univision | UNIVISIÓN
+claro.co.canal.de.las.estrellas.hd | CANAL DE LAS ESTRELLAS HD
+claro.co.ve.plus.tv | VE PLUS TV
+claro.co.azteca.internacional | AZTECA INTERNACIONAL
+claro.co.telemundo | TELEMUNDO
+claro.co.az.corazon.channel | AZ CORAZÓN CHANNEL
+claro.co.pasiones | PASIONES
+claro.co.bloomberg | BLOOMBERG
+claro.co.cable.noticias.hd | CABLE NOTICIAS HD
+claro.co.france.24.espanol | FRANCE 24 ESPAÑOL
+claro.co.rai | RAI
+claro.co.bbc.news | BBC NEWS
+claro.co.antena.3.internacional.hd | ANTENA 3 INTERNACIONAL HD
+claro.co.rt | RT
+claro.co.nhk | NHK
+claro.co.claro.sports | CLARO SPORTS
+claro.co.claro.sports.2 | CLARO SPORTS 2
+claro.co.golf.channel.hd | GOLF CHANNEL HD
+claro.co.espn.new | ESPN NEW
+claro.co.espn.2.new | ESPN 2 NEW
+claro.co.espn.3.hd | ESPN 3 HD
+claro.co.espn.4 | ESPN 4
+claro.co.espn.5 | ESPN 5
+claro.co.espn.6 | ESPN 6
+claro.co.espn.7 | ESPN 7
+claro.co.win.sports.1521 | WIN SPORTS (1521)
+claro.co.win.futbol.1522 | WIN + FUTBOL (1522)
+claro.co.warner.channel | WARNER CHANNEL
+claro.co.axn.channel | AXN CHANNEL
+claro.co.sony.hd.colombia | SONY HD COLOMBIA
+claro.co.discovery.id.hd | DISCOVERY ID HD
+claro.co.universal | UNIVERSAL
+claro.co.fx | FX
+claro.co.ae.hd | AE HD
+claro.co.tnt.series | TNT SERIES
+claro.co.star.tve | STAR TVE
+claro.co.tnt.novelas.channel | TNT NOVELAS CHANNEL
+claro.co.film.and.arts.hd | FILM AND ARTS HD
+claro.co.tnt | TNT
+claro.co.cinemax.hd | CINEMAX HD
+claro.co.sony.movies.hd | SONY MOVIES HD
+claro.co.studio.universal | STUDIO UNIVERSAL
+claro.co.space | SPACE
+claro.co.amc | AMC
+claro.co.amc.series.hd | AMC SERIES HD
+claro.co.golden.hd | GOLDEN HD
+claro.co.golden.edge | GOLDEN EDGE
+claro.co.eurochannel | EUROCHANNEL
+claro.co.de.pelicula | DE PELÍCULA
+claro.co.atrescine.hd | ATRESCINE HD
+claro.co.cinecanal | CINECANAL
+claro.co.dhe.hd | DHE HD
+claro.co.hbo.pop | HBO POP
+claro.co.hbo.xtreme | HBO XTREME
+claro.co.universal.premiere.hd | UNIVERSAL PREMIERE HD
+claro.co.universal.cinema.hd | UNIVERSAL CINEMA HD
+claro.co.universal.comedy.hd | UNIVERSAL COMEDY HD
+claro.co.universal.crime.hd | UNIVERSAL CRIME HD
+claro.co.universal.reality.hd | UNIVERSAL REALITY HD
+claro.co.hbo.hd | HBO HD
+claro.co.hbo.2 | HBO 2
+claro.co.hbo.plus.hd | HBO PLUS HD
+claro.co.hbo.family.channel | HBO FAMILY CHANNEL
+claro.co.hbo.signature.hd.new | HBO SIGNATURE HD NEW
+claro.ar.net.tv | NET TV
+claro.ar.america.tv.interior | AMÉRICA TV INTERIOR
+claro.ar.telefe.interior | TELEFÉ INTERIOR
+claro.ar.canal.7 | CANAL 7
+claro.ar.canal.9.interior | CANAL 9 INTERIOR
+claro.ar.canal.13.interior | CANAL 13 INTERIOR
+claro.ar.canal.tn | CANAL TN
+claro.ar.a24 | A24
+claro.ar.c5n.hd | C5N HD
+claro.ar.cronica.tv.hd | CRÓNICA TV HD
+claro.ar.la.nacion | LA NACIÓN +
+claro.ar.canal.ip.hd | CANAL IP HD
+claro.ar.canal.26 | CANAL 26
+claro.ar.perfil | +PERFIL
+claro.ar.diputados.tv.arg | DIPUTADOS TV ARG
+claro.ar.kzo | KZO
+claro.ar.mix.tv | Mix TV
+claro.ar.ciudad.magazine | CIUDAD MAGAZINE
+claro.ar.encuentro | ENCUENTRO
+claro.ar.multivision.hd | MULTIVISION HD
+claro.ar.t5.satelital | T5 SATELITAL
+claro.ar.telediario | TELEDIARIO
+claro.ar.canal.7.santiago.del.estero | CANAL 7 SANTIAGO DEL ESTERO
+claro.ar.claro.sports | CLARO SPORTS
+claro.ar.tyc.sports | TYC SPORTS
+claro.ar.espn | ESPN
+claro.ar.espn.2 | ESPN 2
+claro.ar.espn.3 | ESPN 3
+claro.ar.espn.4 | ESPN 4
+claro.ar.fox.sports.new | FOX SPORTS NEW
+claro.ar.fox.sports.2.new | FOX SPORTS 2 NEW
+claro.ar.fox.sports.3.new | FOX SPORTS 3 NEW
+claro.ar.dsports | DSPORTS
+claro.ar.dsports2 | DSPORTS2
+claro.ar.deportv.hd | DeporTV HD
+claro.ar.px.tv.hd | PX TV HD
+claro.ar.espn.premium | ESPN PREMIUM
+claro.ar.tnt.sports.argentina | TNT SPORTS ARGENTINA
+claro.ar.el.garage | EL GARAGE
+claro.ar.discovery.turbo | DISCOVERY TURBO
+claro.ar.tyc.sports.2 | TYC SPORTS 2
+claro.ar.discovery.kids.channel | DISCOVERY KIDS CHANNEL
+claro.ar.disney.channel | DISNEY CHANNEL
+claro.ar.disney.junior | DISNEY JUNIOR
+claro.ar.cartoon.network.hd | CARTOON NETWORK HD
+claro.ar.paka.paka | PAKA PAKA
+claro.ar.cartoonito | CARTOONITO
+claro.ar.plim.plim | PLIM PLIM
+claro.ar.tooncast | TOONCAST
+claro.ar.baby.tv | BABY TV
+claro.ar.claro.cinema.hd | CLARO CINEMA HD
+claro.ar.discoveryidhd | DISCOVERYIDHD
+claro.ar.star.channel | STAR CHANNEL
+claro.ar.fx.hd | FX HD
+claro.ar.sony.movies.hd | SONY MOVIES HD
+claro.ar.cinecanal.hd | CINECANAL HD
+claro.ar.tcm | TCM
+claro.ar.tnt.hd | TNT HD
+claro.ar.tnt.series.hd | TNT SERIES HD
+claro.ar.space.hd | SPACE HD
+claro.ar.ae.mundo.hd | AE MUNDO HD
+claro.ar.axn.hd | AXN HD
+claro.ar.cinemax.hd | CINEMAX HD
+claro.ar.sony.channel | SONY CHANNEL
+claro.ar.warner.channel.hd | WARNER CHANNEL HD
+claro.ar.universal.hd | UNIVERSAL HD
+claro.ar.studio.universal | STUDIO UNIVERSAL
+claro.ar.telemundo | TELEMUNDO
+claro.ar.volver | VOLVER
+claro.ar.tve | TVE
+claro.ar.star.tve | STAR TVE
+claro.ar.atres.series.hd | ATRES SERIES HD
+claro.ar.a3cine | A3CINE
+claro.ar.amc.hd | AMC HD
+claro.ar.amc.series | AMC Series
+claro.ar.europa.europa.hd | EUROPA EUROPA HD
+claro.ar.film.and.arts.hd | FILM AND ARTS HD
+claro.ar.cinear | CINEAR
+claro.ar.rcn.telenovelas | RCN TELENOVELAS
+claro.ar.pasiones.hd | PASIONES HD
+claro.ar.antena3 | ANTENA3
+claro.ar.canal.claro.hd | CANAL CLARO HD
+claro.ar.discovery.home.and.health.channel | DISCOVERY HOME AND HEALTH CHANNEL
+claro.ar.tlc.channel | TLC CHANNEL
+claro.ar.hola.tv.hd | HOLA TV HD
+claro.ar.el.gourmet.channel | El GOURMET CHANNEL
+claro.ar.e.entertainment.hd | E ENTERTAINMENT HD
+claro.ar.lifetime.new | LIFETIME NEW
+claro.ar.foodnetwork.hd | FOODNETWORK HD
+claro.ar.animal.planet.hd | ANIMAL PLANET HD
+claro.ar.discovery.channel.new.hd | DISCOVERY CHANNEL NEW HD
+claro.ar.home.and.garden | HOME AND GARDEN
+claro.ar.discovery.science | DISCOVERY SCIENCE
+claro.ar.discovery.world.hd | DISCOVERY WORLD HD
+claro.ar.discovery.theater.hd | DISCOVERY THEATER HD
+claro.ar.national.geographic.hd | NATIONAL GEOGRAPHIC HD
+claro.ar.history.2 | HISTORY 2
+claro.ar.history.channel.hd | HISTORY CHANNEL HD
+claro.ar.canal.a | CANAL A
+claro.ar.metro | METRO
+claro.ar.argentinisima.satelital | ARGENTINISIMA SATELITAL
+claro.ar.norte.grande.federal | NORTE GRANDE FEDERAL
+claro.ar.canal.rural | CANAL RURAL
+claro.ar.cnn.en.espanol | CNN EN ESPAÑOL
+claro.ar.cnn.internacional | CNN INTERNACIONAL
+claro.ar.france24.hd | FRANCE24 HD
+claro.ar.russian.today | RUSSIAN TODAY
+claro.ar.dw.tv | DW TV
+claro.ar.rai | RAI
+claro.ar.d.news | D NEWS
+claro.ar.24h | 24H
+claro.ar.cgtn | CGTN
+claro.ar.inti.hd | INTI HD
+claro.ar.maria.vision | MARÍA VISIÓN
+claro.ar.ewtn | EWTN
+claro.ar.enlace | ENLACE
+claro.ar.el.sembrador | EL SEMBRADOR
+claro.ar.orbe.21 | ORBE 21
+claro.ar.claro.eventos | CLARO EVENTOS
+claro.ar.concert.channel.hd | CONCERT CHANNEL HD
+claro.ar.quiero.musica | QUIERO MÚSICA
+claro.ar.canal.de.la.musica | CANAL DE LA MÚSICA
+claro.ar.htv | HTV
+claro.ar.hbo.family.channel | HBO FAMILY CHANNEL
+claro.ar.hbo.hd | HBO HD
+claro.ar.hbomundi | HBOMUNDI
+claro.ar.hbo.plus.hd | HBO PLUS HD
+claro.ar.hbo.signature.hd.new | HBO SIGNATURE HD NEW
+claro.ar.hbo.2.hd | HBO 2 HD
+claro.ar.hboxtreme | HBOXTREME
+claro.ar.hbopop | HBOPOP
+claro.ar.universal.premiere.hd | UNIVERSAL PREMIERE HD
+claro.ar.universal.cinema.hd | UNIVERSAL CINEMA HD
+claro.ar.universal.comedy.hd | UNIVERSAL COMEDY HD
+claro.ar.universal.crime.hd | UNIVERSAL CRIME HD
+claro.ar.universal.reality.hd | UNIVERSAL REALITY HD
+claro.ar.penthouse | PENTHOUSE
+claro.ar.playboy.hd | PLAYBOY HD
+claro.ar.sextreme | SEXTREME
+claro.ar.venus | VENUS
+claro.ar.edye | EDYE
+claro.ar.clan | CLAN
+claro.mx.uno.tv | UNO TV
+claro.mx.canal.iberoamericano | CANAL IBEROAMERICANO
+claro.mx.claro.sports | CLARO SPORTS
+claro.mx.claro.sports.uefa | Claro Sports UEFA
+claro.mx.claro.sports.uefa.2 | Claro Sports UEFA 2
+claro.mx.claro.sports.uefa.3 | Claro Sports UEFA 3
+claro.mx.claro.sports.uefa.4 | Claro Sports UEFA 4
+claro.mx.claro.sports.uefa.5 | Claro Sports UEFA 5
+claro.mx.claro.sports.uefa.6 | Claro Sports UEFA 6
+claro.mx.claro.sports.uefa.7 | Claro Sports UEFA 7
+claro.mx.claro.sports.uefa.8 | Claro Sports UEFA 8
+claro.mx.claro.sports.uefa.9 | Claro Sports UEFA 9
+claro.mx.plim.plim | PLIM PLIM
+claro.mx.canal.claro | CANAL CLARO
+claro.mx.claro.cinema | CLARO CINEMA
+claro.mx.concert.channel | CONCERT CHANNEL
+claro.mx.nacion.deportes.premium | Nación Deportes Premium
+claro.mx.nacion.deportes | Nación Deportes
+claro.mx.nacion.deportes.2 | Nación Deportes 2
+claro.mx.nacion.deportes.3 | Nación Deportes 3
+claro.mx.hbo.channel | HBO CHANNEL
+claro.mx.hbo.2.channel | HBO 2 CHANNEL
+claro.mx.hbo.plus.channel | HBO PLUS CHANNEL
+claro.mx.hbo.family.channel | HBO FAMILY CHANNEL
+claro.mx.hbo.signature.new | HBO SIGNATURE NEW
+claro.mx.hbo.mundi | HBO MUNDI
+claro.mx.hbo.pop.channel | HBO POP CHANNEL
+claro.mx.hbo.xtreme | HBO XTREME
+claro.mx.antena.3.internacional.hd | ANTENA 3 INTERNACIONAL HD
+claro.mx.hola.tv.hd | HOLA TV HD
+claro.mx.atres.series.hd | ATRES SERIES HD
+claro.mx.atrescine.hd | ATRESCINE HD
+claro.mx.tve | TVE
+claro.mx.star.tve | STAR TVE
+claro.mx.clan | CLAN
+claro.mx.24h | 24H
+claro.mx.edye | EDYE
+claro.mx.universal.reality.hd | UNIVERSAL REALITY HD
+claro.mx.universal.comedy.hd | UNIVERSAL COMEDY HD
+claro.mx.universal.crime.hd | UNIVERSAL CRIME HD
+claro.mx.universal.cinema.hd | UNIVERSAL CINEMA HD
+claro.mx.universal.premiere.hd | UNIVERSAL PREMIERE HD
+claro.mx.fox.plus.mx | FOX PLUS MX
+claro.mx.fox | FOX
+claro.mx.fox.one.1 | FOX ONE 1
+claro.mx.fox.one.2 | FOX ONE 2
+claro.mx.fox.one.3 | FOX ONE 3
+claro.mx.fox.one.4 | FOX ONE 4
+claro.mx.fox.one.5 | FOX ONE 5
+claro.mx.fox.one.6 | FOX ONE 6
+claro.mx.fox.one.7 | FOX ONE 7
+claro.mx.fox.one.8 | FOX ONE 8
+claro.ec.canal.claro.hd | CANAL CLARO HD
+claro.ec.ecuavisa | ECUAVISA
+claro.ec.rts | RTS
+claro.ec.teleamazonas | TELEAMAZONAS
+claro.ec.teleamazonas.quito.hd | TELEAMAZONAS QUITO HD
+claro.ec.gama.tv | GAMA TV
+claro.ec.canal.24.7 | CANAL 24/7
+claro.ec.tc.internacional | TC INTERNACIONAL
+claro.ec.tvc.televicentro | TVC TELEVICENTRO
+claro.ec.wuan | WUAN +
+claro.ec.makro.digital | MAKRO DIGITAL
+claro.ec.ubetv | UBETV
+claro.ec.oromar.tv.hd | OROMAR TV HD
+claro.ec.tvl | TVL
+claro.ec.kchtv | KCHTV
+claro.ec.disney.junior | DISNEY JUNIOR
+claro.ec.discovery.kids.channel | DISCOVERY KIDS CHANNEL
+claro.ec.zoomoo.hd | ZOOMOO HD
+claro.ec.baby.tv | BABY TV
+claro.ec.cartoon.network.hd | CARTOON NETWORK HD
+claro.ec.disney.hd | DISNEY HD
+claro.ec.cartoonito | CARTOONITO
+claro.ec.tooncast | TOONCAST
+claro.ec.clan | CLAN
+claro.ec.edye | EDYE
+claro.ec.plim.plim | PLIM PLIM
+claro.ec.claro.sports | CLARO SPORTS
+claro.ec.espn | ESPN
+claro.ec.espn.2 | ESPN 2
+claro.ec.espn.3.hd | ESPN 3 HD
+claro.ec.espn.4 | ESPN 4
+claro.ec.espn.5 | ESPN 5
+claro.ec.espn.6 | ESPN 6
+claro.ec.espn.7 | ESPN 7
+claro.ec.el.canal.del.futbol | EL CANAL DEL FÚTBOL
+claro.ec.ecdf.2 | ECDF 2
+claro.ec.starchannel | STARCHANNEL
+claro.ec.warner.channel.hd | WARNER CHANNEL HD
+claro.ec.id.hd | ID HD
+claro.ec.studio.universal.hd | STUDIO UNIVERSAL HD
+claro.ec.fx.hd | FX HD
+claro.ec.canal.sony.hd | CANAL SONY HD
+claro.ec.tnt.series.hd | TNT SERIES HD
+claro.ec.axn.hd | AXN HD
+claro.ec.star.tve | STAR TVE
+claro.ec.a3.series | A3 SERIES
+claro.ec.tnt.novelas | TNT NOVELAS
+claro.ec.tnt.hd | TNT HD
+claro.ec.space.hd | SPACE HD
+claro.ec.universal.hd | UNIVERSAL HD
+claro.ec.cinecanal.hd | CINECANAL HD
+claro.ec.cinemax.hd | CINEMAX HD
+claro.ec.multipremier | MULTIPREMIER
+claro.ec.amc.hd | AMC HD
+claro.ec.dhe.hd | DHE HD
+claro.ec.hbo.hd | HBO HD
+claro.ec.hbo.2.hd | HBO 2 HD
+claro.ec.hbo.plus.hd | HBO PLUS HD
+claro.ec.hbo.family.channel | HBO FAMILY CHANNEL
+claro.ec.hbo.signature.hd.new | HBO SIGNATURE HD NEW
+claro.ec.hbo.mundi | HBO MUNDI
+claro.ec.hbo.xtreme | HBO XTREME
+claro.ec.hbo.pop | HBO POP
+claro.ec.universal.premiere.hd | UNIVERSAL PREMIERE HD
+claro.ec.universal.cinema.hd | UNIVERSAL CINEMA HD
+claro.ec.universal.reality.hd | UNIVERSAL REALITY HD
+claro.ec.universal.comedy.hd | UNIVERSAL COMEDY HD
+claro.ec.universal.crime.hd | UNIVERSAL CRIME HD
+claro.ec.atrescine | ATRESCINE
+claro.ec.claro.cinema | CLARO CINEMA
+claro.ec.golden.plus.hd | GOLDEN PLUS HD
+claro.ec.tcm | TCM
+claro.ec.de.pelicula.plus.hd | DE PELÍCULA PLUS HD
+claro.ec.cinelatino | CINELATINO
+claro.ec.eurochannel.ec | EUROCHANNEL EC
+claro.ec.europa.europa | EUROPA EUROPA
+claro.ec.tlnovelas | TLNOVELAS
+claro.ec.canal.de.las.estrellas.hd | CANAL DE LAS ESTRELLAS HD
+claro.ec.rcn.telenovelas | RCN TELENOVELAS
+claro.ec.univision | UNIVISIÓN
+claro.ec.hgtv | HGTV
+claro.ec.discovery.home.and.health.channel | DISCOVERY HOME AND HEALTH CHANNEL
+claro.ec.tlc.channel | TLC CHANNEL
+claro.ec.ae.hd | AE HD
+claro.ec.e.entertainment.hd | E ENTERTAINMENT HD
+claro.ec.hola.tv | HOLA TV
+claro.ec.el.gourmet.hd | EL GOURMET HD
+claro.ec.foodnetwork.hd | FOODNETWORK HD
+claro.ec.amc.series | AMC SERIES
+claro.ec.lifetime.new | LIFETIME NEW
+claro.ec.adult.swim | ADULT SWIM
+claro.ec.cnn.en.espanol | CNN EN ESPAÑOL
+claro.ec.cnn.internacional.hd | CNN INTERNACIONAL HD
+claro.ec.fox.news.ec | FOX NEWS EC
+claro.ec.bbc.news | BBC NEWS
+claro.ec.24h | 24H
+claro.ec.telemundo.hd | TELEMUNDO HD
+claro.ec.ve.plus.tv | VE PLUS TV
+claro.ec.canal.caracol.ec | CANAL CARACOL EC
+claro.ec.nuestra.tele.internacional.ec | NUESTRA TELE INTERNACIONAL EC
+claro.ec.mundo.hd | MUNDO HD
+claro.ec.tve | TVE
+claro.ec.antena.3.internacional.hd | ANTENA 3 INTERNACIONAL HD
+claro.ec.dw.amerika | DW AMERIKA
+claro.ec.france.24.hd | FRANCE 24 HD
+claro.ec.france.24.ingles | FRANCE 24 INGLÉS
+claro.ec.france.24.frances | FRANCE 24 FRANCÉS
+claro.ec.rai.ec | RAI EC
+claro.ec.aljazeera.hd | ALJAZEERA HD
+claro.ec.telefe.internacional | TELEFE INTERNACIONAL
+claro.ec.rt | RT
+claro.ec.history.channel.hd | HISTORY CHANNEL HD
+claro.ec.discovery.channel.hd | DISCOVERY CHANNEL HD
+claro.ec.animal.planet.hd | ANIMAL PLANET HD
+claro.ec.national.geographic.hd | NATIONAL GEOGRAPHIC HD
+claro.ec.history.2.hd | HISTORY 2 HD
+claro.ec.byu | BYU
+claro.ec.discovery.science.ec | DISCOVERY SCIENCE EC
+claro.ec.film.and.arts | FILM AND ARTS
+claro.ec.discovery.turbo | DISCOVERY TURBO
+claro.ec.discovery.world.hd | DISCOVERY WORLD HD
+claro.ec.discovery.theater.hd | DISCOVERY THEATER HD
+claro.ec.canal.iberoamericano | CANAL IBEROAMERICANO
+claro.ec.ewtn | EWTN
+claro.ec.el.sembrador | EL SEMBRADOR
+claro.ec.enlace | ENLACE
+claro.ec.sin.limites | SIN LÍMITES
+claro.ec.htv | HTV
+claro.ec.concert.channel.hd | CONCERT CHANNEL HD
+claro.ec.telehit.musica | TELEHIT MÚSICA
